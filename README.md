@@ -1,24 +1,34 @@
-# Controles Remotos Bs As — Base Web Multi-Rubro
+# Controles Remotos Bs As — Catálogo Web
 
-Página web liviana y mobile-first para **Controles Remotos Bs As** (Muñiz / San Miguel, Buenos Aires), preparada como catálogo multi-rubro con base de SEO local.
+Catálogo online mobile-first con el stock verificado de **Controles Remotos Bs As** (`Av. Presidente Juan Domingo Perón 1045, Muñiz, San Miguel`).
 
-## Estructura del proyecto
+Sitio en vivo: https://gonzalobonanni-maker.github.io/controles-remotos-bsas/
 
-- `index.html`: portada multi-rubro (Controles, Audio y Auriculares, Cables y Conectividad, Cámaras y CCTV), buscador y catálogo.
-- `styles.css`: diseño responsivo mobile-first sin dependencias externas.
-- `app.js`: tarjetas de rubros interactivas, filtros dinámicos, buscador sin tildes, formato ARS (`$ XX.XXX`), enlace a WhatsApp y generación automática de Schema.org (`LocalBusiness` + `OfferCatalog`).
-- `productos.json`: **único archivo editable** con datos del local, los 4 rubros principales, textos SEO y todos los productos/servicios.
-- `images/`: fotos optimizadas de controles + ilustraciones SVG livianas para auriculares, cables y CCTV.
-- `seo-local-maps-y-ads.md`: textos listos para Google Maps (Perfil de Negocio, servicios y preguntas frecuentes) y listado de palabras clave para Google Ads.
+## Categorías actuales (65 productos)
 
-## Cómo editar datos, precios o rubros en 3 pasos
+1. **Auriculares** (18)
+2. **Micrófonos** (3)
+3. **Mouses** (12)
+4. **Teclados y Combos** (14)
+5. **Cargadores, Cables y Accesorios** (18)
 
-1. Abrí `productos.json` con Bloc de notas o VS Code.
-2. En `"tienda"`, editá tu número de `"whatsapp"` (sin `+` ni espacios), `"direccion"`, `"horarios"`, `"zonasCobertura"` y `"mapaUrl"`.
-3. En `"productos"`, cambiá `"precio"` (`0` muestra `"A cotizar"` y el botón `"Pedir presupuesto por WhatsApp"`), `"stock"` (`"Disponible"` o `"Consultar"`), `"metaDescripcion"` y `"palabrasClave"`.
+Los artículos sin precio publicado se muestran automáticamente como **Consultar** con botón directo a WhatsApp.
 
-## Cómo subirlo gratis en 3 pasos
+## Cómo subir las fotos reales
 
-1. Entrá a [Netlify Drop](https://app.netlify.com/drop) (o GitHub Pages / Vercel).
-2. Arrastrá la carpeta `controles-remotos-bsas` completa.
-3. Compartí el link generado en WhatsApp, Instagram, tu ficha de Google Maps y tus anuncios de Google Ads.
+1. Subí cada foto a la carpeta `images/` (por ejemplo `images/motorola-xt220.jpg`).
+2. Abrí `productos.json`, buscá el producto y completá su campo `"imagen"`:
+
+```json
+"imagen": "images/motorola-xt220.jpg"
+```
+
+Mientras `"imagen"` esté vacío (`""`), la tarjeta muestra un marcador limpio (*Foto próximamente*).
+
+## Cómo editar precios o WhatsApp
+
+Editá `productos.json` directamente en GitHub (ícono de lápiz → *Commit changes*):
+- En `"tienda"`: actualizá `"whatsapp"` (sin `+` ni espacios), `"whatsappVisible"` y `"horarios"`.
+- En `"productos"`: poné `"precio": 45000` (se muestra como `$ 45.000`) o `"precio": 0` (se muestra como `Consultar`).
+
+Cada commit en `main` actualiza GitHub Pages automáticamente.

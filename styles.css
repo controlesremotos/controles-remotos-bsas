@@ -1,6 +1,6 @@
 /* ==========================================================================
-   Controles Remotos Bs As — Estilos mobile-first multi-rubro
-   Paleta limpia, alto contraste, sin dependencias externas
+   Controles Remotos Bs As — Estilos mobile-first
+   Catálogo limpio con marcadores simples para futuras fotos reales
    ========================================================================== */
 
 :root {
@@ -288,7 +288,7 @@ a {
 .hero h1 {
   margin: 0 0 8px;
   font-family: var(--font-display);
-  font-size: clamp(24px, 4.8vw, 36px);
+  font-size: clamp(24px, 4.8vw, 35px);
   font-weight: 800;
   letter-spacing: -0.03em;
   line-height: 1.12;
@@ -384,9 +384,9 @@ a {
   color: var(--ink-muted);
 }
 
-/* Sección de rubros principales */
+/* Sección de categorías principales */
 .rubros-section {
-  padding: 22px 0;
+  padding: 20px 0;
   background: var(--bg);
   border-bottom: 1px solid var(--border);
 }
@@ -394,14 +394,14 @@ a {
 .section-head {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  margin-bottom: 16px;
+  gap: 6px;
+  margin-bottom: 14px;
 }
 
 .section-head h2 {
   margin: 0 0 2px;
   font-family: var(--font-display);
-  font-size: 20px;
+  font-size: 19px;
   font-weight: 800;
   letter-spacing: -0.02em;
   color: var(--ink);
@@ -428,14 +428,14 @@ a {
 .rubros-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 12px;
+  gap: 10px;
 }
 
 .rubro-card {
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  padding: 16px;
+  gap: 7px;
+  padding: 14px;
   border-radius: var(--radius-lg);
   background: var(--surface);
   border: 1px solid var(--border);
@@ -461,13 +461,13 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
+  gap: 8px;
 }
 
 .rubro-icon {
-  width: 40px;
-  height: 40px;
-  border-radius: 10px;
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
   background: var(--accent-soft);
   color: var(--accent);
   display: grid;
@@ -493,23 +493,24 @@ a {
 .rubro-title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: 16.5px;
+  font-size: 15px;
   font-weight: 700;
   letter-spacing: -0.015em;
+  line-height: 1.2;
   color: var(--ink);
 }
 
 .rubro-subtitle {
-  margin: -6px 0 0;
-  font-size: 12.5px;
+  margin: -3px 0 0;
+  font-size: 12px;
   font-weight: 600;
   color: var(--wa-text);
 }
 
 .rubro-desc {
   margin: 0;
-  font-size: 13px;
-  line-height: 1.48;
+  font-size: 12.5px;
+  line-height: 1.45;
   color: var(--ink-secondary);
   flex: 1;
 }
@@ -519,7 +520,7 @@ a {
   align-items: center;
   gap: 4px;
   margin-top: 2px;
-  font-size: 13px;
+  font-size: 12.5px;
   font-weight: 700;
   color: var(--accent);
 }
@@ -661,11 +662,21 @@ a {
   transform: translateY(-2px);
 }
 
+/* Espacio limpio para foto real o marcador simple */
 .card-media {
   position: relative;
   aspect-ratio: 4 / 3;
   background: #f2f4f7;
   overflow: hidden;
+}
+
+.card-media.is-placeholder {
+  aspect-ratio: 16 / 9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface-subtle);
+  border-bottom: 1px solid var(--border);
 }
 
 .card-media img {
@@ -679,7 +690,24 @@ a {
   transform: scale(1.03);
 }
 
-.stock-badge {
+.photo-placeholder {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  color: var(--ink-muted);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  user-select: none;
+}
+
+.photo-placeholder svg {
+  opacity: 0.55;
+}
+
+.price-badge {
   position: absolute;
   top: 10px;
   left: 10px;
@@ -688,37 +716,34 @@ a {
   gap: 5px;
   padding: 4px 10px;
   border-radius: var(--radius-pill);
-  font-size: 11.5px;
+  font-size: 11px;
   font-weight: 600;
   line-height: 1.2;
-  backdrop-filter: blur(6px);
-  -webkit-backdrop-filter: blur(6px);
-  box-shadow: 0 1px 4px rgba(16, 24, 40, 0.08);
 }
 
-.stock-dot {
+.badge-dot {
   width: 6px;
   height: 6px;
   border-radius: 50%;
 }
 
-.stock-badge.is-available {
+.price-badge.is-priced {
   background: rgba(236, 253, 243, 0.96);
   color: var(--wa-text);
   border: 1px solid rgba(22, 163, 74, 0.22);
 }
 
-.stock-badge.is-available .stock-dot {
+.price-badge.is-priced .badge-dot {
   background: #16a34a;
 }
 
-.stock-badge.is-check {
+.price-badge.is-check {
   background: rgba(255, 250, 235, 0.96);
   color: var(--amber-text);
   border: 1px solid rgba(247, 144, 9, 0.28);
 }
 
-.stock-badge.is-check .stock-dot {
+.price-badge.is-check .badge-dot {
   background: var(--amber-dot);
 }
 
@@ -742,7 +767,7 @@ a {
   align-items: center;
   padding: 3px 8px;
   border-radius: 6px;
-  font-size: 11.5px;
+  font-size: 11px;
   font-weight: 600;
   background: var(--surface-subtle);
   color: var(--ink-secondary);
@@ -756,21 +781,20 @@ a {
 .card-title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: 16.5px;
+  font-size: 16px;
   font-weight: 700;
   letter-spacing: -0.015em;
   line-height: 1.25;
   color: var(--ink);
 }
 
-.card-code {
-  margin: -2px 0 0;
-  font-size: 12.5px;
+.card-brand {
+  margin: -3px 0 0;
+  font-size: 12px;
   color: var(--ink-muted);
-  font-variant-numeric: tabular-nums;
 }
 
-.card-code strong {
+.card-brand strong {
   color: var(--ink-secondary);
   font-weight: 600;
 }
@@ -806,11 +830,17 @@ a {
 
 .card-price {
   font-family: var(--font-display);
-  font-size: 21px;
+  font-size: 20px;
   font-weight: 800;
   letter-spacing: -0.025em;
   color: var(--ink);
   font-variant-numeric: tabular-nums;
+}
+
+.card-price.is-consult {
+  font-size: 16px;
+  color: var(--amber-text);
+  font-weight: 700;
 }
 
 /* Estado vacío */
@@ -929,7 +959,6 @@ a {
   color: var(--ink-secondary);
 }
 
-/* Error de carga */
 .error-banner {
   background: #fef3f2;
   color: #b42318;
@@ -1046,7 +1075,6 @@ a {
   margin: 0;
 }
 
-/* Botón flotante WhatsApp mobile */
 .floating-wa {
   position: fixed;
   right: 16px;
@@ -1068,14 +1096,11 @@ a {
   transform: scale(1.05);
 }
 
-/* ==========================================================================
-   Breakpoints progresivos (mobile-first)
-   ========================================================================== */
-
+/* Breakpoints */
 @media (min-width: 540px) {
   .rubros-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 14px;
+    gap: 12px;
   }
 
   .product-grid {
@@ -1148,13 +1173,13 @@ a {
 
 @media (min-width: 960px) {
   .rubros-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 16px;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
   }
 
   .product-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 20px;
+    gap: 18px;
   }
 
   .catalog-section {
