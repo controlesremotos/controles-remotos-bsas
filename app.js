@@ -11,10 +11,12 @@
     zona: "Muñiz / San Miguel, Buenos Aires",
     direccion: "Av. Presidente Juan Domingo Perón 1045, Muñiz, San Miguel",
     zonasCobertura: ["Muñiz", "San Miguel", "Bella Vista", "José C. Paz", "Don Torcuato", "Villa de Mayo"],
-    whatsapp: "5491100000000",
-    whatsappVisible: "+54 9 11 0000-0000",
+    whatsapp: "5491132410087",
+    whatsappVisible: "+54 9 11 3241-0087",
+    instagram: "@controles_remotos_bsas",
+    instagramUrl: "https://www.instagram.com/controles_remotos_bsas/",
     horarios: "Lun a Vie 9:30 a 13:00 y 16:30 a 20:00 · Sáb 9:30 a 13:30",
-    mapaUrl: "https://maps.google.com/?q=Av.+Presidente+Juan+Domingo+Per%C3%B3n+1045,+Mu%C3%B1iz,+Buenos+Aires",
+    mapaUrl: "https://www.google.com/maps/search/?api=1&query=Controles+Remotos+Bs+As+Av.+Presidente+Juan+Domingo+Per%C3%B3n+1045+Mu%C3%B1iz+Buenos+Aires",
     ultimaActualizacion: "Diciembre 2026",
     aviso: "Precios expresados en pesos argentinos (ARS), sujetos a modificación sin previo aviso. Donde dice Consultar, confirmá precio y stock por WhatsApp."
   };
@@ -156,6 +158,9 @@
     setHref("empty-whatsapp-btn", generalUrl);
     setHref("header-maps-link", s.mapaUrl);
     setHref("footer-maps-link", s.mapaUrl);
+    setHref("header-ig-link", s.instagramUrl);
+    setHref("footer-ig-link", s.instagramUrl);
+    setText("footer-ig-text", s.instagram);
   }
 
   function renderRubroCards() {
