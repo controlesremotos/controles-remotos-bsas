@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="Cable de audio auxiliar 3.5mm y adaptadores">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3f5f8"/>
+      <stop offset="100%" stop-color="#e7ebf0"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#ca8a04"/>
+    </linearGradient>
+    <linearGradient id="plug" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="390" rx="176" ry="18" fill="url(#shadow)"/>
+  <!-- Cable curvo en S -->
+  <path d="M170 290 C170 150, 315 150, 320 245 C325 340, 470 340, 470 200" fill="none" stroke="#1e293b" stroke-width="11" stroke-linecap="round"/>
+  <!-- Plug izquierdo 3.5mm -->
+  <g transform="translate(152 288)">
+    <rect x="0" y="0" width="36" height="58" rx="8" fill="url(#plug)"/>
+    <rect x="11" y="58" width="14" height="34" rx="4" fill="url(#gold)"/>
+    <rect x="10" y="68" width="16" height="3" fill="#0f172a"/>
+    <rect x="10" y="77" width="16" height="3" fill="#0f172a"/>
+    <rect x="10" y="85" width="16" height="3" fill="#0f172a"/>
+  </g>
+  <!-- Plug derecho 3.5mm -->
+  <g transform="translate(452 106)">
+    <rect x="11" y="0" width="14" height="34" rx="4" fill="url(#gold)"/>
+    <rect x="10" y="9" width="16" height="3" fill="#0f172a"/>
+    <rect x="10" y="18" width="16" height="3" fill="#0f172a"/>
+    <rect x="10" y="26" width="16" height="3" fill="#0f172a"/>
+    <rect x="0" y="34" width="36" height="58" rx="8" fill="url(#plug)"/>
+  </g>
+  <!-- Adaptador compacto -->
+  <g transform="translate(278 338)">
+    <rect x="0" y="0" width="84" height="36" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="-14" y="10" width="16" height="16" rx="4" fill="#94a3b8"/>
+    <rect x="82" y="12" width="20" height="12" rx="4" fill="url(#gold)"/>
+    <circle cx="42" cy="18" r="5" fill="#1e293b"/>
+  </g>
+</svg>

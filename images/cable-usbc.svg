@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="Cable USB-C y cargador de carga rápida">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3f5f8"/>
+      <stop offset="100%" stop-color="#e7ebf0"/>
+    </linearGradient>
+    <linearGradient id="whiteBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dfe5ee"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="222" cy="382" rx="88" ry="15" fill="url(#shadow)"/>
+  <ellipse cx="420" cy="382" rx="110" ry="15" fill="url(#shadow)"/>
+  <!-- Cargador de pared compacto -->
+  <g transform="translate(152 140)">
+    <rect x="0" y="0" width="136" height="196" rx="28" fill="url(#whiteBody)" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="24" y="196" width="16" height="32" rx="6" fill="url(#metal)"/>
+    <rect x="96" y="196" width="16" height="32" rx="6" fill="url(#metal)"/>
+    <!-- Puerto USB-C frontal -->
+    <rect x="52" y="40" width="32" height="10" rx="5" fill="#334155"/>
+    <circle cx="68" cy="148" r="22" fill="#eef2f6"/>
+    <path d="M71 134 L59 150 H67 L65 162 L77 146 H69 Z" fill="#0f172a"/>
+  </g>
+  <!-- Cable enrollado USB-C -->
+  <path d="M350 264 C350 164, 492 164, 492 264 C492 344, 382 348, 360 302" fill="none" stroke="#1e293b" stroke-width="12" stroke-linecap="round"/>
+  <path d="M366 254 C366 184, 476 184, 476 254 C476 320, 396 322, 380 288" fill="none" stroke="#334155" stroke-width="10" stroke-linecap="round"/>
+  <!-- Conector USB-C -->
+  <g transform="translate(418 326)">
+    <rect x="0" y="8" width="52" height="24" rx="7" fill="#1e293b"/>
+    <rect x="50" y="12" width="22" height="16" rx="5" fill="url(#metal)"/>
+  </g>
+  <!-- Conector USB-C / Adaptador -->
+  <g transform="translate(306 250)">
+    <rect x="20" y="0" width="26" height="44" rx="6" fill="#1e293b"/>
+    <rect x="24" y="-18" width="18" height="19" rx="4" fill="url(#metal)"/>
+  </g>
+</svg>
