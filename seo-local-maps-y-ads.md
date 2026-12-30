@@ -42,7 +42,7 @@ Textos listos para copiar y pegar en el **Perfil de Negocio de Google (Google Ma
 ## 3. Preguntas Frecuentes (FAQ) para cargar en Google Maps
 
 1. **¿Dónde están ubicados y cuáles son los horarios?**
-   Estamos en Muñiz / San Miguel, Buenos Aires. Atendemos de lunes a viernes de 9:30 a 13:00 y de 16:30 a 20:00, y sábados de 9:30 a 13:30. Podés confirmar stock antes de venir por WhatsApp.
+   Estamos en Av. Pte. J. D. Perón 1045, Muñiz, Buenos Aires. Atendemos de lunes a viernes de 09:30 a 20:30, sábados de 10:00 a 20:30 y domingos cerrado. Podés confirmar stock antes de venir por WhatsApp (+54 9 11 3241-0087).
 
 2. **¿Cómo sé qué control remoto necesito para mi TV o aire acondicionado?**
    Podés traernos el control viejo al local o mandarnos por WhatsApp una foto del control anterior o de la etiqueta trasera del televisor o aire acondicionado. Te confirmamos al instante si tenemos el reemplazo exacto o uno programable compatible.

@@ -26,7 +26,7 @@
     whatsappVisible: "+54 9 11 3241-0087",
     instagram: "@controles_remotos_bsas",
     instagramUrl: "https://www.instagram.com/controles_remotos_bsas/",
-    horarios: "Lun a Vie 9:30 a 13:00 y 16:30 a 20:00 · Sáb 9:30 a 13:30",
+    horarios: "Lun a Vie 09:30 a 20:30 · Sáb 10:00 a 20:30 · Dom Cerrado",
     mapaUrl: "https://www.google.com/maps/search/?api=1&query=Controles+Remotos+Bs+As+Av.+Pte.+J.+D.+Per%C3%B3n+1045+Mu%C3%B1iz+Buenos+Aires",
     ultimaActualizacion: "Diciembre 2026",
     aviso: "Precios expresados en pesos argentinos (ARS), sujetos a modificación sin previo aviso. Donde dice Consultar, confirmá precio y stock por WhatsApp."
@@ -153,7 +153,22 @@
         addressLocality: "Muñiz, San Miguel",
         addressRegion: "Buenos Aires",
         addressCountry: "AR"
-      }
+      },
+      openingHours: ["Mo-Fr 09:30-20:30", "Sa 10:00-20:30"],
+      openingHoursSpecification: [
+        {
+          "@type": "OpeningHoursSpecification",
+          dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          opens: "09:30",
+          closes: "20:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          dayOfWeek: "Saturday",
+          opens: "10:00",
+          closes: "20:30"
+        }
+      ]
     };
 
     const script = document.createElement("script");
