@@ -1,34 +1,35 @@
 # Controles Remotos Bs As — Catálogo Web
 
-Catálogo online mobile-first con el stock verificado de **Controles Remotos Bs As** (`Av. Pte. J. D. Perón 1045, Muñiz`).
+Catálogo comercial mobile-first de **Controles Remotos Bs As** (`Muñiz • Av. Pte. J. D. Perón 1045`), inspirado en la estructura clara de catálogo por rubros con consulta directa por WhatsApp.
 
-- **URL actual de GitHub Pages:** https://gonzalobonanni-maker.github.io/controles-remotos-bsas/
+- **URL configurada de GitHub Pages (`controlesremotos`):** https://controlesremotos.github.io/controles-remotos-bsas/
 - **WhatsApp:** [+54 9 11 3241-0087](https://wa.me/5491132410087)
 - **Instagram:** [@controles_remotos_bsas](https://www.instagram.com/controles_remotos_bsas/)
 
-## Identidad visual activa (Opción A — Tecnológica)
+## Estructura del catálogo (6 rubros)
 
-- **Paleta 60-30-10:** Grafito `#181B20` (60%), Blanco humo `#F4F6F8` (30%), Cian eléctrico `#00C2FF` (10%).
-- **Tipografías:** `Montserrat` (títulos), `Plus Jakarta Sans` (subtítulos, listas y precios), `JetBrains Mono` (marcas, tipos y referencias técnicas).
-- **Opción B (Comercial) lista para alternar:** en `productos.json`, cambiá `"tema": "tecnologica"` por `"tema": "comercial"` (`#0F2942`, `#FFFFFF`, `#FF6B00`).
+1. **Controles Remotos** *(consulta directa con foto por WhatsApp hasta cargar los modelos)*
+2. **Audio** (16 productos: auriculares BT/TWS/cable y micrófonos)
+3. **Gamer** (17 productos: headsets, mouses RGB, teclados mecánicos, combos LED, PS3 y neón RGB)
+4. **Periféricos** (16 productos: mouses, teclados y combos de oficina/hogar)
+5. **Cargadores** (9 productos: pared PD y auto 12V-24V)
+6. **Seguridad/Cables** (7 productos: cables USB-C/Lightning/Micro USB/turbo y protectores de lentes)
 
-## Cómo cambiar el usuario de GitHub o conectar un dominio propio
+Total: **65 productos verificados** (**16 con precio publicado** y **49 *Consultar***).
 
-Todo está parametrizado en la sección `"sitio"` de `productos.json`:
+## Etiquetas comerciales y condición de pago
 
-1. **Si cambiás tu `@username` en GitHub:** actualizá `"usuarioGithub"` y `"urlBase"` en `productos.json`, y el `<link rel="canonical">` / `og:url` de `index.html`.
-2. **Si conectás un dominio propio:** creá un archivo `CNAME` en la raíz del repo con tu dominio (ej. `controlesremotosbsas.com.ar`), activalo en *Settings → Pages → Custom domain* y completá `"dominioPropio"` en `productos.json`.
+En `productos.json`, cada producto admite:
+- `"codigo"`: código técnico mostrado en tipografía monoespaciada (`JetBrains Mono`).
+- `"insignia"`: `"Retiro en local"` (verde), `"Nuevo"` (cian) u `"Oferta"` (naranja).
+- En `"tienda"`, `"condicionPrecio"` y `"condicionConsultar"` controlan el texto debajo del precio (`Efectivo / transferencia · Tarjeta: consultar`).
 
-## Pendientes para completar
+## Identidad visual (Opción A — Tecnológica)
 
-- [ ] **Logo del local:** subilo a `images/logo.png` y completá `"logo": "images/logo.png"` en `productos.json`.
-- [ ] **Fotos del local y de cada producto:** subí las imágenes reales a `images/` y completá `"imagen": "images/archivo.jpg"` en cada artículo.
-- [ ] **Enlace exacto de la ficha de Google Maps:** pegá tu link corto (`maps.app.goo.gl/...`) en `"mapaUrl"`.
+- **60% Grafito `#181B20` | 30% Blanco humo `#F4F6F8` | 10% Cian eléctrico `#00C2FF`**.
+- **Tipografías:** `Montserrat` (títulos), `Plus Jakarta Sans` (subtítulos y precios), `JetBrains Mono` (códigos y referencias).
+- Alternativa Opción B: cambiá `"tema": "tecnologica"` por `"tema": "comercial"` en `productos.json`.
 
-## Categorías actuales (65 productos verificados)
+## Nota sobre GitHub Pages (`controlesremotos`)
 
-1. **Auriculares** (18)
-2. **Micrófonos** (3)
-3. **Mouses** (12)
-4. **Teclados y Combos** (14)
-5. **Cargadores, Cables y Accesorios** (18)
+Todas las rutas y metadatos (`canonical`, `og:url`, `sitio.urlBase`) ya apuntan a `https://controlesremotos.github.io/controles-remotos-bsas/`. Cuando renombres tu usuario de GitHub a `controlesremotos` (en *Settings → Account → Change username*), esa dirección quedará activa automáticamente.

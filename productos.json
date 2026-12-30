@@ -1,8 +1,8 @@
 {
   "sitio": {
-    "urlBase": "https://gonzalobonanni-maker.github.io/controles-remotos-bsas/",
+    "urlBase": "https://controlesremotos.github.io/controles-remotos-bsas/",
     "dominioPropio": "",
-    "usuarioGithub": "gonzalobonanni-maker",
+    "usuarioGithub": "controlesremotos",
     "repositorio": "controles-remotos-bsas",
     "tema": "tecnologica",
     "logo": ""
@@ -27,49 +27,59 @@
     "horarios": "Lun a Vie 9:30 a 13:00 y 16:30 a 20:00 · Sáb 9:30 a 13:30",
     "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Controles+Remotos+Bs+As+Av.+Pte.+J.+D.+Per%C3%B3n+1045+Mu%C3%B1iz+Buenos+Aires",
     "ultimaActualizacion": "Diciembre 2026",
-    "aviso": "Precios expresados en pesos argentinos (ARS), sujetos a modificación sin previo aviso. Donde dice Consultar, confirmá precio y stock por WhatsApp."
+    "aviso": "Precios expresados en pesos argentinos (ARS), sujetos a modificación sin previo aviso. Donde dice Consultar, confirmá precio y stock por WhatsApp.",
+    "condicionPrecio": "Efectivo / transferencia · Tarjeta: consultar",
+    "condicionConsultar": "Efectivo, transferencia o tarjeta",
+    "zonaCorta": "Muñiz • Av. Pte. J. D. Perón 1045"
   },
   "rubros": [
     {
-      "id": "auriculares",
-      "nombre": "Auriculares",
-      "bajada": "Bluetooth, TWS, gamer y con cable",
-      "descripcion": "Over-ear inalámbricos, TWS con estuche de carga, headsets gamer USB / 3.5 mm y modelos in-ear con cable.",
+      "id": "controles-remotos",
+      "nombre": "Controles Remotos",
+      "bajada": "TV, Smart TV, Aire y Audio",
+      "descripcion": "Mandanos foto de tu control o modelo de TV / aire por WhatsApp para confirmar stock al instante.",
+      "icono": "remote"
+    },
+    {
+      "id": "audio",
+      "nombre": "Audio",
+      "bajada": "Auriculares y micrófonos",
+      "descripcion": "Bluetooth over-ear, TWS inalámbricos, in-ear con cable y micrófonos condensador o lavalier.",
       "icono": "headphones"
     },
     {
-      "id": "microfonos",
-      "nombre": "Micrófonos",
-      "bajada": "Condensador, 3.5 mm y lavalier",
-      "descripcion": "Micrófonos para streaming, PC, videollamadas, grabación de voz y videos con celular.",
-      "icono": "mic"
+      "id": "gamer",
+      "nombre": "Gamer",
+      "bajada": "Headsets, mouses y RGB",
+      "descripcion": "Auriculares gamer, mouses ópticos RGB, teclados mecánicos TKL, combos LED y accesorios PS3.",
+      "icono": "gamepad"
     },
     {
-      "id": "mouses",
-      "nombre": "Mouses",
-      "bajada": "Gamer, oficina e inalámbricos",
-      "descripcion": "Mouses con cable USB, inalámbricos 2.4 GHz / Bluetooth y modelos gamer RGB de marcas reconocidas.",
-      "icono": "mouse"
-    },
-    {
-      "id": "teclados-combos",
-      "nombre": "Teclados y Combos",
-      "bajada": "Mecánicos, inalámbricos y sets",
-      "descripcion": "Teclados gamer mecánicos TKL, teclados Bluetooth, pads numéricos y combos de teclado + mouse.",
+      "id": "perifericos",
+      "nombre": "Periféricos",
+      "bajada": "Oficina, hogar y combos",
+      "descripcion": "Mouses clásicos e inalámbricos, teclados multimedia, pads numéricos y combos teclado + mouse.",
       "icono": "keyboard"
     },
     {
-      "id": "cargadores-cables-accesorios",
-      "nombre": "Cargadores, Cables y Accesorios",
-      "bajada": "Pared, auto, cables e iluminación",
-      "descripcion": "Cargadores rápidos PD, de auto 12V-24V, cables USB-C / Lightning / Micro USB, protectores de lentes y tira LED neón.",
+      "id": "cargadores",
+      "nombre": "Cargadores",
+      "bajada": "Pared PD y auto 12V-24V",
+      "descripcion": "Cargadores rápidos Power Delivery de 20W a 65W, doble USB y cargadores para auto.",
+      "icono": "zap"
+    },
+    {
+      "id": "seguridad-cables",
+      "nombre": "Seguridad/Cables",
+      "bajada": "Cables y protectores",
+      "descripcion": "Cables USB-C, Lightning, Micro USB, carga turbo 120W y protectores de lentes Camera Film.",
       "icono": "cable"
     }
   ],
   "productos": [
     {
       "id": "aur-motorola-moto-xt220",
-      "rubro": "auriculares",
+      "rubro": "audio",
       "categoria": "Auriculares",
       "tipo": "Over-ear BT",
       "marca": "Motorola",
@@ -77,11 +87,21 @@
       "especificacion": "Bluetooth, almohadillas acolchadas, diseño plegable.",
       "precio": 45000,
       "imagen": "",
-      "palabrasClave": ["auricular", "bluetooth", "inalambrico", "vincha", "plegable", "motorola", "xt220"]
+      "palabrasClave": [
+        "auricular",
+        "bluetooth",
+        "inalambrico",
+        "vincha",
+        "plegable",
+        "motorola",
+        "xt220"
+      ],
+      "codigo": "XT220",
+      "insignia": "Retiro en local"
     },
     {
       "id": "aur-noga-aris",
-      "rubro": "auriculares",
+      "rubro": "audio",
       "categoria": "Auriculares",
       "tipo": "Over-ear BT",
       "marca": "Noga",
@@ -89,11 +109,22 @@
       "especificacion": "Inalámbrico Bluetooth, vincha acolchada, control integrado (negro, gris, crema).",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["auricular", "bluetooth", "noga", "aris", "ng-920bt", "ng-a900bt", "ng-a910bt", "vincha"]
+      "palabrasClave": [
+        "auricular",
+        "bluetooth",
+        "noga",
+        "aris",
+        "ng-920bt",
+        "ng-a900bt",
+        "ng-a910bt",
+        "vincha"
+      ],
+      "codigo": "NG-920BT / NG-A900BT / NG-A910BT",
+      "insignia": "Retiro en local"
     },
     {
       "id": "aur-netmak-violeta",
-      "rubro": "auriculares",
+      "rubro": "audio",
       "categoria": "Auriculares",
       "tipo": "Over-ear BT",
       "marca": "Netmak",
@@ -101,11 +132,21 @@
       "especificacion": "Bluetooth, hasta 10 h de batería, entrada auxiliar y lector MP3/MicroSD.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["auricular", "bluetooth", "netmak", "violeta", "mp3", "microsd", "auxiliar"]
+      "palabrasClave": [
+        "auricular",
+        "bluetooth",
+        "netmak",
+        "violeta",
+        "mp3",
+        "microsd",
+        "auxiliar"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "aur-p47-wireless",
-      "rubro": "auriculares",
+      "rubro": "audio",
       "categoria": "Auriculares",
       "tipo": "Over-ear BT",
       "marca": "P47",
@@ -113,11 +154,20 @@
       "especificacion": "Bluetooth 5.0 + EDR, plegables, entrada auxiliar y ranura para tarjeta.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["auricular", "bluetooth", "p47", "wireless", "plegable", "microsd"]
+      "palabrasClave": [
+        "auricular",
+        "bluetooth",
+        "p47",
+        "wireless",
+        "plegable",
+        "microsd"
+      ],
+      "codigo": "P47",
+      "insignia": "Retiro en local"
     },
     {
       "id": "aur-legatus-wireless",
-      "rubro": "auriculares",
+      "rubro": "audio",
       "categoria": "Auriculares",
       "tipo": "Over-ear BT",
       "marca": "Legatus",
@@ -125,11 +175,19 @@
       "especificacion": "Bluetooth over-ear con vincha regulable.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["auricular", "bluetooth", "legatus", "wireless", "vincha"]
+      "palabrasClave": [
+        "auricular",
+        "bluetooth",
+        "legatus",
+        "wireless",
+        "vincha"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "aur-noga-twins",
-      "rubro": "auriculares",
+      "rubro": "audio",
       "categoria": "Auriculares",
       "tipo": "TWS / In-ear",
       "marca": "Noga",
@@ -137,11 +195,21 @@
       "especificacion": "True Wireless Stereo Bluetooth, baja latencia, estuche cargador.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["auricular", "tws", "noga", "twins", "inalambrico", "bluetooth", "estuche"]
+      "palabrasClave": [
+        "auricular",
+        "tws",
+        "noga",
+        "twins",
+        "inalambrico",
+        "bluetooth",
+        "estuche"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "aur-havit-tw947",
-      "rubro": "auriculares",
+      "rubro": "audio",
       "categoria": "Auriculares",
       "tipo": "TWS / In-ear",
       "marca": "Havit",
@@ -149,11 +217,20 @@
       "especificacion": "TWS Bluetooth con estuche cargador compacto.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["auricular", "tws", "havit", "tw947", "bluetooth", "in-ear"]
+      "palabrasClave": [
+        "auricular",
+        "tws",
+        "havit",
+        "tw947",
+        "bluetooth",
+        "in-ear"
+      ],
+      "codigo": "TW947",
+      "insignia": "Retiro en local"
     },
     {
       "id": "aur-havit-tw970-life01",
-      "rubro": "auriculares",
+      "rubro": "audio",
       "categoria": "Auriculares",
       "tipo": "TWS / In-ear",
       "marca": "Havit",
@@ -161,11 +238,21 @@
       "especificacion": "True Wireless Stereo con estuche de carga y control táctil.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["auricular", "tws", "havit", "tw970", "life 01", "tactil", "bluetooth"]
+      "palabrasClave": [
+        "auricular",
+        "tws",
+        "havit",
+        "tw970",
+        "life 01",
+        "tactil",
+        "bluetooth"
+      ],
+      "codigo": "TW970 / Life 01",
+      "insignia": "Retiro en local"
     },
     {
       "id": "aur-a6s-e6s-tws",
-      "rubro": "auriculares",
+      "rubro": "audio",
       "categoria": "Auriculares",
       "tipo": "TWS / In-ear",
       "marca": "A6S / E6S",
@@ -173,11 +260,21 @@
       "especificacion": "Bluetooth 5.1 compactos con estuche de carga digital/LED.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["auricular", "tws", "a6s", "e6s", "bluetooth", "led", "digital"]
+      "palabrasClave": [
+        "auricular",
+        "tws",
+        "a6s",
+        "e6s",
+        "bluetooth",
+        "led",
+        "digital"
+      ],
+      "codigo": "A6S / E6S",
+      "insignia": "Retiro en local"
     },
     {
       "id": "aur-havit-h2230e",
-      "rubro": "auriculares",
+      "rubro": "gamer",
       "categoria": "Auriculares",
       "tipo": "Gamer cable",
       "marca": "Havit",
@@ -185,11 +282,22 @@
       "especificacion": "Conector 3.5 mm, micrófono desmontable, altavoces de 50 mm.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["auricular", "gamer", "havit", "gamenote", "h2230e", "3.5mm", "microfono", "headset"]
+      "palabrasClave": [
+        "auricular",
+        "gamer",
+        "havit",
+        "gamenote",
+        "h2230e",
+        "3.5mm",
+        "microfono",
+        "headset"
+      ],
+      "codigo": "H2230E",
+      "insignia": "Retiro en local"
     },
     {
       "id": "aur-havit-h2230u",
-      "rubro": "auriculares",
+      "rubro": "gamer",
       "categoria": "Auriculares",
       "tipo": "Gamer cable",
       "marca": "Havit",
@@ -197,11 +305,22 @@
       "especificacion": "Cable USB, sonido virtual 7.1, micrófono integrado.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["auricular", "gamer", "havit", "gamenote", "h2230u", "usb", "7.1", "microfono"]
+      "palabrasClave": [
+        "auricular",
+        "gamer",
+        "havit",
+        "gamenote",
+        "h2230u",
+        "usb",
+        "7.1",
+        "microfono"
+      ],
+      "codigo": "H2230U",
+      "insignia": "Retiro en local"
     },
     {
       "id": "aur-raptor-shadow-core",
-      "rubro": "auriculares",
+      "rubro": "gamer",
       "categoria": "Auriculares",
       "tipo": "Gamer cable",
       "marca": "Raptor",
@@ -209,11 +328,21 @@
       "especificacion": "Conector 3.5 mm + iluminación RGB, sonido envolvente.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["auricular", "gamer", "raptor", "shadow core", "rgb", "3.5mm", "headset"]
+      "palabrasClave": [
+        "auricular",
+        "gamer",
+        "raptor",
+        "shadow core",
+        "rgb",
+        "3.5mm",
+        "headset"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "aur-noga-stormer-st704",
-      "rubro": "auriculares",
+      "rubro": "gamer",
       "categoria": "Auriculares",
       "tipo": "Gamer cable",
       "marca": "Noga",
@@ -221,11 +350,23 @@
       "especificacion": "Micrófono, RGB, conector 3.5 mm TRRS (PC y consolas).",
       "precio": 47000,
       "imagen": "",
-      "palabrasClave": ["auricular", "gamer", "noga", "stormer", "st-704", "rgb", "trrs", "pc", "consola"]
+      "palabrasClave": [
+        "auricular",
+        "gamer",
+        "noga",
+        "stormer",
+        "st-704",
+        "rgb",
+        "trrs",
+        "pc",
+        "consola"
+      ],
+      "codigo": "ST-704",
+      "insignia": "Retiro en local"
     },
     {
       "id": "aur-noga-voice-ngv400",
-      "rubro": "auriculares",
+      "rubro": "gamer",
       "categoria": "Auriculares",
       "tipo": "Gamer / Chat",
       "marca": "Noga",
@@ -233,11 +374,22 @@
       "especificacion": "Liviano con micrófono para PC, videollamadas y gaming.",
       "precio": 17000,
       "imagen": "",
-      "palabrasClave": ["auricular", "noga", "voice", "ngv-400", "chat", "videollamada", "pc", "gaming"]
+      "palabrasClave": [
+        "auricular",
+        "noga",
+        "voice",
+        "ngv-400",
+        "chat",
+        "videollamada",
+        "pc",
+        "gaming"
+      ],
+      "codigo": "NGV-400",
+      "insignia": "Retiro en local"
     },
     {
       "id": "aur-jbl-inear-cable",
-      "rubro": "auriculares",
+      "rubro": "audio",
       "categoria": "Auriculares",
       "tipo": "Con cable",
       "marca": "JBL",
@@ -245,11 +397,20 @@
       "especificacion": "Auricular con cable y micrófono para manos libres.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["auricular", "jbl", "in-ear", "cable", "microfono", "manos libres"]
+      "palabrasClave": [
+        "auricular",
+        "jbl",
+        "in-ear",
+        "cable",
+        "microfono",
+        "manos libres"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "aur-philips-inear-cable",
-      "rubro": "auriculares",
+      "rubro": "audio",
       "categoria": "Auriculares",
       "tipo": "Con cable",
       "marca": "Philips",
@@ -257,11 +418,20 @@
       "especificacion": "Sonido reforzado de graves (Bass Sound).",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["auricular", "philips", "in-ear", "cable", "bass", "graves"]
+      "palabrasClave": [
+        "auricular",
+        "philips",
+        "in-ear",
+        "cable",
+        "bass",
+        "graves"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "aur-soul-s389",
-      "rubro": "auriculares",
+      "rubro": "audio",
       "categoria": "Auriculares",
       "tipo": "Con cable",
       "marca": "Soul",
@@ -269,11 +439,20 @@
       "especificacion": "In-ear con cable plano/resistente y micrófono.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["auricular", "soul", "s389", "in-ear", "cable plano", "microfono"]
+      "palabrasClave": [
+        "auricular",
+        "soul",
+        "s389",
+        "in-ear",
+        "cable plano",
+        "microfono"
+      ],
+      "codigo": "S389",
+      "insignia": "Retiro en local"
     },
     {
       "id": "aur-sk-aur4",
-      "rubro": "auriculares",
+      "rubro": "audio",
       "categoria": "Auriculares",
       "tipo": "Con cable",
       "marca": "SK",
@@ -281,11 +460,19 @@
       "especificacion": "Auricular con cable tipo flat ear.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["auricular", "sk-aur4", "heavy bass", "flat ear", "cable"]
+      "palabrasClave": [
+        "auricular",
+        "sk-aur4",
+        "heavy bass",
+        "flat ear",
+        "cable"
+      ],
+      "codigo": "SK-AUR4",
+      "insignia": "Retiro en local"
     },
     {
       "id": "mic-noga-streamer",
-      "rubro": "microfonos",
+      "rubro": "audio",
       "categoria": "Micrófonos",
       "tipo": "Condensador",
       "marca": "Noga",
@@ -293,11 +480,21 @@
       "especificacion": "Unidireccional, con brazo articulado, filtro antipop y soporte.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["microfono", "noga", "streamer", "condensador", "brazo", "antipop", "podcast"]
+      "palabrasClave": [
+        "microfono",
+        "noga",
+        "streamer",
+        "condensador",
+        "brazo",
+        "antipop",
+        "podcast"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "mic-noga-condensador-35",
-      "rubro": "microfonos",
+      "rubro": "audio",
       "categoria": "Micrófonos",
       "tipo": "3.5 mm",
       "marca": "Noga",
@@ -305,11 +502,20 @@
       "especificacion": "Plug 3.5 mm con soporte para escritorio/mano.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["microfono", "noga", "condensador", "3.5mm", "escritorio", "pc"]
+      "palabrasClave": [
+        "microfono",
+        "noga",
+        "condensador",
+        "3.5mm",
+        "escritorio",
+        "pc"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "mic-netmak-lavalier",
-      "rubro": "microfonos",
+      "rubro": "audio",
       "categoria": "Micrófonos",
       "tipo": "Lavalier",
       "marca": "Netmak",
@@ -317,11 +523,21 @@
       "especificacion": "Corbatero plug-and-play para celular, video y streaming.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["microfono", "netmak", "inalambrico", "lavalier", "corbatero", "celular", "video"]
+      "palabrasClave": [
+        "microfono",
+        "netmak",
+        "inalambrico",
+        "lavalier",
+        "corbatero",
+        "celular",
+        "video"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "mou-logitech-g203",
-      "rubro": "mouses",
+      "rubro": "gamer",
       "categoria": "Mouses",
       "tipo": "Cable USB",
       "marca": "Logitech",
@@ -329,11 +545,21 @@
       "especificacion": "Gamer RGB Lightsync, sensor óptico de alta precisión.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["mouse", "logitech", "g203", "gamer", "rgb", "lightsync", "usb"]
+      "palabrasClave": [
+        "mouse",
+        "logitech",
+        "g203",
+        "gamer",
+        "rgb",
+        "lightsync",
+        "usb"
+      ],
+      "codigo": "G203",
+      "insignia": "Retiro en local"
     },
     {
       "id": "mou-redragon-mirage",
-      "rubro": "mouses",
+      "rubro": "gamer",
       "categoria": "Mouses",
       "tipo": "Cable USB",
       "marca": "Redragon",
@@ -341,11 +567,20 @@
       "especificacion": "Mouse gamer óptico con diseño ergonómico.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["mouse", "redragon", "mirage", "gamer", "optico", "usb"]
+      "palabrasClave": [
+        "mouse",
+        "redragon",
+        "mirage",
+        "gamer",
+        "optico",
+        "usb"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "mou-redragon-storm-grip",
-      "rubro": "mouses",
+      "rubro": "gamer",
       "categoria": "Mouses",
       "tipo": "Cable USB",
       "marca": "Redragon",
@@ -353,11 +588,21 @@
       "especificacion": "8000 DPI, 9 botones programables.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["mouse", "redragon", "storm grip", "gamer", "8000 dpi", "botones", "usb"]
+      "palabrasClave": [
+        "mouse",
+        "redragon",
+        "storm grip",
+        "gamer",
+        "8000 dpi",
+        "botones",
+        "usb"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "mou-noga-stormer-led",
-      "rubro": "mouses",
+      "rubro": "gamer",
       "categoria": "Mouses",
       "tipo": "Cable USB",
       "marca": "Noga",
@@ -365,11 +610,22 @@
       "especificacion": "Iluminación LED (negro y naranja).",
       "precio": 13000,
       "imagen": "",
-      "palabrasClave": ["mouse", "noga", "stormer", "led", "colors", "naranja", "gamer", "usb"]
+      "palabrasClave": [
+        "mouse",
+        "noga",
+        "stormer",
+        "led",
+        "colors",
+        "naranja",
+        "gamer",
+        "usb"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "mou-noga-stormer-wind-rgb",
-      "rubro": "mouses",
+      "rubro": "gamer",
       "categoria": "Mouses",
       "tipo": "Cable USB",
       "marca": "Noga",
@@ -377,11 +633,22 @@
       "especificacion": "Iluminación RGB, hasta 3500 DPI.",
       "precio": 32000,
       "imagen": "",
-      "palabrasClave": ["mouse", "noga", "stormer", "wind", "rgb", "3500 dpi", "gamer", "usb"]
+      "palabrasClave": [
+        "mouse",
+        "noga",
+        "stormer",
+        "wind",
+        "rgb",
+        "3500 dpi",
+        "gamer",
+        "usb"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "mou-genius-dx110",
-      "rubro": "mouses",
+      "rubro": "perifericos",
       "categoria": "Mouses",
       "tipo": "Cable USB",
       "marca": "Genius",
@@ -389,11 +656,21 @@
       "especificacion": "Óptico clásico ambidiestro Plug & Play.",
       "precio": 13000,
       "imagen": "",
-      "palabrasClave": ["mouse", "genius", "dx-110", "optico", "usb", "oficina", "pc"]
+      "palabrasClave": [
+        "mouse",
+        "genius",
+        "dx-110",
+        "optico",
+        "usb",
+        "oficina",
+        "pc"
+      ],
+      "codigo": "DX-110",
+      "insignia": "Retiro en local"
     },
     {
       "id": "mou-logitech-m90",
-      "rubro": "mouses",
+      "rubro": "perifericos",
       "categoria": "Mouses",
       "tipo": "Cable USB",
       "marca": "Logitech",
@@ -401,11 +678,21 @@
       "especificacion": "Óptico de instalación directa para PC o notebook.",
       "precio": 15000,
       "imagen": "",
-      "palabrasClave": ["mouse", "logitech", "m90", "optico", "usb", "notebook", "pc"]
+      "palabrasClave": [
+        "mouse",
+        "logitech",
+        "m90",
+        "optico",
+        "usb",
+        "notebook",
+        "pc"
+      ],
+      "codigo": "M90",
+      "insignia": "Retiro en local"
     },
     {
       "id": "mou-multi-mp100",
-      "rubro": "mouses",
+      "rubro": "perifericos",
       "categoria": "Mouses",
       "tipo": "Cable USB",
       "marca": "Multi",
@@ -413,11 +700,20 @@
       "especificacion": "Óptico compacto Plug & Play.",
       "precio": 13000,
       "imagen": "",
-      "palabrasClave": ["mouse", "multi", "mp100", "optico", "usb", "compacto"]
+      "palabrasClave": [
+        "mouse",
+        "multi",
+        "mp100",
+        "optico",
+        "usb",
+        "compacto"
+      ],
+      "codigo": "MP100",
+      "insignia": "Retiro en local"
     },
     {
       "id": "mou-netmak-optimize-m640",
-      "rubro": "mouses",
+      "rubro": "perifericos",
       "categoria": "Mouses",
       "tipo": "2.4 GHz + BT",
       "marca": "Netmak",
@@ -425,11 +721,21 @@
       "especificacion": "Inalámbrico dual, blanco y negro.",
       "precio": 21000,
       "imagen": "",
-      "palabrasClave": ["mouse", "netmak", "optimize", "m640", "inalambrico", "bluetooth", "2.4ghz"]
+      "palabrasClave": [
+        "mouse",
+        "netmak",
+        "optimize",
+        "m640",
+        "inalambrico",
+        "bluetooth",
+        "2.4ghz"
+      ],
+      "codigo": "M640",
+      "insignia": "Retiro en local"
     },
     {
       "id": "mou-genius-nx7000x",
-      "rubro": "mouses",
+      "rubro": "perifericos",
       "categoria": "Mouses",
       "tipo": "Inalámbrico",
       "marca": "Genius",
@@ -437,11 +743,20 @@
       "especificacion": "Receptor USB, diseño portátil.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["mouse", "genius", "nx-7000x", "inalambrico", "usb", "portatil"]
+      "palabrasClave": [
+        "mouse",
+        "genius",
+        "nx-7000x",
+        "inalambrico",
+        "usb",
+        "portatil"
+      ],
+      "codigo": "NX-7000X",
+      "insignia": "Retiro en local"
     },
     {
       "id": "mou-logitech-m170",
-      "rubro": "mouses",
+      "rubro": "perifericos",
       "categoria": "Mouses",
       "tipo": "Inalámbrico",
       "marca": "Logitech",
@@ -449,11 +764,20 @@
       "especificacion": "Compacto, Plug & Play de largo alcance.",
       "precio": 22000,
       "imagen": "",
-      "palabrasClave": ["mouse", "logitech", "m170", "inalambrico", "usb", "notebook"]
+      "palabrasClave": [
+        "mouse",
+        "logitech",
+        "m170",
+        "inalambrico",
+        "usb",
+        "notebook"
+      ],
+      "codigo": "M170",
+      "insignia": "Retiro en local"
     },
     {
       "id": "mou-noga-inalambrico",
-      "rubro": "mouses",
+      "rubro": "perifericos",
       "categoria": "Mouses",
       "tipo": "Inalámbrico",
       "marca": "Noga",
@@ -461,11 +785,19 @@
       "especificacion": "Receptor USB, caja azul, ergonómico.",
       "precio": 16500,
       "imagen": "",
-      "palabrasClave": ["mouse", "noga", "inalambrico", "usb", "ergonomico"]
+      "palabrasClave": [
+        "mouse",
+        "noga",
+        "inalambrico",
+        "usb",
+        "ergonomico"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "tec-logitech-k835-tkl",
-      "rubro": "teclados-combos",
+      "rubro": "gamer",
       "categoria": "Teclados y Combos",
       "tipo": "Cable USB",
       "marca": "Logitech",
@@ -473,11 +805,21 @@
       "especificacion": "Mecánico compacto sin pad numérico, chasis de aluminio.",
       "precio": 110000,
       "imagen": "",
-      "palabrasClave": ["teclado", "logitech", "k835", "tkl", "mecanico", "aluminio", "usb"]
+      "palabrasClave": [
+        "teclado",
+        "logitech",
+        "k835",
+        "tkl",
+        "mecanico",
+        "aluminio",
+        "usb"
+      ],
+      "codigo": "K835 TKL",
+      "insignia": "Retiro en local"
     },
     {
       "id": "tec-redragon-deimos",
-      "rubro": "teclados-combos",
+      "rubro": "gamer",
       "categoria": "Teclados y Combos",
       "tipo": "Gamer",
       "marca": "Redragon",
@@ -485,11 +827,21 @@
       "especificacion": "Mecánico/compacto con iluminación Chroma RGB.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["teclado", "redragon", "deimos", "gamer", "mecanico", "rgb", "chroma"]
+      "palabrasClave": [
+        "teclado",
+        "redragon",
+        "deimos",
+        "gamer",
+        "mecanico",
+        "rgb",
+        "chroma"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "tec-redragon-dark-avenger",
-      "rubro": "teclados-combos",
+      "rubro": "gamer",
       "categoria": "Teclados y Combos",
       "tipo": "Gamer TKL",
       "marca": "Redragon",
@@ -497,11 +849,21 @@
       "especificacion": "Mecánico TKL con iluminación RGB.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["teclado", "redragon", "dark avenger", "gamer", "tkl", "mecanico", "rgb"]
+      "palabrasClave": [
+        "teclado",
+        "redragon",
+        "dark avenger",
+        "gamer",
+        "tkl",
+        "mecanico",
+        "rgb"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "tec-kosmo-gaming",
-      "rubro": "teclados-combos",
+      "rubro": "gamer",
       "categoria": "Teclados y Combos",
       "tipo": "Cable USB",
       "marca": "Kosmo",
@@ -509,11 +871,20 @@
       "especificacion": "Completo de 105 teclas con funciones multimedia FN.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["teclado", "kosmo", "gaming", "usb", "multimedia", "105 teclas"]
+      "palabrasClave": [
+        "teclado",
+        "kosmo",
+        "gaming",
+        "usb",
+        "multimedia",
+        "105 teclas"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "tec-xemoki-xkgk807",
-      "rubro": "teclados-combos",
+      "rubro": "gamer",
       "categoria": "Teclados y Combos",
       "tipo": "Combo gamer",
       "marca": "Xemoki",
@@ -521,11 +892,21 @@
       "especificacion": "Teclado + mouse con retroiluminación LED.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["teclado", "mouse", "combo", "gamer", "xemoki", "xk-gk807", "led"]
+      "palabrasClave": [
+        "teclado",
+        "mouse",
+        "combo",
+        "gamer",
+        "xemoki",
+        "xk-gk807",
+        "led"
+      ],
+      "codigo": "XK-GK807",
+      "insignia": "Retiro en local"
     },
     {
       "id": "tec-genius-copilot-kb7123",
-      "rubro": "teclados-combos",
+      "rubro": "perifericos",
       "categoria": "Teclados y Combos",
       "tipo": "Inalámbrico",
       "marca": "Genius",
@@ -533,11 +914,20 @@
       "especificacion": "Apoyamuñecas y tecla dedicada Copilot AI.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["teclado", "genius", "copilot", "kb-7123", "inalambrico", "apoyamunecas"]
+      "palabrasClave": [
+        "teclado",
+        "genius",
+        "copilot",
+        "kb-7123",
+        "inalambrico",
+        "apoyamunecas"
+      ],
+      "codigo": "KB-7123",
+      "insignia": "Retiro en local"
     },
     {
       "id": "tec-philips-k624",
-      "rubro": "teclados-combos",
+      "rubro": "perifericos",
       "categoria": "Teclados y Combos",
       "tipo": "Inalámbrico",
       "marca": "Philips",
@@ -545,11 +935,20 @@
       "especificacion": "Bluetooth multidispositivo compacto.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["teclado", "philips", "k624", "inalambrico", "bluetooth", "compacto"]
+      "palabrasClave": [
+        "teclado",
+        "philips",
+        "k624",
+        "inalambrico",
+        "bluetooth",
+        "compacto"
+      ],
+      "codigo": "K624",
+      "insignia": "Retiro en local"
     },
     {
       "id": "tec-philips-c254",
-      "rubro": "teclados-combos",
+      "rubro": "perifericos",
       "categoria": "Teclados y Combos",
       "tipo": "Combo cable",
       "marca": "Philips",
@@ -557,11 +956,21 @@
       "especificacion": "Teclado + mouse con cable USB.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["teclado", "mouse", "combo", "philips", "c254", "usb", "cable"]
+      "palabrasClave": [
+        "teclado",
+        "mouse",
+        "combo",
+        "philips",
+        "c254",
+        "usb",
+        "cable"
+      ],
+      "codigo": "C254",
+      "insignia": "Retiro en local"
     },
     {
       "id": "tec-noga-nkb-q40-q50",
-      "rubro": "teclados-combos",
+      "rubro": "perifericos",
       "categoria": "Teclados y Combos",
       "tipo": "Inalámbrico / USB",
       "marca": "Noga",
@@ -569,11 +978,22 @@
       "especificacion": "Dual 2.4G/BT con soporte para celular (y versión multimedia RGB).",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["teclado", "noga", "nkb-q40", "nkb-q50", "bluetooth", "2.4g", "usb", "rgb"]
+      "palabrasClave": [
+        "teclado",
+        "noga",
+        "nkb-q40",
+        "nkb-q50",
+        "bluetooth",
+        "2.4g",
+        "usb",
+        "rgb"
+      ],
+      "codigo": "NKB-Q40 / NKB-Q50",
+      "insignia": "Retiro en local"
     },
     {
       "id": "tec-noga-nkb-9800-8800",
-      "rubro": "teclados-combos",
+      "rubro": "perifericos",
       "categoria": "Teclados y Combos",
       "tipo": "Combo 2.4G",
       "marca": "Noga",
@@ -581,11 +1001,22 @@
       "especificacion": "Teclado teclas redondas retro + mouse inalámbrico.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["teclado", "mouse", "combo", "noga", "nkb-9800", "nkb-8800", "retro", "inalambrico"]
+      "palabrasClave": [
+        "teclado",
+        "mouse",
+        "combo",
+        "noga",
+        "nkb-9800",
+        "nkb-8800",
+        "retro",
+        "inalambrico"
+      ],
+      "codigo": "NKB-9800 / NKB-8800",
+      "insignia": "Retiro en local"
     },
     {
       "id": "tec-a2000-wireless-set",
-      "rubro": "teclados-combos",
+      "rubro": "perifericos",
       "categoria": "Teclados y Combos",
       "tipo": "Combo inalámbrico",
       "marca": "A2000",
@@ -593,11 +1024,22 @@
       "especificacion": "Teclado compacto + mouse (rosa/pastel).",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["teclado", "mouse", "combo", "a2000", "wireless", "inalambrico", "rosa", "pastel"]
+      "palabrasClave": [
+        "teclado",
+        "mouse",
+        "combo",
+        "a2000",
+        "wireless",
+        "inalambrico",
+        "rosa",
+        "pastel"
+      ],
+      "codigo": "A2000",
+      "insignia": "Retiro en local"
     },
     {
       "id": "tec-global-k227bkmediausb",
-      "rubro": "teclados-combos",
+      "rubro": "perifericos",
       "categoria": "Teclados y Combos",
       "tipo": "Cable USB",
       "marca": "Global",
@@ -605,11 +1047,19 @@
       "especificacion": "Teclado multimedia estándar.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["teclado", "global", "k227bkmediausb", "multimedia", "usb"]
+      "palabrasClave": [
+        "teclado",
+        "global",
+        "k227bkmediausb",
+        "multimedia",
+        "usb"
+      ],
+      "codigo": "K227BKMEDIAUSB",
+      "insignia": "Retiro en local"
     },
     {
       "id": "tec-havit-kb278gcm-sp",
-      "rubro": "teclados-combos",
+      "rubro": "perifericos",
       "categoria": "Teclados y Combos",
       "tipo": "Combo 2.4G",
       "marca": "Havit",
@@ -617,11 +1067,21 @@
       "especificacion": "Teclado + mouse inalámbricos 2.4 GHz.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["teclado", "mouse", "combo", "havit", "kb278gcm-sp", "inalambrico", "2.4g"]
+      "palabrasClave": [
+        "teclado",
+        "mouse",
+        "combo",
+        "havit",
+        "kb278gcm-sp",
+        "inalambrico",
+        "2.4g"
+      ],
+      "codigo": "KB278GCM-SP",
+      "insignia": "Retiro en local"
     },
     {
       "id": "tec-netmak-numerico",
-      "rubro": "teclados-combos",
+      "rubro": "perifericos",
       "categoria": "Teclados y Combos",
       "tipo": "Cable USB",
       "marca": "Netmak",
@@ -629,11 +1089,20 @@
       "especificacion": "Pad numérico independiente.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["teclado", "numerico", "pad", "netmak", "usb", "notebook"]
+      "palabrasClave": [
+        "teclado",
+        "numerico",
+        "pad",
+        "netmak",
+        "usb",
+        "notebook"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "acc-pro21-auto",
-      "rubro": "cargadores-cables-accesorios",
+      "rubro": "cargadores",
       "categoria": "Cargadores, Cables y Accesorios",
       "tipo": "Auto 12V-24V",
       "marca": "Pro21",
@@ -641,11 +1110,22 @@
       "especificacion": "Variantes 3.1A / 3.4A doble USB y versión 65W carga rápida.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["cargador", "auto", "pro21", "12v", "24v", "65w", "usb", "carga rapida"]
+      "palabrasClave": [
+        "cargador",
+        "auto",
+        "pro21",
+        "12v",
+        "24v",
+        "65w",
+        "usb",
+        "carga rapida"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "acc-mobile-mini-auto",
-      "rubro": "cargadores-cables-accesorios",
+      "rubro": "cargadores",
       "categoria": "Cargadores, Cables y Accesorios",
       "tipo": "Auto",
       "marca": "Mobile",
@@ -653,11 +1133,21 @@
       "especificacion": "Entrada USB y PD con iluminación.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["cargador", "auto", "mobile", "mini", "pd", "usb", "iluminacion"]
+      "palabrasClave": [
+        "cargador",
+        "auto",
+        "mobile",
+        "mini",
+        "pd",
+        "usb",
+        "iluminacion"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "acc-soul-pd-35w",
-      "rubro": "cargadores-cables-accesorios",
+      "rubro": "cargadores",
       "categoria": "Cargadores, Cables y Accesorios",
       "tipo": "Pared",
       "marca": "Soul",
@@ -665,11 +1155,21 @@
       "especificacion": "Carga rápida Power Delivery 35W.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["cargador", "pared", "soul", "pd", "35w", "power delivery", "carga rapida"]
+      "palabrasClave": [
+        "cargador",
+        "pared",
+        "soul",
+        "pd",
+        "35w",
+        "power delivery",
+        "carga rapida"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "acc-karsen-31a",
-      "rubro": "cargadores-cables-accesorios",
+      "rubro": "cargadores",
       "categoria": "Cargadores, Cables y Accesorios",
       "tipo": "Pared",
       "marca": "Karsen",
@@ -677,11 +1177,21 @@
       "especificacion": "Con cable incluido (Lightning / Micro USB).",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["cargador", "pared", "karsen", "3.1a", "2 usb", "lightning", "micro usb"]
+      "palabrasClave": [
+        "cargador",
+        "pared",
+        "karsen",
+        "3.1a",
+        "2 usb",
+        "lightning",
+        "micro usb"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "acc-legatus-50a",
-      "rubro": "cargadores-cables-accesorios",
+      "rubro": "cargadores",
       "categoria": "Cargadores, Cables y Accesorios",
       "tipo": "Pared",
       "marca": "Legatus",
@@ -689,11 +1199,20 @@
       "especificacion": "Carga rápida con cable incluido.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["cargador", "pared", "legatus", "5.0a", "2 usb", "carga rapida"]
+      "palabrasClave": [
+        "cargador",
+        "pared",
+        "legatus",
+        "5.0a",
+        "2 usb",
+        "carga rapida"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "acc-netmak-usbc",
-      "rubro": "cargadores-cables-accesorios",
+      "rubro": "cargadores",
       "categoria": "Cargadores, Cables y Accesorios",
       "tipo": "Pared",
       "marca": "Netmak",
@@ -701,11 +1220,20 @@
       "especificacion": "Carga rápida, versión simple y doble puerto.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["cargador", "pared", "netmak", "usb-c", "tipo c", "carga rapida"]
+      "palabrasClave": [
+        "cargador",
+        "pared",
+        "netmak",
+        "usb-c",
+        "tipo c",
+        "carga rapida"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "acc-mobile-65w-pd-trio",
-      "rubro": "cargadores-cables-accesorios",
+      "rubro": "cargadores",
       "categoria": "Cargadores, Cables y Accesorios",
       "tipo": "Pared",
       "marca": "Mobile",
@@ -713,11 +1241,21 @@
       "especificacion": "Super Fast Charging 65W múltiples puertos.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["cargador", "pared", "mobile", "65w", "pd", "trio", "super fast charging"]
+      "palabrasClave": [
+        "cargador",
+        "pared",
+        "mobile",
+        "65w",
+        "pd",
+        "trio",
+        "super fast charging"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "acc-noga-nga40-65w",
-      "rubro": "cargadores-cables-accesorios",
+      "rubro": "cargadores",
       "categoria": "Cargadores, Cables y Accesorios",
       "tipo": "Pared",
       "marca": "Noga",
@@ -725,11 +1263,21 @@
       "especificacion": "Alta potencia con cable USB-C.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["cargador", "pared", "noga", "nga-40", "usb-c", "65w", "cable"]
+      "palabrasClave": [
+        "cargador",
+        "pared",
+        "noga",
+        "nga-40",
+        "usb-c",
+        "65w",
+        "cable"
+      ],
+      "codigo": "NGA-40",
+      "insignia": "Retiro en local"
     },
     {
       "id": "acc-mobile-pd-45w-20w",
-      "rubro": "cargadores-cables-accesorios",
+      "rubro": "cargadores",
       "categoria": "Cargadores, Cables y Accesorios",
       "tipo": "Pared",
       "marca": "Mobile",
@@ -737,11 +1285,22 @@
       "especificacion": "Adaptadores de pared carga rápida Power Delivery.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["cargador", "pared", "mobile", "pd", "45w", "20w", "usb-c", "adaptador"]
+      "palabrasClave": [
+        "cargador",
+        "pared",
+        "mobile",
+        "pd",
+        "45w",
+        "20w",
+        "usb-c",
+        "adaptador"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "cab-sony-ps3-usb",
-      "rubro": "cargadores-cables-accesorios",
+      "rubro": "gamer",
       "categoria": "Cargadores, Cables y Accesorios",
       "tipo": "Cables",
       "marca": "Sony",
@@ -749,11 +1308,20 @@
       "especificacion": "Cable de carga rápida para joystick PS3.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["cable", "sony", "ps3", "joystick", "usb", "play 3"]
+      "palabrasClave": [
+        "cable",
+        "sony",
+        "ps3",
+        "joystick",
+        "usb",
+        "play 3"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "cab-karsen-c203-microusb",
-      "rubro": "cargadores-cables-accesorios",
+      "rubro": "seguridad-cables",
       "categoria": "Cargadores, Cables y Accesorios",
       "tipo": "Cables",
       "marca": "Karsen",
@@ -761,11 +1329,20 @@
       "especificacion": "Cable de datos y carga Micro USB.",
       "precio": 7000,
       "imagen": "",
-      "palabrasClave": ["cable", "karsen", "c-203", "micro usb", "datos", "carga"]
+      "palabrasClave": [
+        "cable",
+        "karsen",
+        "c-203",
+        "micro usb",
+        "datos",
+        "carga"
+      ],
+      "codigo": "C-203",
+      "insignia": "Retiro en local"
     },
     {
       "id": "cab-mobile-usb-lightning",
-      "rubro": "cargadores-cables-accesorios",
+      "rubro": "seguridad-cables",
       "categoria": "Cargadores, Cables y Accesorios",
       "tipo": "Cables",
       "marca": "Mobile",
@@ -773,11 +1350,20 @@
       "especificacion": "1.2 m / 2 m para iPhone.",
       "precio": 9500,
       "imagen": "",
-      "palabrasClave": ["cable", "mobile", "3.1a", "lightning", "iphone", "usb"]
+      "palabrasClave": [
+        "cable",
+        "mobile",
+        "3.1a",
+        "lightning",
+        "iphone",
+        "usb"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "cab-mobile-usb-usbc",
-      "rubro": "cargadores-cables-accesorios",
+      "rubro": "seguridad-cables",
       "categoria": "Cargadores, Cables y Accesorios",
       "tipo": "Cables",
       "marca": "Mobile",
@@ -785,11 +1371,20 @@
       "especificacion": "1.2 m / 2 m para Android / USB-C.",
       "precio": 12000,
       "imagen": "",
-      "palabrasClave": ["cable", "mobile", "3.1a", "usb-c", "tipo c", "android"]
+      "palabrasClave": [
+        "cable",
+        "mobile",
+        "3.1a",
+        "usb-c",
+        "tipo c",
+        "android"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "cab-mobile-usbc-lightning",
-      "rubro": "cargadores-cables-accesorios",
+      "rubro": "seguridad-cables",
       "categoria": "Cargadores, Cables y Accesorios",
       "tipo": "Cables",
       "marca": "Mobile",
@@ -797,11 +1392,21 @@
       "especificacion": "1.2 m para carga rápida iPhone.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["cable", "mobile", "tipo c", "usb-c", "lightning", "iphone", "carga rapida"]
+      "palabrasClave": [
+        "cable",
+        "mobile",
+        "tipo c",
+        "usb-c",
+        "lightning",
+        "iphone",
+        "carga rapida"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "cab-ganci-turbo-120w",
-      "rubro": "cargadores-cables-accesorios",
+      "rubro": "seguridad-cables",
       "categoria": "Cargadores, Cables y Accesorios",
       "tipo": "Cables",
       "marca": "Ganci",
@@ -809,11 +1414,19 @@
       "especificacion": "Alta potencia para carga turbo.",
       "precio": 12000,
       "imagen": "",
-      "palabrasClave": ["cable", "ganci", "turbo", "120w", "carga rapida"]
+      "palabrasClave": [
+        "cable",
+        "ganci",
+        "turbo",
+        "120w",
+        "carga rapida"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "cab-wibek-6a-turbo",
-      "rubro": "cargadores-cables-accesorios",
+      "rubro": "seguridad-cables",
       "categoria": "Cargadores, Cables y Accesorios",
       "tipo": "Cables",
       "marca": "Wibek",
@@ -821,11 +1434,20 @@
       "especificacion": "Cable de datos reforzado carga rápida.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["cable", "wibek", "6a", "turbo", "reforzado", "datos"]
+      "palabrasClave": [
+        "cable",
+        "wibek",
+        "6a",
+        "turbo",
+        "reforzado",
+        "datos"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "acc-camera-film-lentes",
-      "rubro": "cargadores-cables-accesorios",
+      "rubro": "seguridad-cables",
       "categoria": "Cargadores, Cables y Accesorios",
       "tipo": "Celulares",
       "marca": "Camera Film",
@@ -833,11 +1455,25 @@
       "especificacion": "Protectores de lente para iPhone (11/12, 12 Pro Max, 15) y Samsung (A16, A51).",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["protector", "lente", "camara", "camera film", "iphone", "11", "12", "15", "samsung", "a16", "a51"]
+      "palabrasClave": [
+        "protector",
+        "lente",
+        "camara",
+        "camera film",
+        "iphone",
+        "11",
+        "12",
+        "15",
+        "samsung",
+        "a16",
+        "a51"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     },
     {
       "id": "acc-led-neon-rope-rgb",
-      "rubro": "cargadores-cables-accesorios",
+      "rubro": "gamer",
       "categoria": "Cargadores, Cables y Accesorios",
       "tipo": "Iluminación",
       "marca": "LED Neon",
@@ -845,7 +1481,18 @@
       "especificacion": "Tira LED neón flexible RGB controlable.",
       "precio": 0,
       "imagen": "",
-      "palabrasClave": ["led", "neon", "rope", "light", "rgb", "5v", "tira led", "iluminacion"]
+      "palabrasClave": [
+        "led",
+        "neon",
+        "rope",
+        "light",
+        "rgb",
+        "5v",
+        "tira led",
+        "iluminacion"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
     }
   ]
 }

@@ -1,15 +1,14 @@
 /**
- * Controles Remotos Bs As — Catálogo web configurable (sin dependencias)
- * Permite configurar URL base, dominio propio, tema visual ("tecnologica" | "comercial")
- * y logo desde ./productos.json sin tocar HTML ni CSS.
+ * Controles Remotos Bs As — Catálogo comercial estilo AxA (mobile-first, sin dependencias)
+ * Configuración editable (URL, dominio propio, tema, logo, pagos y productos) en ./productos.json
  */
 (function () {
   "use strict";
 
   const DEFAULT_SITE = {
-    urlBase: "https://gonzalobonanni-maker.github.io/controles-remotos-bsas/",
+    urlBase: "https://controlesremotos.github.io/controles-remotos-bsas/",
     dominioPropio: "",
-    usuarioGithub: "gonzalobonanni-maker",
+    usuarioGithub: "controlesremotos",
     repositorio: "controles-remotos-bsas",
     tema: "tecnologica",
     logo: ""
@@ -17,10 +16,12 @@
 
   const DEFAULT_STORE = {
     nombre: "Controles Remotos Bs As",
-    subtitulo: "Auriculares, micrófonos, mouses, teclados, cargadores, cables y accesorios en Muñiz / San Miguel",
+    subtitulo: "Controles remotos, audio, gamer, periféricos, cargadores y cables en Muñiz / San Miguel",
     zona: "Muñiz / San Miguel, Buenos Aires",
+    zonaCorta: "Muñiz • Av. Pte. J. D. Perón 1045",
     direccion: "Av. Pte. J. D. Perón 1045, Muñiz",
-    zonasCobertura: ["Muñiz", "San Miguel", "Bella Vista", "José C. Paz", "Don Torcuato", "Villa de Mayo"],
+    condicionPrecio: "Efectivo / transferencia · Tarjeta: consultar",
+    condicionConsultar: "Efectivo, transferencia o tarjeta",
     whatsapp: "5491132410087",
     whatsappVisible: "+54 9 11 3241-0087",
     instagram: "@controles_remotos_bsas",
@@ -32,14 +33,15 @@
   };
 
   const RUBRO_ICONS = {
-    headphones: `<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z"/><path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>`,
-    mic: `<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>`,
-    mouse: `<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="6"/><line x1="12" y1="7" x2="12" y2="11"/></svg>`,
-    keyboard: `<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="6" y1="9" x2="6.01" y2="9"/><line x1="10" y1="9" x2="10.01" y2="9"/><line x1="14" y1="9" x2="14.01" y2="9"/><line x1="18" y1="9" x2="18.01" y2="9"/><line x1="6" y1="13" x2="6.01" y2="13"/><line x1="18" y1="13" x2="18.01" y2="13"/><line x1="9" y1="13" x2="15" y2="13"/></svg>`,
-    cable: `<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 19a1 1 0 0 1-1-1v-2a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2a1 1 0 0 1-1 1z"/><path d="M17 21v-2"/><path d="M19 14V6.5a1 1 0 0 0-7 0v11a1 1 0 0 1-7 0V10"/><path d="M21 21v-2"/><path d="M3 5V3"/><path d="M4 10a2 2 0 0 1-2-2V6a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2a2 2 0 0 1-2 2z"/><path d="M7 5V3"/></svg>`
+    remote: `<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="3"/><circle cx="12" cy="7" r="1" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="2.1"/></svg>`,
+    headphones: `<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z"/><path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>`,
+    gamepad: `<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="6" y1="12" x2="10" y2="12"/><line x1="8" y1="10" x2="8" y2="14"/><line x1="15" y1="13" x2="15.01" y2="13"/><line x1="18" y1="11" x2="18.01" y2="11"/><rect x="2" y="6" width="20" height="12" rx="4"/></svg>`,
+    keyboard: `<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="6" y1="9" x2="6.01" y2="9"/><line x1="10" y1="9" x2="10.01" y2="9"/><line x1="14" y1="9" x2="14.01" y2="9"/><line x1="18" y1="9" x2="18.01" y2="9"/><line x1="8" y1="13" x2="16" y2="13"/></svg>`,
+    zap: `<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>`,
+    cable: `<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 19a1 1 0 0 1-1-1v-2a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2a1 1 0 0 1-1 1z"/><path d="M17 21v-2"/><path d="M19 14V6.5a1 1 0 0 0-7 0v11a1 1 0 0 1-7 0V10"/><path d="M21 21v-2"/><path d="M3 5V3"/><path d="M4 10a2 2 0 0 1-2-2V6a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2a2 2 0 0 1-2 2z"/><path d="M7 5V3"/></svg>`
   };
 
-  const PLACEHOLDER_ICON = `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>`;
+  const PLACEHOLDER_ICON = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>`;
 
   const PRICE_FILTERS = [
     { id: "todos", label: "Todos" },
@@ -62,18 +64,20 @@
   const els = {
     brandMark: document.getElementById("brand-mark"),
     rubrosGrid: document.getElementById("rubros-grid"),
-    rubroFilters: document.getElementById("rubro-filters"),
     typeFilters: document.getElementById("type-filters"),
     priceFilters: document.getElementById("price-filters"),
     searchInput: document.getElementById("search-input"),
     searchClear: document.getElementById("search-clear"),
     sortSelect: document.getElementById("sort-select"),
+    catalogHeading: document.getElementById("catalog-heading"),
     resultsCount: document.getElementById("results-count"),
     resetBtn: document.getElementById("reset-filters-btn"),
     productGrid: document.getElementById("product-grid"),
     emptyState: document.getElementById("empty-state"),
+    emptyTitle: document.getElementById("empty-title"),
+    emptyDesc: document.getElementById("empty-desc"),
+    emptyWaBtn: document.getElementById("empty-whatsapp-btn"),
     emptyResetBtn: document.getElementById("empty-reset-btn"),
-    coverageList: document.getElementById("coverage-list"),
     catalogAnchor: document.getElementById("catalogo")
   };
 
@@ -119,13 +123,9 @@
 
   function getActiveCanonicalUrl() {
     const custom = String(state.site.dominioPropio || "").trim();
-    if (custom) {
-      return custom.endsWith("/") ? custom : `${custom}/`;
-    }
+    if (custom) return custom.endsWith("/") ? custom : `${custom}/`;
     const base = String(state.site.urlBase || "").trim();
-    if (base) {
-      return base.endsWith("/") ? base : `${base}/`;
-    }
+    if (base) return base.endsWith("/") ? base : `${base}/`;
     return window.location.origin + window.location.pathname;
   }
 
@@ -153,8 +153,7 @@
         addressLocality: "Muñiz, San Miguel",
         addressRegion: "Buenos Aires",
         addressCountry: "AR"
-      },
-      areaServed: s.zonasCobertura || ["Muñiz", "San Miguel"]
+      }
     };
 
     const script = document.createElement("script");
@@ -171,9 +170,7 @@
     const theme = site.tema === "comercial" ? "comercial" : "tecnologica";
     document.documentElement.setAttribute("data-theme", theme);
     const themeMeta = document.querySelector('meta[name="theme-color"]');
-    if (themeMeta) {
-      themeMeta.setAttribute("content", theme === "comercial" ? "#0F2942" : "#181B20");
-    }
+    if (themeMeta) themeMeta.setAttribute("content", theme === "comercial" ? "#0F2942" : "#181B20");
 
     const canonicalUrl = getActiveCanonicalUrl();
     const canonicalEl = document.getElementById("canonical-link");
@@ -194,26 +191,20 @@
       if (node && href) node.setAttribute("href", href);
     };
 
-    document.title = `${s.nombre} | Catálogo en Muñiz / San Miguel`;
+    document.title = `${s.nombre} | Catálogo en Muñiz`;
     setText("store-name", s.nombre);
-    setText("store-zone-top", s.zona);
-    setText("hero-address", s.direccion);
+    setText("store-zone-top", s.zonaCorta || `Muñiz • ${s.direccion}`);
     setText("store-hours-hero", s.horarios);
-    setText("coverage-address", `Te esperamos en ${s.direccion}.`);
 
     setText("footer-store-name", s.nombre);
     setText("footer-copy-name", s.nombre);
     setText("footer-copy-address", s.direccion);
     setText("footer-subtitle", s.subtitulo);
-    setText("footer-address", s.direccion || s.zona);
+    setText("footer-address", s.direccion);
     setText("footer-hours", s.horarios);
     setText("footer-wa-text", `WhatsApp: ${s.whatsappVisible || s.whatsapp}`);
     setText("footer-disclaimer", s.aviso);
     setText("current-year", String(new Date().getFullYear()));
-
-    if (els.coverageList && Array.isArray(s.zonasCobertura)) {
-      els.coverageList.innerHTML = s.zonasCobertura.map((z) => `<li>${escapeHtml(z)}</li>`).join("");
-    }
 
     const updatedEl = document.getElementById("footer-updated");
     if (updatedEl) {
@@ -240,31 +231,26 @@
     injectJsonLd(canonicalUrl);
   }
 
-  function renderRubroCards() {
+  function renderQuickCategories() {
     if (!els.rubrosGrid) return;
     els.rubrosGrid.innerHTML = state.rubros
       .map((rubro) => {
         const count = state.products.filter((p) => p.rubro === rubro.id).length;
         const active = state.rubro === rubro.id;
-        const icon = RUBRO_ICONS[rubro.icono] || RUBRO_ICONS.headphones;
+        const icon = RUBRO_ICONS[rubro.icono] || RUBRO_ICONS.cable;
+        const countLabel = count > 0 ? `${count} art.` : "Por WhatsApp";
 
         return `
           <button
             type="button"
-            class="rubro-card ${active ? "is-active" : ""}"
-            data-rubro-card="${escapeHtml(rubro.id)}"
+            class="cat-tile ${active ? "is-active" : ""}"
+            data-rubro-tile="${escapeHtml(rubro.id)}"
             aria-pressed="${active ? "true" : "false"}"
           >
-            <div class="rubro-top">
-              <span class="rubro-icon">${icon}</span>
-              <span class="rubro-count">${count}</span>
-            </div>
-            <h3 class="rubro-title">${escapeHtml(rubro.nombre)}</h3>
-            <p class="rubro-subtitle">${escapeHtml(rubro.bajada)}</p>
-            <p class="rubro-desc">${escapeHtml(rubro.descripcion)}</p>
-            <span class="rubro-cta">
-              ${active ? "Mostrando" : "Ver productos"}
-              <span aria-hidden="true">${active ? "✓" : "→"}</span>
+            <span class="cat-tile-icon">${icon}</span>
+            <span class="cat-tile-meta">
+              <span class="cat-tile-name">${escapeHtml(rubro.nombre)}</span>
+              <span class="cat-tile-count">${countLabel}</span>
             </span>
           </button>
         `;
@@ -280,18 +266,9 @@
   }
 
   function renderFilters() {
-    const rubroOptions = [{ id: "todos", nombre: "Todas" }, ...state.rubros];
-    els.rubroFilters.innerHTML = rubroOptions
-      .map((r) => {
-        const pressed = state.rubro === r.id ? "true" : "false";
-        return `<button type="button" class="chip" data-rubro="${escapeHtml(r.id)}" aria-pressed="${pressed}">${escapeHtml(r.nombre)}</button>`;
-      })
-      .join("");
-
     const types = getAvailableTypes();
-    if (!types.includes(state.type)) {
-      state.type = "Todos";
-    }
+    if (!types.includes(state.type)) state.type = "Todos";
+
     els.typeFilters.innerHTML = types
       .map((t) => {
         const pressed = state.type === t ? "true" : "false";
@@ -319,11 +296,13 @@
 
       const haystack = normalizeText([
         item.nombre,
+        item.codigo,
         item.marca,
         item.categoria,
         getRubroName(item.rubro),
         item.tipo,
         item.especificacion,
+        item.insignia,
         Array.isArray(item.palabrasClave) ? item.palabrasClave.join(" ") : ""
       ].join(" "));
 
@@ -349,16 +328,18 @@
     return sorted;
   }
 
-  function renderMediaSlot(item) {
-    const priced = hasPrice(item);
-    const badgeHtml = `
-      <span class="price-badge ${priced ? "is-priced" : "is-check"}">
-        <span class="badge-dot" aria-hidden="true"></span>
-        ${priced ? "Precio publicado" : "Consultar"}
-      </span>
-    `;
+  function getBadgeInfo(label) {
+    const normLabel = normalizeText(label);
+    if (normLabel.includes("oferta")) return { text: label || "Oferta", cls: "is-offer" };
+    if (normLabel.includes("nuevo")) return { text: label || "Nuevo", cls: "is-new" };
+    return { text: label || "Retiro en local", cls: "is-local" };
+  }
 
+  function renderMediaSlot(item) {
+    const badge = getBadgeInfo(item.insignia);
+    const badgeHtml = `<span class="commercial-badge ${badge.cls}">${escapeHtml(badge.text)}</span>`;
     const imgSrc = String(item.imagen || "").trim();
+
     if (imgSrc) {
       return `
         <div class="card-media">
@@ -388,15 +369,22 @@
   function renderCard(item) {
     const priced = hasPrice(item);
     const priceText = formatARS(item.precio);
-    const btnLabel = priced ? "Consultar por WhatsApp" : "Consultar precio";
+    const conditionText = priced
+      ? (state.store.condicionPrecio || "Efectivo / transferencia · Tarjeta: consultar")
+      : (state.store.condicionConsultar || "Efectivo, transferencia o tarjeta");
 
     const waLines = [
       `Hola ${state.store.nombre}! Quiero consultar por:`,
-      `• Producto: ${item.nombre}`,
-      `• Categoría: ${item.categoria} (${item.tipo})`,
+      `• Modelo: ${item.nombre}`,
+      item.codigo ? `• Código: ${item.codigo}` : null,
+      `• Rubro: ${getRubroName(item.rubro) || item.categoria} (${item.tipo})`,
       priced ? `• Precio publicado: ${priceText}` : "• Solicito precio y disponibilidad"
-    ];
+    ].filter(Boolean);
     const waUrl = buildWhatsAppUrl(waLines.join("\n"));
+
+    const codeRow = item.codigo
+      ? `<p class="card-code">Cód.: <strong>${escapeHtml(item.codigo)}</strong> · ${escapeHtml(item.marca)}</p>`
+      : `<p class="card-code">Marca: <strong>${escapeHtml(item.marca)}</strong></p>`;
 
     return `
       <article class="product-card" data-id="${escapeHtml(item.id)}">
@@ -404,18 +392,18 @@
 
         <div class="card-body">
           <div class="card-tags">
-            <span class="tag">${escapeHtml(item.categoria)}</span>
+            <span class="tag">${escapeHtml(getRubroName(item.rubro) || item.categoria)}</span>
             <span class="tag tag-type">${escapeHtml(item.tipo)}</span>
           </div>
 
-          <h2 class="card-title">${escapeHtml(item.nombre)}</h2>
-          <p class="card-brand">Marca: <strong>${escapeHtml(item.marca)}</strong></p>
+          <h3 class="card-title">${escapeHtml(item.nombre)}</h3>
+          ${codeRow}
           <p class="card-compat">${escapeHtml(item.especificacion)}</p>
 
           <div class="card-footer">
-            <div class="card-price-row">
-              <span class="price-label">${priced ? "Precio en ARS" : "Precio"}</span>
+            <div class="price-block">
               <span class="card-price ${priced ? "" : "is-consult"}">${escapeHtml(priceText)}</span>
+              <span class="price-condition">${escapeHtml(conditionText)}</span>
             </div>
 
             <a
@@ -423,12 +411,12 @@
               href="${waUrl}"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="${btnLabel}: ${escapeHtml(item.nombre)}"
+              aria-label="Consultar por WhatsApp: ${escapeHtml(item.nombre)}"
             >
               <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.46 0 .1 5.36.1 11.96c0 2.11.55 4.17 1.6 5.98L0 24l6.23-1.63a11.9 11.9 0 0 0 5.83 1.5h.01c6.6 0 11.96-5.36 11.96-11.96 0-3.2-1.25-6.2-3.51-8.43ZM12.07 21.85h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.7.97.99-3.6-.24-.37a9.84 9.84 0 0 1-1.51-5.29c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.87-9.93 9.87Zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z" />
               </svg>
-              ${btnLabel}
+              Consultar por WhatsApp
             </a>
           </div>
         </div>
@@ -446,32 +434,51 @@
 
     els.resetBtn.hidden = !hasFilters;
     els.searchClear.hidden = state.query.length === 0;
+    els.catalogHeading.textContent = state.rubro !== "todos" ? getRubroName(state.rubro) : "Todo el catálogo";
 
     if (items.length === 0) {
       els.productGrid.innerHTML = "";
       els.emptyState.hidden = false;
-      els.resultsCount.textContent = "Sin resultados";
+
+      if (state.rubro === "controles-remotos" && state.query.trim() === "") {
+        els.emptyTitle.textContent = "Consultá tu control remoto directo por WhatsApp";
+        els.emptyDesc.textContent = "Estamos cargando los modelos verificados de controles. Mandanos una foto de tu control viejo o el modelo de tu TV/aire y te confirmamos stock y precio al instante.";
+        els.emptyWaBtn.textContent = "Enviar foto por WhatsApp";
+        els.emptyWaBtn.setAttribute(
+          "href",
+          buildWhatsAppUrl(`Hola ${state.store.nombre}! Te envío foto/modelo de mi control remoto para consultar stock y precio.`)
+        );
+        els.resultsCount.textContent = "Atención directa por WhatsApp";
+      } else {
+        els.emptyTitle.textContent = "No encontramos productos con esa búsqueda";
+        els.emptyDesc.textContent = "Probá con otra marca o consultanos directamente por WhatsApp para confirmar disponibilidad.";
+        els.emptyWaBtn.textContent = "Consultar por WhatsApp";
+        els.emptyWaBtn.setAttribute(
+          "href",
+          buildWhatsAppUrl(`Hola ${state.store.nombre}! Busqué "${state.query || getRubroName(state.rubro)}" y quería consultar disponibilidad.`)
+        );
+        els.resultsCount.textContent = "Sin resultados";
+      }
       return;
     }
 
     els.emptyState.hidden = true;
     const total = state.products.length;
-    const rubroLabel = state.rubro !== "todos" ? ` en ${getRubroName(state.rubro)}` : "";
     els.resultsCount.textContent = hasFilters
-      ? `Mostrando ${items.length} de ${total} productos${rubroLabel}`
-      : `${items.length} productos en catálogo`;
+      ? `Mostrando ${items.length} de ${total} productos`
+      : `${items.length} productos verificados en catálogo`;
 
     els.productGrid.innerHTML = items.map(renderCard).join("");
   }
 
   function selectRubro(rubroId, shouldScroll) {
-    state.rubro = rubroId;
+    state.rubro = state.rubro === rubroId ? "todos" : rubroId;
     state.type = "Todos";
-    renderRubroCards();
+    renderQuickCategories();
     renderFilters();
     renderCatalog();
 
-    if (shouldScroll && els.catalogAnchor) {
+    if (shouldScroll && state.rubro !== "todos" && els.catalogAnchor) {
       els.catalogAnchor.scrollIntoView({ behavior: "smooth", block: "start" });
     }
   }
@@ -482,7 +489,7 @@
     state.type = "Todos";
     state.priceMode = "todos";
     els.searchInput.value = "";
-    renderRubroCards();
+    renderQuickCategories();
     renderFilters();
     renderCatalog();
     els.searchInput.focus();
@@ -503,17 +510,11 @@
 
     if (els.rubrosGrid) {
       els.rubrosGrid.addEventListener("click", (event) => {
-        const card = event.target.closest("[data-rubro-card]");
-        if (!card) return;
-        selectRubro(card.dataset.rubroCard, true);
+        const tile = event.target.closest("[data-rubro-tile]");
+        if (!tile) return;
+        selectRubro(tile.dataset.rubroTile, true);
       });
     }
-
-    els.rubroFilters.addEventListener("click", (event) => {
-      const btn = event.target.closest("[data-rubro]");
-      if (!btn) return;
-      selectRubro(btn.dataset.rubro, false);
-    });
 
     els.typeFilters.addEventListener("click", (event) => {
       const btn = event.target.closest("[data-type]");
@@ -558,7 +559,7 @@
       }
 
       hydrateSiteAndStore();
-      renderRubroCards();
+      renderQuickCategories();
       renderFilters();
       renderCatalog();
     } catch (error) {
@@ -567,7 +568,7 @@
       els.productGrid.innerHTML = `
         <div class="error-banner" style="grid-column: 1 / -1;">
           <strong>No pudimos leer el archivo <code>productos.json</code>.</strong><br />
-          Si abriste <code>index.html</code> con doble clic, usá un servidor local o subí la carpeta a GitHub Pages / Netlify.
+          Si abriste <code>index.html</code> con doble clic, usá un servidor local o subí la carpeta a GitHub Pages.
         </div>
       `;
     }
