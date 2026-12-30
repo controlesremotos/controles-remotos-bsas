@@ -1606,7 +1606,7 @@ a {
   }
 }
 
-.card-footer .wa-label-short {
+.card-meta-row .btn-wa-inline {
   display: none;
 }
 
@@ -1615,8 +1615,29 @@ a {
     row-gap: 26px;
   }
 
-  .product-card {
-    margin-bottom: 4px;
+  .card-meta-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+  }
+
+  .card-meta-row .card-tags {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .card-meta-row .btn-wa-inline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    flex: 0 0 auto;
+    padding: 6px 10px;
+    font-size: 12px;
+    line-height: 1;
+    border-radius: var(--radius-sm);
   }
 
   .card-compat {
@@ -1629,19 +1650,7 @@ a {
   }
 
   .card-footer .btn-wa-block {
-    width: fit-content;
-    align-self: flex-start;
-    padding: 10px 18px;
-    margin-top: 10px;
-    margin-bottom: 6px;
-  }
-
-  .card-footer .wa-label-full {
     display: none;
-  }
-
-  .card-footer .wa-label-short {
-    display: inline;
   }
 }
 
