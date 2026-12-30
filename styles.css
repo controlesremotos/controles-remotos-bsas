@@ -1015,7 +1015,7 @@ a {
 
 /* Encuadre específico para fotos de productos (no controles remotos) */
 .card-media--producto:not(.is-placeholder) {
-  padding: 0;
+  padding: 36px 14px 12px 86px;
   background: #ffffff;
 }
 
@@ -1032,10 +1032,11 @@ a {
   bottom: 8px;
   width: 68px;
   height: 68px;
-  opacity: 0.28;
+  opacity: 1;
+  filter: none;
   pointer-events: none;
   user-select: none;
-  z-index: 3;
+  z-index: 1;
 }
 
 .card-media--producto:not(.is-placeholder) .commercial-badge {
