@@ -62,7 +62,9 @@
     brand: "Todas",
     priceMode: "todos",
     sort: "featured",
-    visibleLimit: PAGE_SIZE
+    visibleLimit: PAGE_SIZE,
+    subfilterOpen: false,
+    subfilterQuery: ""
   };
 
   const els = {
@@ -70,7 +72,14 @@
     rubrosGrid: document.getElementById("rubros-grid"),
     ctrlTypeBlock: document.getElementById("ctrl-type-block"),
     ctrlTypeFilters: document.getElementById("ctrl-type-filters"),
+    subfilterPanel: document.getElementById("subfilter-panel"),
+    subfilterToggle: document.getElementById("subfilter-toggle"),
     subfilterLabel: document.getElementById("subfilter-label"),
+    subfilterSummary: document.getElementById("subfilter-summary"),
+    subfilterClearBtn: document.getElementById("subfilter-clear-btn"),
+    subfilterBody: document.getElementById("subfilter-body"),
+    subfilterSearchWrap: document.getElementById("subfilter-search-wrap"),
+    subfilterSearch: document.getElementById("subfilter-search"),
     typeFilters: document.getElementById("type-filters"),
     priceFilters: document.getElementById("price-filters"),
     searchInput: document.getElementById("search-input"),
@@ -323,7 +332,39 @@
     return ["Todas", ...sortedBrands];
   }
 
+  function syncSubfilterPanelUi(totalOptionsCount) {
+    if (!els.subfilterPanel || !els.subfilterToggle || !els.subfilterBody) return;
+
+    const isControlRubro = state.rubro === "controles-remotos";
+    const activeValue = isControlRubro ? state.brand : state.type;
+    const defaultValue = isControlRubro ? "Todas" : "Todos";
+    const isFiltered = activeValue !== defaultValue;
+    const optionCount = typeof totalOptionsCount === "number" ? Math.max(0, totalOptionsCount - 1) : null;
+
+    els.subfilterPanel.classList.toggle("is-open", state.subfilterOpen);
+    els.subfilterToggle.setAttribute("aria-expanded", state.subfilterOpen ? "true" : "false");
+    els.subfilterBody.hidden = !state.subfilterOpen;
+
+    if (els.subfilterSummary) {
+      els.subfilterSummary.classList.toggle("is-active", isFiltered);
+      if (isFiltered) {
+        els.subfilterSummary.textContent = activeValue;
+      } else if (optionCount !== null && optionCount > 0) {
+        const unit = isControlRubro ? "marcas" : "opc.";
+        els.subfilterSummary.textContent = `${defaultValue} · ${optionCount} ${unit}`;
+      } else {
+        els.subfilterSummary.textContent = defaultValue;
+      }
+    }
+
+    if (els.subfilterClearBtn) {
+      els.subfilterClearBtn.hidden = !isFiltered;
+    }
+  }
+
   function renderFilters() {
+    const queryNorm = normalizeText(state.subfilterQuery);
+
     if (state.rubro === "controles-remotos") {
       if (els.ctrlTypeBlock && els.ctrlTypeFilters) {
         const ctrlTypes = getAvailableControlTypes();
@@ -340,23 +381,63 @@
       if (els.subfilterLabel) els.subfilterLabel.textContent = "Marca compatible";
       const brands = getAvailableControlBrands();
       if (!brands.includes(state.brand)) state.brand = "Todas";
-      els.typeFilters.innerHTML = brands
-        .map((b) => {
-          const pressed = state.brand === b ? "true" : "false";
-          return `<button type="button" class="chip" data-brand="${escapeHtml(b)}" aria-pressed="${pressed}">${escapeHtml(b)}</button>`;
-        })
-        .join("");
+
+      const showSearch = brands.length > 12;
+      if (els.subfilterSearchWrap) els.subfilterSearchWrap.hidden = !showSearch;
+      if (els.subfilterSearch) {
+        els.subfilterSearch.placeholder = "Filtrar marca compatible...";
+        if (!showSearch && state.subfilterQuery) {
+          state.subfilterQuery = "";
+          els.subfilterSearch.value = "";
+        }
+      }
+
+      const visibleBrands = queryNorm && showSearch
+        ? brands.filter((b) => b === "Todas" || normalizeText(b).includes(queryNorm))
+        : brands;
+
+      if (visibleBrands.length === 1 && visibleBrands[0] === "Todas" && queryNorm && showSearch) {
+        els.typeFilters.innerHTML = `<p class="subfilter-empty">Sin marcas que coincidan con “${escapeHtml(state.subfilterQuery)}”.</p>`;
+      } else {
+        els.typeFilters.innerHTML = visibleBrands
+          .map((b) => {
+            const pressed = state.brand === b ? "true" : "false";
+            return `<button type="button" class="chip" data-brand="${escapeHtml(b)}" aria-pressed="${pressed}">${escapeHtml(b)}</button>`;
+          })
+          .join("");
+      }
+      syncSubfilterPanelUi(brands.length);
     } else {
       if (els.ctrlTypeBlock) els.ctrlTypeBlock.hidden = true;
       if (els.subfilterLabel) els.subfilterLabel.textContent = "Subcategoría / Tipo";
       const types = getAvailableTypes();
       if (!types.includes(state.type)) state.type = "Todos";
-      els.typeFilters.innerHTML = types
-        .map((t) => {
-          const pressed = state.type === t ? "true" : "false";
-          return `<button type="button" class="chip" data-type="${escapeHtml(t)}" aria-pressed="${pressed}">${escapeHtml(t)}</button>`;
-        })
-        .join("");
+
+      const showSearch = types.length > 12;
+      if (els.subfilterSearchWrap) els.subfilterSearchWrap.hidden = !showSearch;
+      if (els.subfilterSearch) {
+        els.subfilterSearch.placeholder = "Filtrar subcategoría...";
+        if (!showSearch && state.subfilterQuery) {
+          state.subfilterQuery = "";
+          els.subfilterSearch.value = "";
+        }
+      }
+
+      const visibleTypes = queryNorm && showSearch
+        ? types.filter((t) => t === "Todos" || normalizeText(t).includes(queryNorm))
+        : types;
+
+      if (visibleTypes.length === 1 && visibleTypes[0] === "Todos" && queryNorm && showSearch) {
+        els.typeFilters.innerHTML = `<p class="subfilter-empty">Sin subcategorías que coincidan con “${escapeHtml(state.subfilterQuery)}”.</p>`;
+      } else {
+        els.typeFilters.innerHTML = visibleTypes
+          .map((t) => {
+            const pressed = state.type === t ? "true" : "false";
+            return `<button type="button" class="chip" data-type="${escapeHtml(t)}" aria-pressed="${pressed}">${escapeHtml(t)}</button>`;
+          })
+          .join("");
+      }
+      syncSubfilterPanelUi(types.length);
     }
 
     els.priceFilters.innerHTML = PRICE_FILTERS
@@ -585,6 +666,9 @@
     state.rubro = state.rubro === rubroId ? "todos" : rubroId;
     state.type = "Todos";
     state.brand = "Todas";
+    state.subfilterOpen = false;
+    state.subfilterQuery = "";
+    if (els.subfilterSearch) els.subfilterSearch.value = "";
     state.visibleLimit = PAGE_SIZE;
     renderQuickCategories();
     renderFilters();
@@ -601,8 +685,11 @@
     state.type = "Todos";
     state.brand = "Todas";
     state.priceMode = "todos";
+    state.subfilterOpen = false;
+    state.subfilterQuery = "";
     state.visibleLimit = PAGE_SIZE;
     els.searchInput.value = "";
+    if (els.subfilterSearch) els.subfilterSearch.value = "";
     renderQuickCategories();
     renderFilters();
     renderCatalog();
@@ -638,9 +725,43 @@
         if (!ctrlBtn) return;
         state.type = ctrlBtn.dataset.ctrlType;
         state.brand = "Todas";
+        state.subfilterQuery = "";
+        if (els.subfilterSearch) els.subfilterSearch.value = "";
         state.visibleLimit = PAGE_SIZE;
         renderFilters();
         renderCatalog();
+      });
+    }
+
+    if (els.subfilterToggle) {
+      els.subfilterToggle.addEventListener("click", () => {
+        state.subfilterOpen = !state.subfilterOpen;
+        const count = state.rubro === "controles-remotos"
+          ? getAvailableControlBrands().length
+          : getAvailableTypes().length;
+        syncSubfilterPanelUi(count);
+      });
+    }
+
+    if (els.subfilterClearBtn) {
+      els.subfilterClearBtn.addEventListener("click", () => {
+        if (state.rubro === "controles-remotos") {
+          state.brand = "Todas";
+        } else {
+          state.type = "Todos";
+        }
+        state.subfilterQuery = "";
+        if (els.subfilterSearch) els.subfilterSearch.value = "";
+        state.visibleLimit = PAGE_SIZE;
+        renderFilters();
+        renderCatalog();
+      });
+    }
+
+    if (els.subfilterSearch) {
+      els.subfilterSearch.addEventListener("input", (event) => {
+        state.subfilterQuery = event.target.value;
+        renderFilters();
       });
     }
 
@@ -648,6 +769,9 @@
       const brandBtn = event.target.closest("[data-brand]");
       if (brandBtn) {
         state.brand = brandBtn.dataset.brand;
+        state.subfilterOpen = false;
+        state.subfilterQuery = "";
+        if (els.subfilterSearch) els.subfilterSearch.value = "";
         state.visibleLimit = PAGE_SIZE;
         renderFilters();
         renderCatalog();
@@ -656,6 +780,9 @@
       const btn = event.target.closest("[data-type]");
       if (!btn) return;
       state.type = btn.dataset.type;
+      state.subfilterOpen = false;
+      state.subfilterQuery = "";
+      if (els.subfilterSearch) els.subfilterSearch.value = "";
       state.visibleLimit = PAGE_SIZE;
       renderFilters();
       renderCatalog();
