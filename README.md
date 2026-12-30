@@ -8,14 +8,14 @@ Catálogo comercial mobile-first de **Controles Remotos Bs As** (`Muñiz • Av.
 
 ## Estructura del catálogo (6 rubros)
 
-1. **Controles Remotos** (291 modelos verificados: `LCD-132` a `LCD-682`, `IRF-300` a `IRF-318` y `RF-659`, con filtro rápido por marca compatible)
+1. **Controles Remotos** (397 modelos verificados: `LCD-132` a `LCD-682`, `IRF-300` a `IRF-318`, `RF-659`, `AR-800` a `AR-902`, `AIRE 01` a `AIRE 03`, con filtro por tipo y marca compatible)
 2. **Audio** (16 productos: auriculares BT/TWS/cable y micrófonos)
 3. **Gamer** (17 productos: headsets, mouses RGB, teclados mecánicos, combos LED, PS3 y neón RGB)
 4. **Periféricos** (16 productos: mouses, teclados y combos de oficina/hogar)
 5. **Cargadores** (9 productos: pared PD y auto 12V-24V)
 6. **Seguridad/Cables** (7 productos: cables USB-C/Lightning/Micro USB/turbo y protectores de lentes)
 
-Total: **356 productos verificados** (**16 con precio publicado** y **340 *Consultar***).
+Total: **462 productos verificados** (**16 con precio publicado** y **446 *Consultar***).
 
 ## Etiquetas comerciales y condición de pago
 

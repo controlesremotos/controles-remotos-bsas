@@ -68,6 +68,8 @@
   const els = {
     brandMark: document.getElementById("brand-mark"),
     rubrosGrid: document.getElementById("rubros-grid"),
+    ctrlTypeBlock: document.getElementById("ctrl-type-block"),
+    ctrlTypeFilters: document.getElementById("ctrl-type-filters"),
     subfilterLabel: document.getElementById("subfilter-label"),
     typeFilters: document.getElementById("type-filters"),
     priceFilters: document.getElementById("price-filters"),
@@ -288,10 +290,25 @@
     return ["Todos", ...Array.from(new Set(scope.map((p) => p.tipo).filter(Boolean)))];
   }
 
+  function getAvailableControlTypes() {
+    const counts = new Map();
+    state.products
+      .filter((p) => p.rubro === "controles-remotos" && p.tipo)
+      .forEach((p) => {
+        counts.set(p.tipo, (counts.get(p.tipo) || 0) + 1);
+      });
+
+    const sortedTypes = Array.from(counts.entries())
+      .sort((a, b) => (b[1] - a[1]) || a[0].localeCompare(b[0], "es"))
+      .map(([type]) => type);
+
+    return ["Todos", ...sortedTypes];
+  }
+
   function getAvailableControlBrands() {
     const counts = new Map();
     state.products
-      .filter((p) => p.rubro === "controles-remotos")
+      .filter((p) => p.rubro === "controles-remotos" && (state.type === "Todos" || p.tipo === state.type))
       .forEach((p) => {
         const list = Array.isArray(p.marcas) ? p.marcas : [];
         list.forEach((m) => {
@@ -308,6 +325,18 @@
 
   function renderFilters() {
     if (state.rubro === "controles-remotos") {
+      if (els.ctrlTypeBlock && els.ctrlTypeFilters) {
+        const ctrlTypes = getAvailableControlTypes();
+        if (!ctrlTypes.includes(state.type)) state.type = "Todos";
+        els.ctrlTypeBlock.hidden = false;
+        els.ctrlTypeFilters.innerHTML = ctrlTypes
+          .map((t) => {
+            const pressed = state.type === t ? "true" : "false";
+            return `<button type="button" class="chip" data-ctrl-type="${escapeHtml(t)}" aria-pressed="${pressed}">${escapeHtml(t)}</button>`;
+          })
+          .join("");
+      }
+
       if (els.subfilterLabel) els.subfilterLabel.textContent = "Marca compatible";
       const brands = getAvailableControlBrands();
       if (!brands.includes(state.brand)) state.brand = "Todas";
@@ -318,6 +347,7 @@
         })
         .join("");
     } else {
+      if (els.ctrlTypeBlock) els.ctrlTypeBlock.hidden = true;
       if (els.subfilterLabel) els.subfilterLabel.textContent = "Subcategoría / Tipo";
       const types = getAvailableTypes();
       if (!types.includes(state.type)) state.type = "Todos";
@@ -343,6 +373,7 @@
     const filtered = state.products.filter((item) => {
       if (state.rubro !== "todos" && item.rubro !== state.rubro) return false;
       if (state.rubro === "controles-remotos") {
+        if (state.type !== "Todos" && item.tipo !== state.type) return false;
         if (state.brand !== "Todas") {
           const list = Array.isArray(item.marcas) ? item.marcas : [];
           if (!list.includes(state.brand)) return false;
@@ -441,7 +472,9 @@
       `• Modelo: ${item.nombre}`,
       item.codigo ? `• Código: ${item.codigo}` : null,
       isControl
-        ? `• Marcas compatibles: ${item.marcas.join(", ")}`
+        ? (item.marcas.length
+          ? `• Marcas compatibles: ${item.marcas.join(", ")}`
+          : "• Marcas compatibles: Consultar compatibilidad")
         : `• Rubro: ${getRubroName(item.rubro) || item.categoria} (${item.tipo})`,
       priced ? `• Precio publicado: ${priceText}` : "• Solicito precio y disponibilidad"
     ].filter(Boolean);
@@ -522,14 +555,17 @@
     const visibleItems = items.slice(0, state.visibleLimit);
     const remaining = items.length - visibleItems.length;
 
-    const brandSuffix = state.rubro === "controles-remotos" && state.brand !== "Todas" ? ` · ${state.brand}` : "";
+    const filterParts = [];
+    if (state.rubro === "controles-remotos" && state.type !== "Todos") filterParts.push(state.type);
+    if (state.rubro === "controles-remotos" && state.brand !== "Todas") filterParts.push(state.brand);
+    const filterSuffix = filterParts.length > 0 ? ` · ${filterParts.join(" · ")}` : "";
     if (remaining > 0) {
       els.resultsCount.textContent = hasFilters
-        ? `Mostrando ${visibleItems.length} de ${items.length} coincidencias${brandSuffix} (${total} en total)`
+        ? `Mostrando ${visibleItems.length} de ${items.length} coincidencias${filterSuffix} (${total} en total)`
         : `Mostrando ${visibleItems.length} de ${items.length} productos verificados`;
     } else {
       els.resultsCount.textContent = hasFilters
-        ? `Mostrando ${items.length} de ${total} productos${brandSuffix}`
+        ? `Mostrando ${items.length} de ${total} productos${filterSuffix}`
         : `${items.length} productos verificados en catálogo`;
     }
 
@@ -593,6 +629,18 @@
         const tile = event.target.closest("[data-rubro-tile]");
         if (!tile) return;
         selectRubro(tile.dataset.rubroTile, true);
+      });
+    }
+
+    if (els.ctrlTypeFilters) {
+      els.ctrlTypeFilters.addEventListener("click", (event) => {
+        const ctrlBtn = event.target.closest("[data-ctrl-type]");
+        if (!ctrlBtn) return;
+        state.type = ctrlBtn.dataset.ctrlType;
+        state.brand = "Todas";
+        state.visibleLimit = PAGE_SIZE;
+        renderFilters();
+        renderCatalog();
       });
     }
 

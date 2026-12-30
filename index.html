@@ -118,6 +118,12 @@
     <!-- 3. Subfiltros y selector de orden en filas INDEPENDIENTES (sin superposición) -->
     <section class="filters-section" id="catalogo" aria-label="Filtros del catálogo">
       <div class="container filters-stack">
+        <!-- Bloque 0: Tipo de control (solo visible en Controles Remotos) -->
+        <div class="subfilter-block" id="ctrl-type-block" hidden>
+          <span class="filter-label">Tipo de control</span>
+          <div class="chip-scroll-sub" id="ctrl-type-filters" role="group" aria-label="Filtrar por tipo de control"></div>
+        </div>
+
         <!-- Bloque 1: Subfiltros con scroll horizontal limpio -->
         <div class="subfilter-block">
           <span class="filter-label" id="subfilter-label">Subcategoría / Tipo</span>
