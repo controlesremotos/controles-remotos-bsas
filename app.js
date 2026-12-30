@@ -1,22 +1,32 @@
 /**
- * Controles Remotos Bs As — Lógica del catálogo verificado (sin dependencias)
- * Muestra un marcador limpio hasta que se carguen las fotos reales en ./images/
+ * Controles Remotos Bs As — Catálogo web configurable (sin dependencias)
+ * Permite configurar URL base, dominio propio, tema visual ("tecnologica" | "comercial")
+ * y logo desde ./productos.json sin tocar HTML ni CSS.
  */
 (function () {
   "use strict";
+
+  const DEFAULT_SITE = {
+    urlBase: "https://gonzalobonanni-maker.github.io/controles-remotos-bsas/",
+    dominioPropio: "",
+    usuarioGithub: "gonzalobonanni-maker",
+    repositorio: "controles-remotos-bsas",
+    tema: "tecnologica",
+    logo: ""
+  };
 
   const DEFAULT_STORE = {
     nombre: "Controles Remotos Bs As",
     subtitulo: "Auriculares, micrófonos, mouses, teclados, cargadores, cables y accesorios en Muñiz / San Miguel",
     zona: "Muñiz / San Miguel, Buenos Aires",
-    direccion: "Av. Presidente Juan Domingo Perón 1045, Muñiz, San Miguel",
+    direccion: "Av. Pte. J. D. Perón 1045, Muñiz",
     zonasCobertura: ["Muñiz", "San Miguel", "Bella Vista", "José C. Paz", "Don Torcuato", "Villa de Mayo"],
     whatsapp: "5491132410087",
     whatsappVisible: "+54 9 11 3241-0087",
     instagram: "@controles_remotos_bsas",
     instagramUrl: "https://www.instagram.com/controles_remotos_bsas/",
     horarios: "Lun a Vie 9:30 a 13:00 y 16:30 a 20:00 · Sáb 9:30 a 13:30",
-    mapaUrl: "https://www.google.com/maps/search/?api=1&query=Controles+Remotos+Bs+As+Av.+Presidente+Juan+Domingo+Per%C3%B3n+1045+Mu%C3%B1iz+Buenos+Aires",
+    mapaUrl: "https://www.google.com/maps/search/?api=1&query=Controles+Remotos+Bs+As+Av.+Pte.+J.+D.+Per%C3%B3n+1045+Mu%C3%B1iz+Buenos+Aires",
     ultimaActualizacion: "Diciembre 2026",
     aviso: "Precios expresados en pesos argentinos (ARS), sujetos a modificación sin previo aviso. Donde dice Consultar, confirmá precio y stock por WhatsApp."
   };
@@ -29,7 +39,7 @@
     cable: `<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 19a1 1 0 0 1-1-1v-2a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2a1 1 0 0 1-1 1z"/><path d="M17 21v-2"/><path d="M19 14V6.5a1 1 0 0 0-7 0v11a1 1 0 0 1-7 0V10"/><path d="M21 21v-2"/><path d="M3 5V3"/><path d="M4 10a2 2 0 0 1-2-2V6a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2a2 2 0 0 1-2 2z"/><path d="M7 5V3"/></svg>`
   };
 
-  const PLACEHOLDER_ICON = `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>`;
+  const PLACEHOLDER_ICON = `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>`;
 
   const PRICE_FILTERS = [
     { id: "todos", label: "Todos" },
@@ -38,6 +48,7 @@
   ];
 
   const state = {
+    site: { ...DEFAULT_SITE },
     store: { ...DEFAULT_STORE },
     rubros: [],
     products: [],
@@ -49,6 +60,7 @@
   };
 
   const els = {
+    brandMark: document.getElementById("brand-mark"),
     rubrosGrid: document.getElementById("rubros-grid"),
     rubroFilters: document.getElementById("rubro-filters"),
     typeFilters: document.getElementById("type-filters"),
@@ -105,13 +117,74 @@
       .replace(/'/g, "&#39;");
   }
 
+  function getActiveCanonicalUrl() {
+    const custom = String(state.site.dominioPropio || "").trim();
+    if (custom) {
+      return custom.endsWith("/") ? custom : `${custom}/`;
+    }
+    const base = String(state.site.urlBase || "").trim();
+    if (base) {
+      return base.endsWith("/") ? base : `${base}/`;
+    }
+    return window.location.origin + window.location.pathname;
+  }
+
   function getRubroName(rubroId) {
     const found = state.rubros.find((r) => r.id === rubroId);
     return found ? found.nombre : "";
   }
 
-  function hydrateStoreInfo() {
+  function injectJsonLd(canonicalUrl) {
+    const old = document.getElementById("schema-local-business");
+    if (old) old.remove();
+
     const s = state.store;
+    const schema = {
+      "@context": "https://schema.org",
+      "@type": "ElectronicsStore",
+      name: s.nombre,
+      description: s.subtitulo,
+      url: canonicalUrl,
+      telephone: s.whatsappVisible || s.whatsapp,
+      sameAs: s.instagramUrl ? [s.instagramUrl] : [],
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: s.direccion,
+        addressLocality: "Muñiz, San Miguel",
+        addressRegion: "Buenos Aires",
+        addressCountry: "AR"
+      },
+      areaServed: s.zonasCobertura || ["Muñiz", "San Miguel"]
+    };
+
+    const script = document.createElement("script");
+    script.id = "schema-local-business";
+    script.type = "application/ld+json";
+    script.textContent = JSON.stringify(schema);
+    document.head.appendChild(script);
+  }
+
+  function hydrateSiteAndStore() {
+    const site = state.site;
+    const s = state.store;
+
+    const theme = site.tema === "comercial" ? "comercial" : "tecnologica";
+    document.documentElement.setAttribute("data-theme", theme);
+    const themeMeta = document.querySelector('meta[name="theme-color"]');
+    if (themeMeta) {
+      themeMeta.setAttribute("content", theme === "comercial" ? "#0F2942" : "#181B20");
+    }
+
+    const canonicalUrl = getActiveCanonicalUrl();
+    const canonicalEl = document.getElementById("canonical-link");
+    const ogUrlEl = document.getElementById("og-url");
+    if (canonicalEl) canonicalEl.setAttribute("href", canonicalUrl);
+    if (ogUrlEl) ogUrlEl.setAttribute("content", canonicalUrl);
+
+    if (els.brandMark && String(site.logo || "").trim()) {
+      els.brandMark.innerHTML = `<img src="${escapeHtml(site.logo)}" alt="${escapeHtml(s.nombre)}" />`;
+    }
+
     const setText = (id, text) => {
       const node = document.getElementById(id);
       if (node && text) node.textContent = text;
@@ -124,11 +197,13 @@
     document.title = `${s.nombre} | Catálogo en Muñiz / San Miguel`;
     setText("store-name", s.nombre);
     setText("store-zone-top", s.zona);
-    setText("hero-address", s.direccion.replace(/,\s*San Miguel$/, ""));
+    setText("hero-address", s.direccion);
     setText("store-hours-hero", s.horarios);
+    setText("coverage-address", `Te esperamos en ${s.direccion}.`);
 
     setText("footer-store-name", s.nombre);
     setText("footer-copy-name", s.nombre);
+    setText("footer-copy-address", s.direccion);
     setText("footer-subtitle", s.subtitulo);
     setText("footer-address", s.direccion || s.zona);
     setText("footer-hours", s.horarios);
@@ -161,6 +236,8 @@
     setHref("header-ig-link", s.instagramUrl);
     setHref("footer-ig-link", s.instagramUrl);
     setText("footer-ig-text", s.instagram);
+
+    injectJsonLd(canonicalUrl);
   }
 
   function renderRubroCards() {
@@ -470,6 +547,9 @@
       const data = await response.json();
 
       if (data && typeof data === "object") {
+        if (data.sitio && typeof data.sitio === "object") {
+          state.site = { ...DEFAULT_SITE, ...data.sitio };
+        }
         if (data.tienda && typeof data.tienda === "object") {
           state.store = { ...DEFAULT_STORE, ...data.tienda };
         }
@@ -477,7 +557,7 @@
         state.products = Array.isArray(data.productos) ? data.productos : [];
       }
 
-      hydrateStoreInfo();
+      hydrateSiteAndStore();
       renderRubroCards();
       renderFilters();
       renderCatalog();
@@ -493,7 +573,7 @@
     }
   }
 
-  hydrateStoreInfo();
+  hydrateSiteAndStore();
   bindEvents();
   loadCatalogData();
 })();

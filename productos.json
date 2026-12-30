@@ -1,9 +1,17 @@
 {
+  "sitio": {
+    "urlBase": "https://gonzalobonanni-maker.github.io/controles-remotos-bsas/",
+    "dominioPropio": "",
+    "usuarioGithub": "gonzalobonanni-maker",
+    "repositorio": "controles-remotos-bsas",
+    "tema": "tecnologica",
+    "logo": ""
+  },
   "tienda": {
     "nombre": "Controles Remotos Bs As",
     "subtitulo": "Auriculares, micrófonos, mouses, teclados, cargadores, cables y accesorios en Muñiz / San Miguel",
     "zona": "Muñiz / San Miguel, Buenos Aires",
-    "direccion": "Av. Presidente Juan Domingo Perón 1045, Muñiz, San Miguel",
+    "direccion": "Av. Pte. J. D. Perón 1045, Muñiz",
     "zonasCobertura": [
       "Muñiz",
       "San Miguel",
@@ -17,7 +25,7 @@
     "instagram": "@controles_remotos_bsas",
     "instagramUrl": "https://www.instagram.com/controles_remotos_bsas/",
     "horarios": "Lun a Vie 9:30 a 13:00 y 16:30 a 20:00 · Sáb 9:30 a 13:30",
-    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Controles+Remotos+Bs+As+Av.+Presidente+Juan+Domingo+Per%C3%B3n+1045+Mu%C3%B1iz+Buenos+Aires",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Controles+Remotos+Bs+As+Av.+Pte.+J.+D.+Per%C3%B3n+1045+Mu%C3%B1iz+Buenos+Aires",
     "ultimaActualizacion": "Diciembre 2026",
     "aviso": "Precios expresados en pesos argentinos (ARS), sujetos a modificación sin previo aviso. Donde dice Consultar, confirmá precio y stock por WhatsApp."
   },
