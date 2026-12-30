@@ -170,7 +170,7 @@
     const theme = site.tema === "comercial" ? "comercial" : "tecnologica";
     document.documentElement.setAttribute("data-theme", theme);
     const themeMeta = document.querySelector('meta[name="theme-color"]');
-    if (themeMeta) themeMeta.setAttribute("content", theme === "comercial" ? "#0F2942" : "#181B20");
+    if (themeMeta) themeMeta.setAttribute("content", theme === "comercial" ? "#0F2942" : "#16191D");
 
     const canonicalUrl = getActiveCanonicalUrl();
     const canonicalEl = document.getElementById("canonical-link");
@@ -179,7 +179,7 @@
     if (ogUrlEl) ogUrlEl.setAttribute("content", canonicalUrl);
 
     if (els.brandMark && String(site.logo || "").trim()) {
-      els.brandMark.innerHTML = `<img src="${escapeHtml(site.logo)}" alt="${escapeHtml(s.nombre)}" />`;
+      els.brandMark.innerHTML = `<img src="${escapeHtml(site.logo)}" alt="Logotipo CR — ${escapeHtml(s.nombre)}" width="44" height="44" />`;
     }
 
     const setText = (id, text) => {
@@ -193,7 +193,7 @@
 
     document.title = `${s.nombre} | Catálogo en Muñiz`;
     setText("store-name", s.nombre);
-    setText("store-zone-top", s.zonaCorta || `Muñiz • ${s.direccion}`);
+    setText("store-zone-text", s.zonaCorta || `Muñiz • ${s.direccion}`);
     setText("store-hours-hero", s.horarios);
 
     setText("footer-store-name", s.nombre);

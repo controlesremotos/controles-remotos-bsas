@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Controles Remotos Bs As | Catálogo en Muñiz — Audio, Gamer, Periféricos, Cargadores y Cables</title>
   <meta name="description" content="Catálogo comercial de Controles Remotos Bs As en Muñiz • Av. Pte. J. D. Perón 1045. Controles remotos, audio, gamer, periféricos, cargadores y cables. Consultá por WhatsApp +54 9 11 3241-0087." />
-  <meta name="theme-color" content="#181B20" />
+  <meta name="theme-color" content="#16191D" />
   <link rel="canonical" id="canonical-link" href="https://controlesremotos.github.io/controles-remotos-bsas/" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23181B20'/%3E%3Crect x='10' y='5' width='12' height='22' rx='3' fill='none' stroke='%2300C2FF' stroke-width='2.2'/%3E%3Ccircle cx='16' cy='10.5' r='1.5' fill='%2300C2FF'/%3E%3Ccircle cx='16' cy='16' r='2.4' fill='none' stroke='%23F4F6F8' stroke-width='1.8'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="assets/logo-cr.svg" />
+  <link rel="apple-touch-icon" href="assets/logo-cr.svg" />
   <meta property="og:title" content="Controles Remotos Bs As — Catálogo en Muñiz" />
   <meta property="og:description" content="Controles remotos, audio, gamer, periféricos, cargadores y cables en Av. Pte. J. D. Perón 1045, Muñiz. Consulta directa por WhatsApp." />
   <meta property="og:url" id="og-url" content="https://controlesremotos.github.io/controles-remotos-bsas/" />
@@ -19,22 +20,19 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- 1. Encabezado compacto -->
+  <!-- 1. Encabezado con mayor presencia de marca (Nombre -> Buscador -> Categorías) -->
   <header class="site-header" id="inicio">
     <div class="container header-inner">
       <a href="#inicio" class="brand" aria-label="Controles Remotos Bs As - Inicio">
-        <span class="brand-mark" id="brand-mark" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="7" y="2" width="10" height="20" rx="3" />
-            <circle cx="12" cy="7" r="1.2" fill="currentColor" stroke="none" />
-            <circle cx="12" cy="12" r="2.2" />
-            <line x1="10" y1="17" x2="10.01" y2="17" />
-            <line x1="14" y1="17" x2="14.01" y2="17" />
-          </svg>
+        <span class="brand-mark" id="brand-mark">
+          <img src="assets/logo-cr.svg" alt="Logotipo CR" width="44" height="44" />
         </span>
         <span class="brand-text">
           <strong id="store-name">Controles Remotos Bs As</strong>
-          <small id="store-zone-top">Muñiz • Av. Pte. J. D. Perón 1045</small>
+          <small class="brand-address" id="store-zone-top">
+            <span class="lime-dot" aria-hidden="true"></span>
+            <span id="store-zone-text">Muñiz • Av. Pte. J. D. Perón 1045</span>
+          </small>
         </span>
       </a>
 
@@ -63,15 +61,15 @@
         </a>
       </div>
     </div>
+    <div class="header-accent-line" aria-hidden="true"></div>
   </header>
 
   <main>
-    <!-- 2. Buscador principal + Categorías rápidas arriba del pliegue -->
+    <!-- 2. Buscador principal -> Categorías (orden estricto arriba del pliegue) -->
     <section class="top-bar-section" aria-label="Buscador y categorías">
       <div class="container">
         <h1 class="sr-only">Controles Remotos Bs As — Catálogo comercial en Muñiz</h1>
 
-        <!-- Buscador principal -->
         <div class="search-wrap" role="search">
           <label for="search-input" class="sr-only">Buscar por marca, modelo, compatibilidad o categoría</label>
           <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -94,12 +92,10 @@
           </button>
         </div>
 
-        <!-- Fila/grilla rápida de 6 rubros -->
         <nav class="quick-cats" id="rubros-grid" aria-label="Categorías principales">
           <!-- Renderizado dinámicamente desde productos.json -->
         </nav>
 
-        <!-- Barra compacta de info comercial -->
         <div class="meta-strip">
           <span class="meta-item">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -119,17 +115,20 @@
       </div>
     </section>
 
-    <!-- 3. Subfiltros y ordenamiento -->
+    <!-- 3. Subfiltros y selector de orden en filas INDEPENDIENTES (sin superposición) -->
     <section class="filters-section" id="catalogo" aria-label="Filtros del catálogo">
-      <div class="container filters-inner">
-        <div class="filters-row">
-          <div class="filter-group">
-            <span class="filter-label">Subcategoría / Tipo</span>
-            <div class="chip-scroll" id="type-filters" role="group" aria-label="Filtrar por tipo o conexión"></div>
-          </div>
+      <div class="container filters-stack">
+        <!-- Bloque 1: Subfiltros con scroll horizontal limpio -->
+        <div class="subfilter-block">
+          <span class="filter-label">Subcategoría / Tipo</span>
+          <div class="chip-scroll-sub" id="type-filters" role="group" aria-label="Filtrar por tipo o conexión"></div>
+        </div>
 
-          <div class="filter-controls-right">
-            <div class="chip-scroll" id="price-filters" role="group" aria-label="Filtrar por disponibilidad de precio"></div>
+        <!-- Bloque 2: Estado de precio y selector de orden en fila independiente -->
+        <div class="status-sort-row">
+          <div class="price-chips" id="price-filters" role="group" aria-label="Filtrar por disponibilidad de precio"></div>
+
+          <div class="sort-box">
             <label for="sort-select" class="sr-only">Ordenar productos</label>
             <select id="sort-select" class="sort-select" aria-label="Ordenar productos">
               <option value="featured">Orden: Con precio primero</option>
@@ -142,11 +141,11 @@
       </div>
     </section>
 
-    <!-- 4. Grilla de productos estilo catálogo -->
+    <!-- 4. Grilla de productos -->
     <section class="catalog-section" aria-label="Productos en catálogo">
       <div class="container">
         <div class="results-bar">
-          <div>
+          <div class="results-title-wrap">
             <h2 class="catalog-heading" id="catalog-heading">Todo el catálogo</h2>
             <p class="results-count" id="results-count" aria-live="polite">Cargando catálogo…</p>
           </div>
@@ -157,15 +156,16 @@
           <!-- Tarjetas renderizadas dinámicamente desde productos.json -->
         </div>
 
-        <!-- Estado vacío / Controles Remotos en carga -->
+        <!-- Estado vacío / Controles Remotos en carga con mascota Control CR -->
         <div class="empty-state" id="empty-state" hidden>
-          <div class="empty-icon" aria-hidden="true">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="7" y="2" width="10" height="20" rx="3" />
-              <circle cx="12" cy="7" r="1.2" fill="currentColor" stroke="none" />
-              <circle cx="12" cy="12" r="2.2" />
-            </svg>
-          </div>
+          <img
+            src="assets/mascota-cr.png"
+            alt="Control CR — Asistente de Controles Remotos Bs As"
+            class="empty-mascot"
+            width="104"
+            height="104"
+            loading="lazy"
+          />
           <h2 id="empty-title">No encontramos productos con esa búsqueda</h2>
           <p id="empty-desc">Probá con otra marca o consultanos directamente por WhatsApp para confirmar disponibilidad.</p>
           <div class="empty-actions">
@@ -176,11 +176,21 @@
           </div>
         </div>
 
-        <!-- Banner comercial de cierre -->
+        <!-- Bloque de ayuda/compatibilidad con mascota Control CR -->
         <aside class="help-banner" aria-label="Consulta directa por WhatsApp">
-          <div class="help-banner-text">
-            <h2>¿Buscás un control remoto o un modelo específico?</h2>
-            <p>Mandanos foto del control viejo, el modelo de tu TV o aire, o consultanos por precio en efectivo/transferencia o tarjeta. Respondemos directo por WhatsApp.</p>
+          <div class="help-banner-lead">
+            <img
+              src="assets/mascota-cr.png"
+              alt="Control CR"
+              class="help-mascot"
+              width="86"
+              height="86"
+              loading="lazy"
+            />
+            <div class="help-banner-text">
+              <h2>¿Buscás un control remoto o querés chequear compatibilidad?</h2>
+              <p>Mandanos foto del control viejo, el modelo de tu TV o aire, o consultanos precio en efectivo/transferencia o tarjeta. Respondemos directo por WhatsApp.</p>
+            </div>
           </div>
           <a id="banner-whatsapp-btn" class="btn-wa" href="https://wa.me/5491132410087" target="_blank" rel="noopener noreferrer">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -197,7 +207,10 @@
   <footer class="site-footer" id="ubicacion">
     <div class="container footer-grid">
       <div class="footer-col">
-        <h3 id="footer-store-name">Controles Remotos Bs As</h3>
+        <div class="footer-brand-row">
+          <img src="assets/logo-cr.svg" alt="CR" width="34" height="34" class="footer-logo" />
+          <h3 id="footer-store-name">Controles Remotos Bs As</h3>
+        </div>
         <p id="footer-subtitle">Controles remotos, audio, gamer, periféricos, cargadores y cables en Muñiz / San Miguel.</p>
         <p class="footer-note" id="footer-updated">Catálogo actualizado: Diciembre 2026</p>
       </div>
@@ -258,11 +271,23 @@
     </div>
   </footer>
 
-  <!-- Botón flotante de WhatsApp solo en celular -->
-  <a id="floating-wa-btn" class="floating-wa" href="https://wa.me/5491132410087" target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp +54 9 11 3241-0087">
-    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.46 0 .1 5.36.1 11.96c0 2.11.55 4.17 1.6 5.98L0 24l6.23-1.63a11.9 11.9 0 0 0 5.83 1.5h.01c6.6 0 11.96-5.36 11.96-11.96 0-3.2-1.25-6.2-3.51-8.43ZM12.07 21.85h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.7.97.99-3.6-.24-.37a9.84 9.84 0 0 1-1.51-5.29c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.87-9.93 9.87Zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z" />
-    </svg>
+  <!-- Burbuja/avatar de consulta rápida con Control CR -->
+  <a
+    id="floating-wa-btn"
+    class="mascot-wa-bubble"
+    href="https://wa.me/5491132410087"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Consulta rápida por WhatsApp +54 9 11 3241-0087"
+    title="Consulta rápida por WhatsApp"
+  >
+    <img src="assets/mascota-cr.png" alt="Control CR" width="44" height="44" class="mascot-avatar" />
+    <span class="mascot-wa-dot" aria-hidden="true">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.46 0 .1 5.36.1 11.96c0 2.11.55 4.17 1.6 5.98L0 24l6.23-1.63a11.9 11.9 0 0 0 5.83 1.5h.01c6.6 0 11.96-5.36 11.96-11.96 0-3.2-1.25-6.2-3.51-8.43ZM12.07 21.85h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.7.97.99-3.6-.24-.37a9.84 9.84 0 0 1-1.51-5.29c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.87-9.93 9.87Z" />
+      </svg>
+    </span>
+    <span class="mascot-wa-label">¿Consultás?</span>
   </a>
 
   <script src="app.js" defer></script>
