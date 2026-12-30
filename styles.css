@@ -909,11 +909,12 @@ a {
 }
 
 .empty-mascot {
-  width: 104px;
-  height: 104px;
+  width: auto;
+  height: 136px;
+  max-width: 100%;
   object-fit: contain;
-  margin: 0 auto 10px;
-  filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.42));
+  margin: 0 auto 12px;
+  filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.45));
 }
 
 .empty-state h2 {
@@ -957,9 +958,9 @@ a {
 }
 
 .help-mascot {
-  flex: 0 0 74px;
-  width: 74px;
-  height: 74px;
+  flex: 0 0 auto;
+  width: auto;
+  height: 92px;
   object-fit: contain;
   filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.45));
 }
@@ -1148,12 +1149,12 @@ a {
 }
 
 .mascot-avatar {
-  width: 40px;
-  height: 40px;
-  object-fit: contain;
+  width: 42px;
+  height: 42px;
+  object-fit: cover;
+  object-position: 50% 10%;
   border-radius: 50%;
   background: #121518;
-  padding: 2px;
 }
 
 .mascot-wa-dot {
@@ -1228,9 +1229,9 @@ a {
   }
 
   .help-mascot {
-    flex: 0 0 86px;
-    width: 86px;
-    height: 86px;
+    flex: 0 0 auto;
+    width: auto;
+    height: 112px;
   }
 }
 
