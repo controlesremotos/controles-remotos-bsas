@@ -758,6 +758,28 @@
       "insignia": "Retiro en local"
     },
     {
+      "id": "mou-logitech-g305-lightspeed",
+      "rubro": "gamer",
+      "categoria": "Mouses",
+      "tipo": "Inalámbrico",
+      "marca": "Logitech",
+      "nombre": "Logitech G305 Lightspeed",
+      "especificacion": "Mouse gamer inalámbrico Lightspeed de baja latencia.",
+      "precio": 0,
+      "imagen": "images/productos/logitech-g305-lightspeed.webp",
+      "palabrasClave": [
+        "mouse",
+        "logitech",
+        "g305",
+        "lightspeed",
+        "gamer",
+        "inalambrico",
+        "wireless"
+      ],
+      "codigo": "G305",
+      "insignia": "Retiro en local"
+    },
+    {
       "id": "mou-redragon-mirage",
       "rubro": "gamer",
       "categoria": "Mouses",
@@ -779,23 +801,25 @@
       "insignia": "Retiro en local"
     },
     {
-      "id": "mou-redragon-storm-grip",
+      "id": "mou-raptor-storm-grip",
       "rubro": "gamer",
       "categoria": "Mouses",
       "tipo": "Cable USB",
-      "marca": "Redragon",
-      "nombre": "Redragon Storm Grip",
-      "especificacion": "8000 DPI, 9 botones programables.",
+      "marca": "Raptor",
+      "nombre": "Raptor Storm Grip 9 Botones",
+      "especificacion": "Mouse gamer óptico 8000 DPI, 9 botones programables.",
       "precio": 0,
-      "imagen": "images/productos/mou-redragon-storm-grip.webp",
+      "imagen": "images/productos/raptor-storm-grip.webp",
       "palabrasClave": [
         "mouse",
-        "redragon",
+        "raptor",
         "storm grip",
         "gamer",
         "8000 dpi",
+        "9 botones",
         "botones",
-        "usb"
+        "usb",
+        "optico"
       ],
       "codigo": "",
       "insignia": "Retiro en local"
@@ -809,7 +833,7 @@
       "nombre": "Noga Stormer LED Colors",
       "especificacion": "Iluminación LED (negro y naranja).",
       "precio": 13000,
-      "imagen": "images/productos/mou-noga-stormer-led.webp",
+      "imagen": "images/productos/noga-stormer-led-colors.webp",
       "palabrasClave": [
         "mouse",
         "noga",
@@ -891,24 +915,26 @@
       "insignia": "Retiro en local"
     },
     {
-      "id": "mou-multi-mp100",
+      "id": "mou-multi-mf100",
       "rubro": "perifericos",
       "categoria": "Mouses",
       "tipo": "Cable USB",
       "marca": "Multi",
-      "nombre": "Multi MP100",
-      "especificacion": "Óptico compacto Plug & Play.",
+      "nombre": "Multi MF100",
+      "especificacion": "Mouse óptico compacto con cable de 1,2 m, 1200 DPI Plug & Play.",
       "precio": 13000,
-      "imagen": "images/productos/mou-multi-mp100.webp",
+      "imagen": "images/productos/multi-mf100.webp",
       "palabrasClave": [
         "mouse",
         "multi",
-        "mp100",
+        "mf100",
         "optico",
         "usb",
-        "compacto"
+        "compacto",
+        "1200 dpi",
+        "cable"
       ],
-      "codigo": "MP100",
+      "codigo": "MF100",
       "insignia": "Retiro en local"
     },
     {
@@ -918,9 +944,9 @@
       "tipo": "2.4 GHz + BT",
       "marca": "Netmak",
       "nombre": "Netmak Optimize M640",
-      "especificacion": "Inalámbrico dual, blanco y negro.",
+      "especificacion": "Inalámbrico dual 2.4 GHz + Bluetooth con batería recargable.",
       "precio": 21000,
-      "imagen": "images/productos/mou-netmak-optimize-m640.webp",
+      "imagen": "images/productos/netmak-optimize-m640.webp",
       "palabrasClave": [
         "mouse",
         "netmak",
@@ -928,7 +954,8 @@
         "m640",
         "inalambrico",
         "bluetooth",
-        "2.4ghz"
+        "2.4ghz",
+        "recargable"
       ],
       "codigo": "M640",
       "insignia": "Retiro en local"
@@ -942,7 +969,7 @@
       "nombre": "Genius NX-7000X",
       "especificacion": "Receptor USB, diseño portátil.",
       "precio": 0,
-      "imagen": "images/productos/mou-genius-nx7000x.webp",
+      "imagen": "images/productos/genius-nx-7000x.webp",
       "palabrasClave": [
         "mouse",
         "genius",
@@ -963,7 +990,7 @@
       "nombre": "Logitech M170",
       "especificacion": "Compacto, Plug & Play de largo alcance.",
       "precio": 22000,
-      "imagen": "images/productos/mou-logitech-m170.webp",
+      "imagen": "images/productos/logitech-m170.webp",
       "palabrasClave": [
         "mouse",
         "logitech",
@@ -976,23 +1003,49 @@
       "insignia": "Retiro en local"
     },
     {
+      "id": "mou-logitech-m100",
+      "rubro": "perifericos",
+      "categoria": "Mouses",
+      "tipo": "Cable USB",
+      "marca": "Logitech",
+      "nombre": "Logitech M100",
+      "especificacion": "Mouse óptico con cable USB de gran tamaño, ambidiestro Plug & Play.",
+      "precio": 0,
+      "imagen": "images/productos/logitech-m100.webp",
+      "palabrasClave": [
+        "mouse",
+        "logitech",
+        "m100",
+        "optico",
+        "usb",
+        "cable",
+        "oficina",
+        "pc"
+      ],
+      "codigo": "M100",
+      "insignia": "Retiro en local"
+    },
+    {
       "id": "mou-noga-inalambrico",
       "rubro": "perifericos",
       "categoria": "Mouses",
       "tipo": "Inalámbrico",
       "marca": "Noga",
-      "nombre": "Noga Mouse Inalámbrico",
-      "especificacion": "Receptor USB, caja azul, ergonómico.",
+      "nombre": "Noga NGM-680",
+      "especificacion": "Mouse inalámbrico 2.4 GHz con sensor óptico, receptor USB y diseño ergonómico.",
       "precio": 16500,
-      "imagen": "images/productos/mou-noga-inalambrico.webp",
+      "imagen": "images/productos/noga-ngm-680.webp",
       "palabrasClave": [
         "mouse",
         "noga",
+        "ngm-680",
         "inalambrico",
+        "2.4ghz",
         "usb",
-        "ergonomico"
+        "ergonomico",
+        "optico"
       ],
-      "codigo": "",
+      "codigo": "NGM-680",
       "insignia": "Retiro en local"
     },
     {
