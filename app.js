@@ -514,10 +514,12 @@
     const badge = getBadgeInfo(item.insignia);
     const badgeHtml = `<span class="commercial-badge ${badge.cls}">${escapeHtml(badge.text)}</span>`;
     const imgSrc = String(item.imagen || "").trim();
+    const isProductMedia = item.rubro !== "controles-remotos";
+    const mediaClass = isProductMedia ? "card-media card-media--producto" : "card-media";
 
     if (imgSrc) {
       return `
-        <div class="card-media">
+        <div class="${mediaClass}">
           <img
             src="${escapeHtml(imgSrc)}"
             alt="${escapeHtml(item.nombre)}"
@@ -531,7 +533,7 @@
     }
 
     return `
-      <div class="card-media is-placeholder" aria-label="Sin foto cargada aún">
+      <div class="${mediaClass} is-placeholder" aria-label="Sin foto cargada aún">
         <div class="photo-placeholder">
           ${PLACEHOLDER_ICON}
           <span>Foto próximamente</span>

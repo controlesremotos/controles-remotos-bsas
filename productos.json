@@ -281,7 +281,7 @@
       "nombre": "Havit Gamenote H2230E",
       "especificacion": "Conector 3.5 mm, micrófono desmontable, altavoces de 50 mm.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/aur-havit-h2230e.webp",
       "palabrasClave": [
         "auricular",
         "gamer",
@@ -304,7 +304,7 @@
       "nombre": "Havit Gamenote H2230U",
       "especificacion": "Cable USB, sonido virtual 7.1, micrófono integrado.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/aur-havit-h2230u.webp",
       "palabrasClave": [
         "auricular",
         "gamer",
@@ -327,7 +327,7 @@
       "nombre": "Raptor Shadow Core",
       "especificacion": "Conector 3.5 mm + iluminación RGB, sonido envolvente.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/aur-raptor-shadow-core.webp",
       "palabrasClave": [
         "auricular",
         "gamer",
@@ -349,7 +349,7 @@
       "nombre": "Noga Stormer ST-704",
       "especificacion": "Micrófono, RGB, conector 3.5 mm TRRS (PC y consolas).",
       "precio": 47000,
-      "imagen": "",
+      "imagen": "images/productos/aur-noga-stormer-st704.webp",
       "palabrasClave": [
         "auricular",
         "gamer",
@@ -373,7 +373,7 @@
       "nombre": "Noga Voice NGV-400",
       "especificacion": "Liviano con micrófono para PC, videollamadas y gaming.",
       "precio": 17000,
-      "imagen": "",
+      "imagen": "images/productos/aur-noga-voice-ngv400.webp",
       "palabrasClave": [
         "auricular",
         "noga",
@@ -479,7 +479,7 @@
       "nombre": "Noga Micrófono Streamer",
       "especificacion": "Unidireccional, con brazo articulado, filtro antipop y soporte.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/mic-noga-streamer.webp",
       "palabrasClave": [
         "microfono",
         "noga",
@@ -501,7 +501,7 @@
       "nombre": "Noga Micrófono Condensador",
       "especificacion": "Plug 3.5 mm con soporte para escritorio/mano.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/mic-noga-condensador-35.webp",
       "palabrasClave": [
         "microfono",
         "noga",
@@ -544,7 +544,7 @@
       "nombre": "Logitech G203",
       "especificacion": "Gamer RGB Lightsync, sensor óptico de alta precisión.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/mou-logitech-g203.webp",
       "palabrasClave": [
         "mouse",
         "logitech",
@@ -566,7 +566,7 @@
       "nombre": "Redragon Mirage",
       "especificacion": "Mouse gamer óptico con diseño ergonómico.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/mou-redragon-mirage.webp",
       "palabrasClave": [
         "mouse",
         "redragon",
@@ -587,7 +587,7 @@
       "nombre": "Redragon Storm Grip",
       "especificacion": "8000 DPI, 9 botones programables.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/mou-redragon-storm-grip.webp",
       "palabrasClave": [
         "mouse",
         "redragon",
@@ -609,7 +609,7 @@
       "nombre": "Noga Stormer LED Colors",
       "especificacion": "Iluminación LED (negro y naranja).",
       "precio": 13000,
-      "imagen": "",
+      "imagen": "images/productos/mou-noga-stormer-led.webp",
       "palabrasClave": [
         "mouse",
         "noga",
@@ -632,7 +632,7 @@
       "nombre": "Noga Stormer Wind RGB",
       "especificacion": "Iluminación RGB, hasta 3500 DPI.",
       "precio": 32000,
-      "imagen": "",
+      "imagen": "images/productos/mou-noga-stormer-wind-rgb.webp",
       "palabrasClave": [
         "mouse",
         "noga",
@@ -655,7 +655,7 @@
       "nombre": "Genius DX-110",
       "especificacion": "Óptico clásico ambidiestro Plug & Play.",
       "precio": 13000,
-      "imagen": "",
+      "imagen": "images/productos/mou-genius-dx110.webp",
       "palabrasClave": [
         "mouse",
         "genius",
@@ -677,7 +677,7 @@
       "nombre": "Logitech M90",
       "especificacion": "Óptico de instalación directa para PC o notebook.",
       "precio": 15000,
-      "imagen": "",
+      "imagen": "images/productos/mou-logitech-m90.webp",
       "palabrasClave": [
         "mouse",
         "logitech",
@@ -699,7 +699,7 @@
       "nombre": "Multi MP100",
       "especificacion": "Óptico compacto Plug & Play.",
       "precio": 13000,
-      "imagen": "",
+      "imagen": "images/productos/mou-multi-mp100.webp",
       "palabrasClave": [
         "mouse",
         "multi",
@@ -720,7 +720,7 @@
       "nombre": "Netmak Optimize M640",
       "especificacion": "Inalámbrico dual, blanco y negro.",
       "precio": 21000,
-      "imagen": "",
+      "imagen": "images/productos/mou-netmak-optimize-m640.webp",
       "palabrasClave": [
         "mouse",
         "netmak",
@@ -742,7 +742,7 @@
       "nombre": "Genius NX-7000X",
       "especificacion": "Receptor USB, diseño portátil.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/mou-genius-nx7000x.webp",
       "palabrasClave": [
         "mouse",
         "genius",
@@ -763,7 +763,7 @@
       "nombre": "Logitech M170",
       "especificacion": "Compacto, Plug & Play de largo alcance.",
       "precio": 22000,
-      "imagen": "",
+      "imagen": "images/productos/mou-logitech-m170.webp",
       "palabrasClave": [
         "mouse",
         "logitech",
@@ -784,7 +784,7 @@
       "nombre": "Noga Mouse Inalámbrico",
       "especificacion": "Receptor USB, caja azul, ergonómico.",
       "precio": 16500,
-      "imagen": "",
+      "imagen": "images/productos/mou-noga-inalambrico.webp",
       "palabrasClave": [
         "mouse",
         "noga",
@@ -804,7 +804,7 @@
       "nombre": "Logitech K835 TKL Mechanical",
       "especificacion": "Mecánico compacto sin pad numérico, chasis de aluminio.",
       "precio": 110000,
-      "imagen": "",
+      "imagen": "images/productos/tec-logitech-k835-tkl.webp",
       "palabrasClave": [
         "teclado",
         "logitech",
@@ -826,7 +826,7 @@
       "nombre": "Redragon Deimos",
       "especificacion": "Mecánico/compacto con iluminación Chroma RGB.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/tec-redragon-deimos.webp",
       "palabrasClave": [
         "teclado",
         "redragon",
@@ -848,7 +848,7 @@
       "nombre": "Redragon Dark Avenger",
       "especificacion": "Mecánico TKL con iluminación RGB.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/tec-redragon-dark-avenger.webp",
       "palabrasClave": [
         "teclado",
         "redragon",
@@ -870,7 +870,7 @@
       "nombre": "Kosmo Gaming Keyboard",
       "especificacion": "Completo de 105 teclas con funciones multimedia FN.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/tec-kosmo-gaming.webp",
       "palabrasClave": [
         "teclado",
         "kosmo",
@@ -891,7 +891,7 @@
       "nombre": "Xemoki XK-GK807",
       "especificacion": "Teclado + mouse con retroiluminación LED.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/tec-xemoki-xkgk807.webp",
       "palabrasClave": [
         "teclado",
         "mouse",
@@ -913,7 +913,7 @@
       "nombre": "Genius Copilot KB-7123",
       "especificacion": "Apoyamuñecas y tecla dedicada Copilot AI.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/tec-genius-copilot-kb7123.webp",
       "palabrasClave": [
         "teclado",
         "genius",
@@ -934,7 +934,7 @@
       "nombre": "Philips K624",
       "especificacion": "Bluetooth multidispositivo compacto.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/tec-philips-k624.webp",
       "palabrasClave": [
         "teclado",
         "philips",
@@ -955,7 +955,7 @@
       "nombre": "Philips C254",
       "especificacion": "Teclado + mouse con cable USB.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/tec-philips-c254.webp",
       "palabrasClave": [
         "teclado",
         "mouse",
@@ -977,7 +977,7 @@
       "nombre": "Noga NKB-Q40 / NKB-Q50",
       "especificacion": "Dual 2.4G/BT con soporte para celular (y versión multimedia RGB).",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/tec-noga-nkb-q40-q50.webp",
       "palabrasClave": [
         "teclado",
         "noga",
@@ -1000,7 +1000,7 @@
       "nombre": "Noga NKB-9800 / NKB-8800",
       "especificacion": "Teclado teclas redondas retro + mouse inalámbrico.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/tec-noga-nkb-9800-8800.webp",
       "palabrasClave": [
         "teclado",
         "mouse",
@@ -1023,7 +1023,7 @@
       "nombre": "A2000 Wireless Set",
       "especificacion": "Teclado compacto + mouse (rosa/pastel).",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/tec-a2000-wireless-set.webp",
       "palabrasClave": [
         "teclado",
         "mouse",
@@ -1046,7 +1046,7 @@
       "nombre": "Global K227BKMEDIAUSB",
       "especificacion": "Teclado multimedia estándar.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/tec-global-k227bkmediausb.webp",
       "palabrasClave": [
         "teclado",
         "global",
@@ -1066,7 +1066,7 @@
       "nombre": "Havit KB278GCM-SP",
       "especificacion": "Teclado + mouse inalámbricos 2.4 GHz.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/tec-havit-kb278gcm-sp.webp",
       "palabrasClave": [
         "teclado",
         "mouse",
@@ -1088,7 +1088,7 @@
       "nombre": "Netmak Teclado Numérico",
       "especificacion": "Pad numérico independiente.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/tec-netmak-numerico.webp",
       "palabrasClave": [
         "teclado",
         "numerico",
@@ -1109,7 +1109,7 @@
       "nombre": "Pro21 Cargador de Auto",
       "especificacion": "Variantes 3.1A / 3.4A doble USB y versión 65W carga rápida.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/acc-pro21-auto.webp",
       "palabrasClave": [
         "cargador",
         "auto",
@@ -1132,7 +1132,7 @@
       "nombre": "Mobile Cargador Mini Auto",
       "especificacion": "Entrada USB y PD con iluminación.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/acc-mobile-mini-auto.webp",
       "palabrasClave": [
         "cargador",
         "auto",
@@ -1154,7 +1154,7 @@
       "nombre": "Soul Cargador PD 35W",
       "especificacion": "Carga rápida Power Delivery 35W.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/acc-soul-pd-35w.webp",
       "palabrasClave": [
         "cargador",
         "pared",
@@ -1176,7 +1176,7 @@
       "nombre": "Karsen Cargador 3.1A (2 USB)",
       "especificacion": "Con cable incluido (Lightning / Micro USB).",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/acc-karsen-31a.webp",
       "palabrasClave": [
         "cargador",
         "pared",
@@ -1198,7 +1198,7 @@
       "nombre": "Legatus Cargador 5.0A (2 USB)",
       "especificacion": "Carga rápida con cable incluido.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/acc-legatus-50a.webp",
       "palabrasClave": [
         "cargador",
         "pared",
@@ -1219,7 +1219,7 @@
       "nombre": "Netmak Cargador USB-C",
       "especificacion": "Carga rápida, versión simple y doble puerto.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/acc-netmak-usbc.webp",
       "palabrasClave": [
         "cargador",
         "pared",
@@ -1240,7 +1240,7 @@
       "nombre": "Mobile 65W PD Trio",
       "especificacion": "Super Fast Charging 65W múltiples puertos.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/acc-mobile-65w-pd-trio.webp",
       "palabrasClave": [
         "cargador",
         "pared",
@@ -1262,7 +1262,7 @@
       "nombre": "Noga NGA-40 USB-C 65W",
       "especificacion": "Alta potencia con cable USB-C.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/acc-noga-nga40-65w.webp",
       "palabrasClave": [
         "cargador",
         "pared",
@@ -1284,7 +1284,7 @@
       "nombre": "Mobile PD 45W / 20W USB-C",
       "especificacion": "Adaptadores de pared carga rápida Power Delivery.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/acc-mobile-pd-45w-20w.webp",
       "palabrasClave": [
         "cargador",
         "pared",
@@ -1307,7 +1307,7 @@
       "nombre": "Sony PS3 Cable USB",
       "especificacion": "Cable de carga rápida para joystick PS3.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/cab-sony-ps3-usb.webp",
       "palabrasClave": [
         "cable",
         "sony",
@@ -1328,7 +1328,7 @@
       "nombre": "Karsen C-203 Micro USB",
       "especificacion": "Cable de datos y carga Micro USB.",
       "precio": 7000,
-      "imagen": "",
+      "imagen": "images/productos/cab-karsen-c203-microusb.webp",
       "palabrasClave": [
         "cable",
         "karsen",
@@ -1349,7 +1349,7 @@
       "nombre": "Mobile USB 3.1A Lightning",
       "especificacion": "1.2 m / 2 m para iPhone.",
       "precio": 9500,
-      "imagen": "",
+      "imagen": "images/productos/cab-mobile-usb-lightning.webp",
       "palabrasClave": [
         "cable",
         "mobile",
@@ -1370,7 +1370,7 @@
       "nombre": "Mobile USB 3.1A USB-C",
       "especificacion": "1.2 m / 2 m para Android / USB-C.",
       "precio": 12000,
-      "imagen": "",
+      "imagen": "images/productos/cab-mobile-usb-usbc.webp",
       "palabrasClave": [
         "cable",
         "mobile",
@@ -1391,7 +1391,7 @@
       "nombre": "Mobile Tipo-C a Lightning 3.1A",
       "especificacion": "1.2 m para carga rápida iPhone.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/cab-mobile-usbc-lightning.webp",
       "palabrasClave": [
         "cable",
         "mobile",
@@ -1413,7 +1413,7 @@
       "nombre": "Ganci Turbo Rápido 120W",
       "especificacion": "Alta potencia para carga turbo.",
       "precio": 12000,
-      "imagen": "",
+      "imagen": "images/productos/cab-ganci-turbo-120w.webp",
       "palabrasClave": [
         "cable",
         "ganci",
@@ -1433,7 +1433,7 @@
       "nombre": "Wibek 6A Turbo",
       "especificacion": "Cable de datos reforzado carga rápida.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/cab-wibek-6a-turbo.webp",
       "palabrasClave": [
         "cable",
         "wibek",
@@ -1454,7 +1454,7 @@
       "nombre": "Camera Film (Lentes)",
       "especificacion": "Protectores de lente para iPhone (11/12, 12 Pro Max, 15) y Samsung (A16, A51).",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/acc-camera-film-lentes.webp",
       "palabrasClave": [
         "protector",
         "lente",
@@ -1480,7 +1480,7 @@
       "nombre": "LED Neon Rope Light RGB 5V",
       "especificacion": "Tira LED neón flexible RGB controlable.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/acc-led-neon-rope-rgb.webp",
       "palabrasClave": [
         "led",
         "neon",
