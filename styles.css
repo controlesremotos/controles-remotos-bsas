@@ -971,9 +971,27 @@ a {
 .card-media {
   position: relative;
   aspect-ratio: 4 / 3;
-  background: var(--media-bg);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 36px 14px 10px 18px;
+  background: #ffffff;
   border-bottom: 1px solid var(--border);
   overflow: hidden;
+}
+
+.card-media:not(.is-placeholder)::after {
+  content: "";
+  position: absolute;
+  right: 10px;
+  bottom: 8px;
+  width: 50px;
+  height: 50px;
+  background: url("assets/mascota-cr.png") no-repeat center / contain;
+  opacity: 0.22;
+  pointer-events: none;
+  user-select: none;
+  z-index: 1;
 }
 
 .card-media.is-placeholder {
@@ -981,13 +999,18 @@ a {
   display: flex;
   align-items: center;
   justify-content: center;
+  padding: 0;
   background: var(--media-bg);
 }
 
 .card-media img {
+  position: relative;
+  z-index: 2;
+  display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: left center;
 }
 
 .photo-placeholder {
@@ -1012,8 +1035,9 @@ a {
 
 .commercial-badge {
   position: absolute;
-  top: 9px;
+  top: 8px;
   left: 9px;
+  z-index: 3;
   display: inline-flex;
   align-items: center;
   padding: 3px 9px;
@@ -1041,6 +1065,24 @@ a {
   background: var(--offer-soft);
   color: var(--offer-text);
   border: 1px solid var(--offer-border);
+}
+
+.card-media:not(.is-placeholder) .commercial-badge.is-local {
+  background: #ecfdf5;
+  color: #15803d;
+  border-color: rgba(22, 163, 74, 0.36);
+}
+
+.card-media:not(.is-placeholder) .commercial-badge.is-new {
+  background: #ecfeff;
+  color: #0e7490;
+  border-color: rgba(14, 116, 144, 0.32);
+}
+
+.card-media:not(.is-placeholder) .commercial-badge.is-offer {
+  background: #fff7ed;
+  color: #c2410c;
+  border-color: rgba(234, 88, 12, 0.36);
 }
 
 .card-body {
