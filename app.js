@@ -49,6 +49,8 @@
     { id: "consultar", label: "A consultar" }
   ];
 
+  const PAGE_SIZE = 48;
+
   const state = {
     site: { ...DEFAULT_SITE },
     store: { ...DEFAULT_STORE },
@@ -57,13 +59,16 @@
     query: "",
     rubro: "todos",
     type: "Todos",
+    brand: "Todas",
     priceMode: "todos",
-    sort: "featured"
+    sort: "featured",
+    visibleLimit: PAGE_SIZE
   };
 
   const els = {
     brandMark: document.getElementById("brand-mark"),
     rubrosGrid: document.getElementById("rubros-grid"),
+    subfilterLabel: document.getElementById("subfilter-label"),
     typeFilters: document.getElementById("type-filters"),
     priceFilters: document.getElementById("price-filters"),
     searchInput: document.getElementById("search-input"),
@@ -73,6 +78,9 @@
     resultsCount: document.getElementById("results-count"),
     resetBtn: document.getElementById("reset-filters-btn"),
     productGrid: document.getElementById("product-grid"),
+    loadMoreWrap: document.getElementById("load-more-wrap"),
+    loadMoreBtn: document.getElementById("load-more-btn"),
+    showAllBtn: document.getElementById("show-all-btn"),
     emptyState: document.getElementById("empty-state"),
     emptyTitle: document.getElementById("empty-title"),
     emptyDesc: document.getElementById("empty-desc"),
@@ -280,16 +288,46 @@
     return ["Todos", ...Array.from(new Set(scope.map((p) => p.tipo).filter(Boolean)))];
   }
 
-  function renderFilters() {
-    const types = getAvailableTypes();
-    if (!types.includes(state.type)) state.type = "Todos";
+  function getAvailableControlBrands() {
+    const counts = new Map();
+    state.products
+      .filter((p) => p.rubro === "controles-remotos")
+      .forEach((p) => {
+        const list = Array.isArray(p.marcas) ? p.marcas : [];
+        list.forEach((m) => {
+          counts.set(m, (counts.get(m) || 0) + 1);
+        });
+      });
 
-    els.typeFilters.innerHTML = types
-      .map((t) => {
-        const pressed = state.type === t ? "true" : "false";
-        return `<button type="button" class="chip" data-type="${escapeHtml(t)}" aria-pressed="${pressed}">${escapeHtml(t)}</button>`;
-      })
-      .join("");
+    const sortedBrands = Array.from(counts.entries())
+      .sort((a, b) => (b[1] - a[1]) || a[0].localeCompare(b[0], "es"))
+      .map(([brand]) => brand);
+
+    return ["Todas", ...sortedBrands];
+  }
+
+  function renderFilters() {
+    if (state.rubro === "controles-remotos") {
+      if (els.subfilterLabel) els.subfilterLabel.textContent = "Marca compatible";
+      const brands = getAvailableControlBrands();
+      if (!brands.includes(state.brand)) state.brand = "Todas";
+      els.typeFilters.innerHTML = brands
+        .map((b) => {
+          const pressed = state.brand === b ? "true" : "false";
+          return `<button type="button" class="chip" data-brand="${escapeHtml(b)}" aria-pressed="${pressed}">${escapeHtml(b)}</button>`;
+        })
+        .join("");
+    } else {
+      if (els.subfilterLabel) els.subfilterLabel.textContent = "Subcategoría / Tipo";
+      const types = getAvailableTypes();
+      if (!types.includes(state.type)) state.type = "Todos";
+      els.typeFilters.innerHTML = types
+        .map((t) => {
+          const pressed = state.type === t ? "true" : "false";
+          return `<button type="button" class="chip" data-type="${escapeHtml(t)}" aria-pressed="${pressed}">${escapeHtml(t)}</button>`;
+        })
+        .join("");
+    }
 
     els.priceFilters.innerHTML = PRICE_FILTERS
       .map((pf) => {
@@ -304,7 +342,14 @@
 
     const filtered = state.products.filter((item) => {
       if (state.rubro !== "todos" && item.rubro !== state.rubro) return false;
-      if (state.type !== "Todos" && item.tipo !== state.type) return false;
+      if (state.rubro === "controles-remotos") {
+        if (state.brand !== "Todas") {
+          const list = Array.isArray(item.marcas) ? item.marcas : [];
+          if (!list.includes(state.brand)) return false;
+        }
+      } else if (state.type !== "Todos" && item.tipo !== state.type) {
+        return false;
+      }
       if (state.priceMode === "con-precio" && !hasPrice(item)) return false;
       if (state.priceMode === "consultar" && hasPrice(item)) return false;
       if (tokens.length === 0) return true;
@@ -312,7 +357,9 @@
       const haystack = normalizeText([
         item.nombre,
         item.codigo,
+        item.codigo_interno,
         item.marca,
+        Array.isArray(item.marcas) ? item.marcas.join(" ") : "",
         item.categoria,
         getRubroName(item.rubro),
         item.tipo,
@@ -388,17 +435,20 @@
       ? (state.store.condicionPrecio || "Efectivo / transferencia · Tarjeta: consultar")
       : (state.store.condicionConsultar || "Efectivo, transferencia o tarjeta");
 
+    const isControl = item.rubro === "controles-remotos" && Array.isArray(item.marcas);
     const waLines = [
       `Hola ${state.store.nombre}! Quiero consultar por:`,
       `• Modelo: ${item.nombre}`,
       item.codigo ? `• Código: ${item.codigo}` : null,
-      `• Rubro: ${getRubroName(item.rubro) || item.categoria} (${item.tipo})`,
+      isControl
+        ? `• Marcas compatibles: ${item.marcas.join(", ")}`
+        : `• Rubro: ${getRubroName(item.rubro) || item.categoria} (${item.tipo})`,
       priced ? `• Precio publicado: ${priceText}` : "• Solicito precio y disponibilidad"
     ].filter(Boolean);
     const waUrl = buildWhatsAppUrl(waLines.join("\n"));
 
     const codeRow = item.codigo
-      ? `<p class="card-code">Cód.: <strong>${escapeHtml(item.codigo)}</strong> · ${escapeHtml(item.marca)}</p>`
+      ? `<p class="card-code">Cód.: <strong>${escapeHtml(item.codigo)}</strong>${isControl ? "" : ` · ${escapeHtml(item.marca)}`}</p>`
       : `<p class="card-code">Marca: <strong>${escapeHtml(item.marca)}</strong></p>`;
 
     return `
@@ -445,6 +495,7 @@
       state.query.trim() !== "" ||
       state.rubro !== "todos" ||
       state.type !== "Todos" ||
+      state.brand !== "Todas" ||
       state.priceMode !== "todos";
 
     els.resetBtn.hidden = !hasFilters;
@@ -453,42 +504,52 @@
 
     if (items.length === 0) {
       els.productGrid.innerHTML = "";
+      if (els.loadMoreWrap) els.loadMoreWrap.hidden = true;
       els.emptyState.hidden = false;
-
-      if (state.rubro === "controles-remotos" && state.query.trim() === "") {
-        els.emptyTitle.textContent = "Consultá tu control remoto directo por WhatsApp";
-        els.emptyDesc.textContent = "Estamos cargando los modelos verificados de controles. Mandanos una foto de tu control viejo o el modelo de tu TV/aire y te confirmamos stock y precio al instante.";
-        els.emptyWaBtn.textContent = "Enviar foto por WhatsApp";
-        els.emptyWaBtn.setAttribute(
-          "href",
-          buildWhatsAppUrl(`Hola ${state.store.nombre}! Te envío foto/modelo de mi control remoto para consultar stock y precio.`)
-        );
-        els.resultsCount.textContent = "Atención directa por WhatsApp";
-      } else {
-        els.emptyTitle.textContent = "No encontramos productos con esa búsqueda";
-        els.emptyDesc.textContent = "Probá con otra marca o consultanos directamente por WhatsApp para confirmar disponibilidad.";
-        els.emptyWaBtn.textContent = "Consultar por WhatsApp";
-        els.emptyWaBtn.setAttribute(
-          "href",
-          buildWhatsAppUrl(`Hola ${state.store.nombre}! Busqué "${state.query || getRubroName(state.rubro)}" y quería consultar disponibilidad.`)
-        );
-        els.resultsCount.textContent = "Sin resultados";
-      }
+      els.emptyTitle.textContent = "No encontramos productos con esa búsqueda";
+      els.emptyDesc.textContent = "Probá con otra marca o código (ej.: Samsung, LG, LCD-407) o consultanos directo por WhatsApp.";
+      els.emptyWaBtn.textContent = "Consultar por WhatsApp";
+      els.emptyWaBtn.setAttribute(
+        "href",
+        buildWhatsAppUrl(`Hola ${state.store.nombre}! Busqué "${state.query || getRubroName(state.rubro)}" y quería consultar disponibilidad.`)
+      );
+      els.resultsCount.textContent = "Sin resultados";
       return;
     }
 
     els.emptyState.hidden = true;
     const total = state.products.length;
-    els.resultsCount.textContent = hasFilters
-      ? `Mostrando ${items.length} de ${total} productos`
-      : `${items.length} productos verificados en catálogo`;
+    const visibleItems = items.slice(0, state.visibleLimit);
+    const remaining = items.length - visibleItems.length;
 
-    els.productGrid.innerHTML = items.map(renderCard).join("");
+    const brandSuffix = state.rubro === "controles-remotos" && state.brand !== "Todas" ? ` · ${state.brand}` : "";
+    if (remaining > 0) {
+      els.resultsCount.textContent = hasFilters
+        ? `Mostrando ${visibleItems.length} de ${items.length} coincidencias${brandSuffix} (${total} en total)`
+        : `Mostrando ${visibleItems.length} de ${items.length} productos verificados`;
+    } else {
+      els.resultsCount.textContent = hasFilters
+        ? `Mostrando ${items.length} de ${total} productos${brandSuffix}`
+        : `${items.length} productos verificados en catálogo`;
+    }
+
+    els.productGrid.innerHTML = visibleItems.map(renderCard).join("");
+
+    if (els.loadMoreWrap) {
+      els.loadMoreWrap.hidden = remaining <= 0;
+      if (remaining > 0) {
+        const nextBatch = Math.min(PAGE_SIZE, remaining);
+        els.loadMoreBtn.textContent = `Mostrar ${nextBatch} más (${remaining} restantes)`;
+        els.showAllBtn.textContent = `Ver los ${items.length}`;
+      }
+    }
   }
 
   function selectRubro(rubroId, shouldScroll) {
     state.rubro = state.rubro === rubroId ? "todos" : rubroId;
     state.type = "Todos";
+    state.brand = "Todas";
+    state.visibleLimit = PAGE_SIZE;
     renderQuickCategories();
     renderFilters();
     renderCatalog();
@@ -502,7 +563,9 @@
     state.query = "";
     state.rubro = "todos";
     state.type = "Todos";
+    state.brand = "Todas";
     state.priceMode = "todos";
+    state.visibleLimit = PAGE_SIZE;
     els.searchInput.value = "";
     renderQuickCategories();
     renderFilters();
@@ -513,11 +576,13 @@
   function bindEvents() {
     els.searchInput.addEventListener("input", (event) => {
       state.query = event.target.value;
+      state.visibleLimit = PAGE_SIZE;
       renderCatalog();
     });
 
     els.searchClear.addEventListener("click", () => {
       state.query = "";
+      state.visibleLimit = PAGE_SIZE;
       els.searchInput.value = "";
       renderCatalog();
       els.searchInput.focus();
@@ -532,9 +597,18 @@
     }
 
     els.typeFilters.addEventListener("click", (event) => {
+      const brandBtn = event.target.closest("[data-brand]");
+      if (brandBtn) {
+        state.brand = brandBtn.dataset.brand;
+        state.visibleLimit = PAGE_SIZE;
+        renderFilters();
+        renderCatalog();
+        return;
+      }
       const btn = event.target.closest("[data-type]");
       if (!btn) return;
       state.type = btn.dataset.type;
+      state.visibleLimit = PAGE_SIZE;
       renderFilters();
       renderCatalog();
     });
@@ -543,14 +617,30 @@
       const btn = event.target.closest("[data-price-mode]");
       if (!btn) return;
       state.priceMode = btn.dataset.priceMode;
+      state.visibleLimit = PAGE_SIZE;
       renderFilters();
       renderCatalog();
     });
 
     els.sortSelect.addEventListener("change", (event) => {
       state.sort = event.target.value;
+      state.visibleLimit = PAGE_SIZE;
       renderCatalog();
     });
+
+    if (els.loadMoreBtn) {
+      els.loadMoreBtn.addEventListener("click", () => {
+        state.visibleLimit += PAGE_SIZE;
+        renderCatalog();
+      });
+    }
+
+    if (els.showAllBtn) {
+      els.showAllBtn.addEventListener("click", () => {
+        state.visibleLimit = Infinity;
+        renderCatalog();
+      });
+    }
 
     els.resetBtn.addEventListener("click", resetAllFilters);
     els.emptyResetBtn.addEventListener("click", resetAllFilters);

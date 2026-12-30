@@ -120,8 +120,8 @@
       <div class="container filters-stack">
         <!-- Bloque 1: Subfiltros con scroll horizontal limpio -->
         <div class="subfilter-block">
-          <span class="filter-label">Subcategoría / Tipo</span>
-          <div class="chip-scroll-sub" id="type-filters" role="group" aria-label="Filtrar por tipo o conexión"></div>
+          <span class="filter-label" id="subfilter-label">Subcategoría / Tipo</span>
+          <div class="chip-scroll-sub" id="type-filters" role="group" aria-label="Filtrar por tipo, conexión o marca"></div>
         </div>
 
         <!-- Bloque 2: Estado de precio y selector de orden en fila independiente -->
@@ -154,6 +154,11 @@
 
         <div class="product-grid" id="product-grid">
           <!-- Tarjetas renderizadas dinámicamente desde productos.json -->
+        </div>
+
+        <div class="load-more-wrap" id="load-more-wrap" hidden>
+          <button type="button" id="load-more-btn" class="btn-secondary">Mostrar más productos</button>
+          <button type="button" id="show-all-btn" class="link-btn">Mostrar todos</button>
         </div>
 
         <!-- Estado vacío / Controles Remotos en carga con mascota Control CR -->

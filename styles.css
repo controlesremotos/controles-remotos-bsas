@@ -696,6 +696,15 @@ a {
   min-width: 0;
 }
 
+.load-more-wrap {
+  margin-top: 22px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px 18px;
+}
+
 .product-card {
   display: flex;
   flex-direction: column;
