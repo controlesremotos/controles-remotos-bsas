@@ -97,7 +97,8 @@
     emptyDesc: document.getElementById("empty-desc"),
     emptyWaBtn: document.getElementById("empty-whatsapp-btn"),
     emptyResetBtn: document.getElementById("empty-reset-btn"),
-    catalogAnchor: document.getElementById("catalogo")
+    catalogAnchor: document.getElementById("catalogo"),
+    floatingWaBtn: document.getElementById("floating-wa-btn")
   };
 
   function normalizeText(value) {
@@ -854,7 +855,33 @@
     }
   }
 
+  function setupCompactFloatingWa() {
+    const btn = els.floatingWaBtn;
+    if (!btn) return;
+
+    const threshold = Number(btn.dataset.compactThreshold) || 180;
+    let ticking = false;
+
+    const update = () => {
+      const compact = window.scrollY > threshold;
+      btn.classList.toggle("is-compact", compact);
+      ticking = false;
+    };
+
+    const onScroll = () => {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(update);
+      }
+    };
+
+    update();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll, { passive: true });
+  }
+
   hydrateSiteAndStore();
   bindEvents();
+  setupCompactFloatingWa();
   loadCatalogData();
 })();
