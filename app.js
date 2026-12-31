@@ -98,7 +98,8 @@
     emptyWaBtn: document.getElementById("empty-whatsapp-btn"),
     emptyResetBtn: document.getElementById("empty-reset-btn"),
     catalogAnchor: document.getElementById("catalogo"),
-    floatingWaBtn: document.getElementById("floating-wa-btn")
+    floatingWaBtn: document.getElementById("floating-wa-btn"),
+    scrollTopBtn: document.getElementById("scroll-top-btn")
   };
 
   function normalizeText(value) {
@@ -939,8 +940,49 @@
     window.addEventListener("resize", onScroll, { passive: true });
   }
 
+  function setupScrollTopButton() {
+    const btn = els.scrollTopBtn;
+    if (!btn) return;
+
+    const threshold = Number(btn.dataset.showThreshold) || 600;
+    let ticking = false;
+
+    const update = () => {
+      const visible = window.scrollY > threshold;
+      btn.classList.toggle("is-visible", visible);
+      btn.setAttribute("aria-hidden", visible ? "false" : "true");
+      if (visible) {
+        btn.removeAttribute("tabindex");
+      } else {
+        btn.setAttribute("tabindex", "-1");
+      }
+      ticking = false;
+    };
+
+    const onScroll = () => {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(update);
+      }
+    };
+
+    btn.addEventListener("click", () => {
+      const prefersReducedMotion =
+        window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({
+        top: 0,
+        behavior: prefersReducedMotion ? "auto" : "smooth"
+      });
+    });
+
+    update();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll, { passive: true });
+  }
+
   hydrateSiteAndStore();
   bindEvents();
   setupCompactFloatingWa();
+  setupScrollTopButton();
   loadCatalogData();
 })();

@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Montserrat:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=productos-12" />
+  <link rel="stylesheet" href="styles.css?v=productos-13" />
 </head>
 <body>
   <!-- 1. Encabezado con mayor presencia de marca (Nombre -> Buscador -> Categorías) -->
@@ -318,26 +318,44 @@
     </div>
   </footer>
 
-  <!-- Burbuja/avatar de consulta rápida con Control CR -->
-  <a
-    id="floating-wa-btn"
-    class="mascot-wa-bubble"
-    href="https://wa.me/5491132410087"
-    target="_blank"
-    rel="noopener noreferrer"
-    aria-label="Consulta rápida por WhatsApp +54 9 11 3241-0087"
-    title="¿Consultás? Escribinos por WhatsApp +54 9 11 3241-0087"
-    data-compact-threshold="180"
-  >
-    <img src="assets/mascota-cr.png" alt="Control CR" width="44" height="44" class="mascot-avatar" />
-    <span class="mascot-wa-dot" aria-hidden="true">
-      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.46 0 .1 5.36.1 11.96c0 2.11.55 4.17 1.6 5.98L0 24l6.23-1.63a11.9 11.9 0 0 0 5.83 1.5h.01c6.6 0 11.96-5.36 11.96-11.96 0-3.2-1.25-6.2-3.51-8.43ZM12.07 21.85h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.7.97.99-3.6-.24-.37a9.84 9.84 0 0 1-1.51-5.29c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.87-9.93 9.87Z" />
+  <!-- Acciones flotantes: Subir + burbuja/avatar de consulta rápida con Control CR -->
+  <div class="floating-actions">
+    <button
+      type="button"
+      id="scroll-top-btn"
+      class="scroll-top-btn"
+      aria-label="Subir al inicio"
+      title="Subir"
+      data-show-threshold="600"
+      aria-hidden="true"
+      tabindex="-1"
+    >
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="18 15 12 9 6 15" />
       </svg>
-    </span>
-    <span class="mascot-wa-label">¿Consultás?</span>
-  </a>
+      <span class="scroll-top-label">Subir</span>
+    </button>
 
-  <script src="app.js?v=productos-12" defer></script>
+    <a
+      id="floating-wa-btn"
+      class="mascot-wa-bubble"
+      href="https://wa.me/5491132410087"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Consulta rápida por WhatsApp +54 9 11 3241-0087"
+      title="¿Consultás? Escribinos por WhatsApp +54 9 11 3241-0087"
+      data-compact-threshold="180"
+    >
+      <img src="assets/mascota-cr.png" alt="Control CR" width="44" height="44" class="mascot-avatar" />
+      <span class="mascot-wa-dot" aria-hidden="true">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.46 0 .1 5.36.1 11.96c0 2.11.55 4.17 1.6 5.98L0 24l6.23-1.63a11.9 11.9 0 0 0 5.83 1.5h.01c6.6 0 11.96-5.36 11.96-11.96 0-3.2-1.25-6.2-3.51-8.43ZM12.07 21.85h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.7.97.99-3.6-.24-.37a9.84 9.84 0 0 1-1.51-5.29c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.87-9.93 9.87Z" />
+        </svg>
+      </span>
+      <span class="mascot-wa-label">¿Consultás?</span>
+    </a>
+  </div>
+
+  <script src="app.js?v=productos-13" defer></script>
 </body>
 </html>
