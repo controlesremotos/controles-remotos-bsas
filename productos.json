@@ -816,6 +816,42 @@
       "insignia": "Retiro en local"
     },
     {
+      "id": "aur-kz-edcx",
+      "rubro": "audio",
+      "rubros": [
+        "audio",
+        "gamer"
+      ],
+      "categoria": "Auriculares",
+      "categorias": [
+        "Audio",
+        "Gamer",
+        "Auriculares"
+      ],
+      "tipo": "In-ear cable",
+      "marca": "KZ",
+      "nombre": "KZ EDCX Auriculares In-Ear",
+      "especificacion": "Auriculares in-ear monitor Hi-Fi con driver dinámico de 10 mm, diseño ergonómico sobre oreja y gran nitidez para música y gaming.",
+      "precio": 0,
+      "imagen": "images/productos/kz-edcx.webp",
+      "palabrasClave": [
+        "auricular",
+        "auriculares",
+        "kz",
+        "edcx",
+        "in-ear",
+        "iem",
+        "monitor",
+        "hifi",
+        "10mm",
+        "cable",
+        "audio",
+        "gamer"
+      ],
+      "codigo": "EDCX",
+      "insignia": "Retiro en local"
+    },
+    {
       "id": "mic-noga-streamer",
       "rubro": "audio",
       "categoria": "Micrófonos",
@@ -1681,6 +1717,256 @@
         "Periféricos",
         "Teclados y Combos"
       ]
+    },
+    {
+      "id": "joy-seisa-sj-703tm",
+      "rubro": "gamer",
+      "rubros": [
+        "gamer",
+        "perifericos"
+      ],
+      "categoria": "Joysticks y Consolas",
+      "categorias": [
+        "Gamer",
+        "Periféricos",
+        "Joysticks"
+      ],
+      "tipo": "Joystick cable USB",
+      "marca": "Seisa",
+      "nombre": "Seisa SJ-703TM Joystick",
+      "especificacion": "Joystick gamer USB transparente para PC con doble analógico, función Turbo/Clear y vibración.",
+      "precio": 0,
+      "imagen": "images/productos/seisa-sj-703tm.webp",
+      "palabrasClave": [
+        "joystick",
+        "gamepad",
+        "mando",
+        "control",
+        "seisa",
+        "sj-703tm",
+        "703tm",
+        "usb",
+        "pc",
+        "transparente",
+        "gamer",
+        "perifericos"
+      ],
+      "codigo": "SJ-703TM",
+      "insignia": "Retiro en local"
+    },
+    {
+      "id": "joy-dualshock-3-ps3",
+      "rubro": "gamer",
+      "rubros": [
+        "gamer",
+        "perifericos"
+      ],
+      "categoria": "Joysticks y Consolas",
+      "categorias": [
+        "Gamer",
+        "Periféricos",
+        "Joysticks"
+      ],
+      "tags": [
+        "réplica",
+        "replica",
+        "ps3",
+        "dualshock 3",
+        "inalambrico"
+      ],
+      "tipo": "Joystick inalámbrico (Réplica)",
+      "marca": "Réplica compatible PS3",
+      "nombre": "Joystick PS3 DualShock 3 (Réplica)",
+      "especificacion": "Réplica inalámbrica compatible (no original Sony) para PlayStation 3 y PC. Doble analógico y vibración.",
+      "precio": 0,
+      "imagen": "images/productos/sony-dualshock-3.webp",
+      "palabrasClave": [
+        "joystick",
+        "gamepad",
+        "mando",
+        "control",
+        "sony",
+        "ps3",
+        "playstation 3",
+        "dualshock 3",
+        "replica",
+        "réplica",
+        "compatible",
+        "no original",
+        "inalambrico",
+        "bluetooth",
+        "pc",
+        "gamer"
+      ],
+      "codigo": "DualShock 3 (Réplica)",
+      "insignia": "Retiro en local"
+    },
+    {
+      "id": "joy-dualshock-4-ps4",
+      "rubro": "gamer",
+      "rubros": [
+        "gamer",
+        "perifericos"
+      ],
+      "categoria": "Joysticks y Consolas",
+      "categorias": [
+        "Gamer",
+        "Periféricos",
+        "Joysticks"
+      ],
+      "tags": [
+        "réplica",
+        "replica",
+        "ps4",
+        "dualshock 4",
+        "inalambrico"
+      ],
+      "tipo": "Joystick inalámbrico (Réplica)",
+      "marca": "Réplica compatible PS4",
+      "nombre": "Joystick PS4 DualShock 4 (Réplica)",
+      "especificacion": "Réplica inalámbrica compatible (no original Sony) para PlayStation 4 y PC. Touchpad, doble analógico y vibración.",
+      "precio": 0,
+      "imagen": "images/productos/sony-dualshock-4.webp",
+      "palabrasClave": [
+        "joystick",
+        "gamepad",
+        "mando",
+        "control",
+        "sony",
+        "ps4",
+        "playstation 4",
+        "dualshock 4",
+        "replica",
+        "réplica",
+        "compatible",
+        "no original",
+        "inalambrico",
+        "bluetooth",
+        "pc",
+        "gamer"
+      ],
+      "codigo": "DualShock 4 (Réplica)",
+      "insignia": "Retiro en local"
+    },
+    {
+      "id": "joy-trust-gxt-muta",
+      "rubro": "gamer",
+      "rubros": [
+        "gamer",
+        "perifericos"
+      ],
+      "categoria": "Joysticks y Consolas",
+      "categorias": [
+        "Gamer",
+        "Periféricos",
+        "Joysticks"
+      ],
+      "tipo": "Joystick cable USB",
+      "marca": "Trust",
+      "nombre": "Trust Gaming GXT Muta Controller",
+      "especificacion": "Joystick gamer para PC y Laptop con gatillos sensibles a la presión, vibración y cable USB extra largo de 3 m.",
+      "precio": 0,
+      "imagen": "images/productos/trust-gxt-muta.webp",
+      "palabrasClave": [
+        "joystick",
+        "gamepad",
+        "mando",
+        "control",
+        "controller",
+        "trust",
+        "gaming",
+        "gxt",
+        "muta",
+        "pc",
+        "laptop",
+        "usb",
+        "gamer",
+        "perifericos"
+      ],
+      "codigo": "GXT Muta",
+      "insignia": "Retiro en local"
+    },
+    {
+      "id": "joy-xbox-360-pc",
+      "rubro": "gamer",
+      "rubros": [
+        "gamer",
+        "perifericos"
+      ],
+      "categoria": "Joysticks y Consolas",
+      "categorias": [
+        "Gamer",
+        "Periféricos",
+        "Joysticks"
+      ],
+      "tags": [
+        "réplica",
+        "replica",
+        "xbox 360",
+        "pc",
+        "windows",
+        "usb"
+      ],
+      "tipo": "Joystick cable USB (Réplica)",
+      "marca": "Réplica compatible Xbox 360",
+      "nombre": "Joystick Xbox 360 PC/USB (Réplica)",
+      "especificacion": "Réplica cableada USB compatible (no original Microsoft) para PC/Windows y Xbox 360. Doble analógico y vibración.",
+      "precio": 0,
+      "imagen": "images/productos/xbox-360-controller-pc.webp",
+      "palabrasClave": [
+        "joystick",
+        "gamepad",
+        "mando",
+        "control",
+        "controller",
+        "microsoft",
+        "xbox",
+        "xbox 360",
+        "replica",
+        "réplica",
+        "compatible",
+        "no original",
+        "cable",
+        "usb",
+        "pc",
+        "windows",
+        "gamer",
+        "perifericos"
+      ],
+      "codigo": "Xbox 360 USB (Réplica)",
+      "insignia": "Retiro en local"
+    },
+    {
+      "id": "con-noga-pocky-18",
+      "rubro": "gamer",
+      "rubros": [
+        "gamer"
+      ],
+      "categoria": "Joysticks y Consolas",
+      "categorias": [
+        "Gamer",
+        "Consolas"
+      ],
+      "tipo": "Consola portátil",
+      "marca": "Noga",
+      "nombre": "Noga Pocky-18 Consola Portátil",
+      "especificacion": "Consola portátil retro 8-bit con pantalla a color, +600 juegos clásicos integrados y 1 gamepad adicional incluido.",
+      "precio": 0,
+      "imagen": "images/productos/noga-pocky-18.webp",
+      "palabrasClave": [
+        "consola",
+        "portatil",
+        "retro",
+        "8 bit",
+        "noga",
+        "pocky-18",
+        "pocky 18",
+        "600 juegos",
+        "gamepad",
+        "gamer"
+      ],
+      "codigo": "POCKY-18",
+      "insignia": "Retiro en local"
     },
     {
       "id": "tec-genius-copilot-kb7123",
