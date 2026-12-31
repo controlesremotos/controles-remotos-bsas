@@ -154,6 +154,46 @@
     return found ? found.nombre : "";
   }
 
+  function resolveRubroId(value) {
+    const raw = String(value || "").trim();
+    if (!raw) return "";
+    const norm = normalizeText(raw);
+    const found = state.rubros.find(
+      (r) => r.id === raw || normalizeText(r.id) === norm || normalizeText(r.nombre) === norm
+    );
+    return found ? found.id : "";
+  }
+
+  function getItemRubros(item) {
+    const set = new Set();
+    if (!item || typeof item !== "object") return [];
+    if (item.rubro) set.add(item.rubro);
+    if (Array.isArray(item.rubros)) {
+      item.rubros.forEach((r) => {
+        const id = resolveRubroId(r) || String(r || "").trim();
+        if (id) set.add(id);
+      });
+    }
+    if (Array.isArray(item.categorias)) {
+      item.categorias.forEach((c) => {
+        const id = resolveRubroId(c);
+        if (id) set.add(id);
+      });
+    }
+    if (Array.isArray(item.tags)) {
+      item.tags.forEach((t) => {
+        const id = resolveRubroId(t);
+        if (id) set.add(id);
+      });
+    }
+    return Array.from(set);
+  }
+
+  function matchesRubro(item, rubroId) {
+    if (!rubroId || rubroId === "todos") return true;
+    return getItemRubros(item).includes(rubroId);
+  }
+
   function injectJsonLd(canonicalUrl) {
     const old = document.getElementById("schema-local-business");
     if (old) old.remove();
@@ -270,7 +310,7 @@
     if (!els.rubrosGrid) return;
     els.rubrosGrid.innerHTML = state.rubros
       .map((rubro) => {
-        const count = state.products.filter((p) => p.rubro === rubro.id).length;
+        const count = state.products.filter((p) => matchesRubro(p, rubro.id)).length;
         const active = state.rubro === rubro.id;
         const icon = RUBRO_ICONS[rubro.icono] || RUBRO_ICONS.cable;
         const countLabel = count > 0 ? `${count} art.` : "Por WhatsApp";
@@ -296,7 +336,7 @@
   function getAvailableTypes() {
     const scope = state.rubro === "todos"
       ? state.products
-      : state.products.filter((p) => p.rubro === state.rubro);
+      : state.products.filter((p) => matchesRubro(p, state.rubro));
     return ["Todos", ...Array.from(new Set(scope.map((p) => p.tipo).filter(Boolean)))];
   }
 
@@ -453,7 +493,7 @@
     const tokens = normalizeText(state.query).split(/\s+/).filter(Boolean);
 
     const filtered = state.products.filter((item) => {
-      if (state.rubro !== "todos" && item.rubro !== state.rubro) return false;
+      if (state.rubro !== "todos" && !matchesRubro(item, state.rubro)) return false;
       if (state.rubro === "controles-remotos") {
         if (state.type !== "Todos" && item.tipo !== state.type) return false;
         if (state.brand !== "Todas") {
@@ -474,7 +514,9 @@
         item.marca,
         Array.isArray(item.marcas) ? item.marcas.join(" ") : "",
         item.categoria,
-        getRubroName(item.rubro),
+        Array.isArray(item.categorias) ? item.categorias.join(" ") : "",
+        Array.isArray(item.tags) ? item.tags.join(" ") : "",
+        getItemRubros(item).map(getRubroName).filter(Boolean).join(" "),
         item.tipo,
         item.especificacion,
         item.insignia,
@@ -841,7 +883,7 @@
 
   async function loadCatalogData() {
     try {
-      const response = await fetch("./productos.json?v=productos-11", { cache: "no-store" });
+      const response = await fetch("./productos.json?v=productos-12", { cache: "no-store" });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const data = await response.json();
 

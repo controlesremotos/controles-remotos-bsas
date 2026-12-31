@@ -337,20 +337,24 @@
       "categoria": "Auriculares",
       "tipo": "TWS / In-ear",
       "marca": "Havit",
-      "nombre": "Havit TW970 / Life 01",
-      "especificacion": "True Wireless Stereo con estuche de carga y control táctil.",
+      "nombre": "Havit Life 01T TWS",
+      "especificacion": "Auriculares True Wireless Stereo In-ear & Semi-open con estuche de carga, almohadillas intercambiables y hasta 33 h de reproducción.",
       "precio": 0,
-      "imagen": "",
+      "imagen": "images/productos/havit-life-01t.webp",
       "palabrasClave": [
         "auricular",
         "tws",
         "havit",
-        "tw970",
+        "life 01t",
         "life 01",
-        "tactil",
-        "bluetooth"
+        "tw970",
+        "bluetooth",
+        "inalambrico",
+        "in-ear",
+        "earbuds",
+        "33h"
       ],
-      "codigo": "TW970 / Life 01",
+      "codigo": "LIFE 01T",
       "insignia": "Retiro en local"
     },
     {
@@ -419,7 +423,18 @@
         "headset"
       ],
       "codigo": "H2230E",
-      "insignia": "Retiro en local"
+      "insignia": "Retiro en local",
+      "rubros": [
+        "gamer",
+        "audio",
+        "perifericos"
+      ],
+      "categorias": [
+        "Gamer",
+        "Audio",
+        "Periféricos",
+        "Auriculares"
+      ]
     },
     {
       "id": "aur-havit-h2230u",
@@ -442,7 +457,18 @@
         "microfono"
       ],
       "codigo": "H2230U",
-      "insignia": "Retiro en local"
+      "insignia": "Retiro en local",
+      "rubros": [
+        "gamer",
+        "audio",
+        "perifericos"
+      ],
+      "categorias": [
+        "Gamer",
+        "Audio",
+        "Periféricos",
+        "Auriculares"
+      ]
     },
     {
       "id": "aur-raptor-shadow-core",
@@ -464,7 +490,18 @@
         "headset"
       ],
       "codigo": "",
-      "insignia": "Retiro en local"
+      "insignia": "Retiro en local",
+      "rubros": [
+        "gamer",
+        "audio",
+        "perifericos"
+      ],
+      "categorias": [
+        "Gamer",
+        "Audio",
+        "Periféricos",
+        "Auriculares"
+      ]
     },
     {
       "id": "aur-noga-stormer-st704",
@@ -488,7 +525,18 @@
         "consola"
       ],
       "codigo": "ST-704",
-      "insignia": "Retiro en local"
+      "insignia": "Retiro en local",
+      "rubros": [
+        "gamer",
+        "audio",
+        "perifericos"
+      ],
+      "categorias": [
+        "Gamer",
+        "Audio",
+        "Periféricos",
+        "Auriculares"
+      ]
     },
     {
       "id": "aur-noga-voice-ngv400",
@@ -511,7 +559,18 @@
         "gaming"
       ],
       "codigo": "NGV-400",
-      "insignia": "Retiro en local"
+      "insignia": "Retiro en local",
+      "rubros": [
+        "gamer",
+        "audio",
+        "perifericos"
+      ],
+      "categorias": [
+        "Gamer",
+        "Audio",
+        "Periféricos",
+        "Auriculares"
+      ]
     },
     {
       "id": "aur-xemoki-xkghx21",
@@ -535,7 +594,18 @@
         "microfono"
       ],
       "codigo": "XK-GHX21",
-      "insignia": "Retiro en local"
+      "insignia": "Retiro en local",
+      "rubros": [
+        "gamer",
+        "audio",
+        "perifericos"
+      ],
+      "categorias": [
+        "Gamer",
+        "Audio",
+        "Periféricos",
+        "Auriculares"
+      ]
     },
     {
       "id": "aur-xemoki-xkgh16",
@@ -560,7 +630,18 @@
         "microfono"
       ],
       "codigo": "XK-GH16",
-      "insignia": "Retiro en local"
+      "insignia": "Retiro en local",
+      "rubros": [
+        "gamer",
+        "audio",
+        "perifericos"
+      ],
+      "categorias": [
+        "Gamer",
+        "Audio",
+        "Periféricos",
+        "Auriculares"
+      ]
     },
     {
       "id": "aur-noga-st3440",
@@ -586,7 +667,18 @@
         "microfono"
       ],
       "codigo": "ST3440",
-      "insignia": "Retiro en local"
+      "insignia": "Retiro en local",
+      "rubros": [
+        "audio",
+        "gamer",
+        "perifericos"
+      ],
+      "categorias": [
+        "Audio",
+        "Gamer",
+        "Periféricos",
+        "Auriculares"
+      ]
     },
     {
       "id": "aur-jbl-inear-cable",
@@ -960,7 +1052,16 @@
         "usb"
       ],
       "codigo": "G203",
-      "insignia": "Retiro en local"
+      "insignia": "Retiro en local",
+      "rubros": [
+        "gamer",
+        "perifericos"
+      ],
+      "categorias": [
+        "Gamer",
+        "Periféricos",
+        "Mouses"
+      ]
     },
     {
       "id": "mou-logitech-g305-lightspeed",
@@ -982,7 +1083,16 @@
         "wireless"
       ],
       "codigo": "G305",
-      "insignia": "Retiro en local"
+      "insignia": "Retiro en local",
+      "rubros": [
+        "gamer",
+        "perifericos"
+      ],
+      "categorias": [
+        "Gamer",
+        "Periféricos",
+        "Mouses"
+      ]
     },
     {
       "id": "mou-redragon-mirage",
@@ -1004,7 +1114,16 @@
         "wireless"
       ],
       "codigo": "",
-      "insignia": "Retiro en local"
+      "insignia": "Retiro en local",
+      "rubros": [
+        "gamer",
+        "perifericos"
+      ],
+      "categorias": [
+        "Gamer",
+        "Periféricos",
+        "Mouses"
+      ]
     },
     {
       "id": "mou-raptor-storm-grip",
@@ -1028,7 +1147,16 @@
         "optico"
       ],
       "codigo": "",
-      "insignia": "Retiro en local"
+      "insignia": "Retiro en local",
+      "rubros": [
+        "gamer",
+        "perifericos"
+      ],
+      "categorias": [
+        "Gamer",
+        "Periféricos",
+        "Mouses"
+      ]
     },
     {
       "id": "mou-noga-stormer-led",
@@ -1051,7 +1179,16 @@
         "usb"
       ],
       "codigo": "",
-      "insignia": "Retiro en local"
+      "insignia": "Retiro en local",
+      "rubros": [
+        "gamer",
+        "perifericos"
+      ],
+      "categorias": [
+        "Gamer",
+        "Periféricos",
+        "Mouses"
+      ]
     },
     {
       "id": "mou-noga-stormer-wind-rgb",
@@ -1074,7 +1211,16 @@
         "usb"
       ],
       "codigo": "",
-      "insignia": "Retiro en local"
+      "insignia": "Retiro en local",
+      "rubros": [
+        "gamer",
+        "perifericos"
+      ],
+      "categorias": [
+        "Gamer",
+        "Periféricos",
+        "Mouses"
+      ]
     },
     {
       "id": "mou-genius-dx110",
@@ -1298,7 +1444,16 @@
         "usb"
       ],
       "codigo": "K835 TKL",
-      "insignia": "Retiro en local"
+      "insignia": "Retiro en local",
+      "rubros": [
+        "gamer",
+        "perifericos"
+      ],
+      "categorias": [
+        "Gamer",
+        "Periféricos",
+        "Teclados y Combos"
+      ]
     },
     {
       "id": "tec-redragon-deimos",
@@ -1322,7 +1477,16 @@
         "switch red"
       ],
       "codigo": "",
-      "insignia": "Retiro en local"
+      "insignia": "Retiro en local",
+      "rubros": [
+        "gamer",
+        "perifericos"
+      ],
+      "categorias": [
+        "Gamer",
+        "Periféricos",
+        "Teclados y Combos"
+      ]
     },
     {
       "id": "tec-redragon-dark-avenger",
@@ -1345,7 +1509,16 @@
         "switch red"
       ],
       "codigo": "",
-      "insignia": "Retiro en local"
+      "insignia": "Retiro en local",
+      "rubros": [
+        "gamer",
+        "perifericos"
+      ],
+      "categorias": [
+        "Gamer",
+        "Periféricos",
+        "Teclados y Combos"
+      ]
     },
     {
       "id": "tec-raptor-fireclaw-m68",
@@ -1370,7 +1543,16 @@
         "rgb"
       ],
       "codigo": "M68",
-      "insignia": "Retiro en local"
+      "insignia": "Retiro en local",
+      "rubros": [
+        "gamer",
+        "perifericos"
+      ],
+      "categorias": [
+        "Gamer",
+        "Periféricos",
+        "Teclados y Combos"
+      ]
     },
     {
       "id": "tec-netmak-gamer-reposamunecas",
@@ -1392,7 +1574,16 @@
         "usb"
       ],
       "codigo": "",
-      "insignia": "Retiro en local"
+      "insignia": "Retiro en local",
+      "rubros": [
+        "gamer",
+        "perifericos"
+      ],
+      "categorias": [
+        "Gamer",
+        "Periféricos",
+        "Teclados y Combos"
+      ]
     },
     {
       "id": "tec-kosmo-gaming",
@@ -1415,7 +1606,16 @@
         "led"
       ],
       "codigo": "",
-      "insignia": "Retiro en local"
+      "insignia": "Retiro en local",
+      "rubros": [
+        "gamer",
+        "perifericos"
+      ],
+      "categorias": [
+        "Gamer",
+        "Periféricos",
+        "Teclados y Combos"
+      ]
     },
     {
       "id": "tec-xemoki-xkgk807",
@@ -1438,7 +1638,16 @@
         "rgb"
       ],
       "codigo": "XK-GK807",
-      "insignia": "Retiro en local"
+      "insignia": "Retiro en local",
+      "rubros": [
+        "gamer",
+        "perifericos"
+      ],
+      "categorias": [
+        "Gamer",
+        "Periféricos",
+        "Teclados y Combos"
+      ]
     },
     {
       "id": "tec-multilaser-gk500",
@@ -1462,7 +1671,16 @@
         "rgb"
       ],
       "codigo": "GK-500",
-      "insignia": "Retiro en local"
+      "insignia": "Retiro en local",
+      "rubros": [
+        "gamer",
+        "perifericos"
+      ],
+      "categorias": [
+        "Gamer",
+        "Periféricos",
+        "Teclados y Combos"
+      ]
     },
     {
       "id": "tec-genius-copilot-kb7123",
@@ -2042,9 +2260,9 @@
       "tipo": "Pared",
       "marca": "Soul",
       "nombre": "Soul Cargador PD 35W",
-      "especificacion": "Carga rápida Power Delivery 35W.",
+      "especificacion": "Cargador de pared carga rápida Power Delivery 35W con cable USB-C a Lightning incluido.",
       "precio": 0,
-      "imagen": "images/productos/acc-soul-pd-35w.webp",
+      "imagen": "images/productos/soul-pd-35w.webp",
       "palabrasClave": [
         "cargador",
         "pared",
@@ -2052,6 +2270,8 @@
         "pd",
         "35w",
         "power delivery",
+        "lightning",
+        "usb-c",
         "carga rapida"
       ],
       "codigo": "",
@@ -2106,16 +2326,69 @@
       "categoria": "Cargadores, Cables y Accesorios",
       "tipo": "Pared",
       "marca": "Netmak",
-      "nombre": "Netmak Cargador USB-C",
-      "especificacion": "Carga rápida, versión simple y doble puerto.",
+      "nombre": "Netmak Cargador USB-C 20W",
+      "especificacion": "Cargador de pared carga rápida Power Delivery 20W con puerto y cable USB-C.",
       "precio": 0,
-      "imagen": "images/productos/acc-netmak-usbc.webp",
+      "imagen": "images/productos/netmak-cargador-20w.webp",
       "palabrasClave": [
         "cargador",
         "pared",
         "netmak",
         "usb-c",
         "tipo c",
+        "20w",
+        "pd",
+        "power delivery",
+        "carga rapida"
+      ],
+      "codigo": "",
+      "insignia": "Retiro en local"
+    },
+    {
+      "id": "acc-netmak-usbc-30w",
+      "rubro": "cargadores",
+      "categoria": "Cargadores, Cables y Accesorios",
+      "tipo": "Pared",
+      "marca": "Netmak",
+      "nombre": "Netmak Cargador USB-C 30W",
+      "especificacion": "Cargador de pared carga rápida Power Delivery 30W con puerto y cable USB-C.",
+      "precio": 0,
+      "imagen": "images/productos/netmak-cargador-30w.webp",
+      "palabrasClave": [
+        "cargador",
+        "pared",
+        "netmak",
+        "nm-cp2",
+        "usb-c",
+        "tipo c",
+        "30w",
+        "pd",
+        "power delivery",
+        "carga rapida"
+      ],
+      "codigo": "NM-CP2",
+      "insignia": "Retiro en local"
+    },
+    {
+      "id": "acc-netmak-doble-20w",
+      "rubro": "cargadores",
+      "categoria": "Cargadores, Cables y Accesorios",
+      "tipo": "Pared",
+      "marca": "Netmak",
+      "nombre": "Netmak Cargador Doble 20W",
+      "especificacion": "Cargador de pared doble puerto USB-C PD 20W + USB QC 20W carga rápida.",
+      "precio": 0,
+      "imagen": "images/productos/netmak-cargador-doble-20w.webp",
+      "palabrasClave": [
+        "cargador",
+        "pared",
+        "netmak",
+        "doble",
+        "20w",
+        "usb-c",
+        "usb",
+        "pd",
+        "qc",
         "carga rapida"
       ],
       "codigo": "",
@@ -2149,10 +2422,10 @@
       "categoria": "Cargadores, Cables y Accesorios",
       "tipo": "Pared",
       "marca": "Noga",
-      "nombre": "Noga NGA-40 USB-C 65W",
-      "especificacion": "Alta potencia con cable USB-C.",
+      "nombre": "Noga NGA-40 65W",
+      "especificacion": "Cargador de pared USB-C de 65W para notebook y dispositivos compatibles con cable USB-C incluido.",
       "precio": 0,
-      "imagen": "images/productos/acc-noga-nga40-65w.webp",
+      "imagen": "images/productos/noga-nga-40.webp",
       "palabrasClave": [
         "cargador",
         "pared",
@@ -2160,9 +2433,35 @@
         "nga-40",
         "usb-c",
         "65w",
+        "notebook",
         "cable"
       ],
       "codigo": "NGA-40",
+      "insignia": "Retiro en local"
+    },
+    {
+      "id": "acc-noga-nga902ul-90w",
+      "rubro": "cargadores",
+      "categoria": "Cargadores, Cables y Accesorios",
+      "tipo": "Pared",
+      "marca": "Noga",
+      "nombre": "Noga NGA-902UL 90W",
+      "especificacion": "Cargador de pared USB-C de 90W para notebook y dispositivos de alta potencia con cable USB-C incluido.",
+      "precio": 0,
+      "imagen": "images/productos/noga-nga-902ul.webp",
+      "palabrasClave": [
+        "cargador",
+        "pared",
+        "noga",
+        "nga-902ul",
+        "902ul",
+        "90w",
+        "notebook",
+        "usb-c",
+        "tipo c",
+        "cable"
+      ],
+      "codigo": "NGA-902UL",
       "insignia": "Retiro en local"
     },
     {
@@ -2170,20 +2469,21 @@
       "rubro": "cargadores",
       "categoria": "Cargadores, Cables y Accesorios",
       "tipo": "Pared",
-      "marca": "Mobile",
-      "nombre": "Mobile PD 45W / 20W USB-C",
-      "especificacion": "Adaptadores de pared carga rápida Power Delivery.",
+      "marca": "Protection Mobile",
+      "nombre": "Protection Mobile PD 45W",
+      "especificacion": "Adaptador de pared USB-C Super Fast Charging Power Delivery 45W.",
       "precio": 0,
-      "imagen": "images/productos/acc-mobile-pd-45w-20w.webp",
+      "imagen": "images/productos/protection-mobile-45w.webp",
       "palabrasClave": [
         "cargador",
         "pared",
+        "protection mobile",
         "mobile",
         "pd",
         "45w",
-        "20w",
         "usb-c",
-        "adaptador"
+        "adaptador",
+        "super fast charging"
       ],
       "codigo": "",
       "insignia": "Retiro en local"
