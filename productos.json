@@ -1159,10 +1159,10 @@
       "categoria": "Teclados y Combos",
       "tipo": "Cable USB",
       "marca": "Logitech",
-      "nombre": "Logitech K835 TKL Mechanical",
+      "nombre": "Logitech TKL Mechanical K835",
       "especificacion": "Mecánico compacto sin pad numérico, chasis de aluminio.",
       "precio": 110000,
-      "imagen": "images/productos/tec-logitech-k835-tkl.webp",
+      "imagen": "images/productos/logitech-k835-tkl.webp",
       "palabrasClave": [
         "teclado",
         "logitech",
@@ -1319,10 +1319,10 @@
       "categoria": "Teclados y Combos",
       "tipo": "Inalámbrico",
       "marca": "Genius",
-      "nombre": "Genius Copilot KB-7123",
+      "nombre": "Genius KB-7123 Copilot",
       "especificacion": "Apoyamuñecas y tecla dedicada Copilot AI.",
       "precio": 0,
-      "imagen": "images/productos/tec-genius-copilot-kb7123.webp",
+      "imagen": "images/productos/genius-kb-7123.webp",
       "palabrasClave": [
         "teclado",
         "genius",
@@ -1338,19 +1338,21 @@
       "id": "tec-philips-k624",
       "rubro": "perifericos",
       "categoria": "Teclados y Combos",
-      "tipo": "Inalámbrico",
+      "tipo": "Inalámbrico BT / 2.4G",
       "marca": "Philips",
-      "nombre": "Philips K624",
-      "especificacion": "Bluetooth multidispositivo compacto.",
+      "nombre": "Philips K624 BT/2.4G",
+      "especificacion": "Teclado inalámbrico compacto dual Bluetooth y 2.4 GHz multidispositivo.",
       "precio": 0,
-      "imagen": "images/productos/tec-philips-k624.webp",
+      "imagen": "images/productos/philips-k624.webp",
       "palabrasClave": [
         "teclado",
         "philips",
         "k624",
         "inalambrico",
         "bluetooth",
-        "compacto"
+        "2.4g",
+        "compacto",
+        "multidispositivo"
       ],
       "codigo": "K624",
       "insignia": "Retiro en local"
@@ -1361,10 +1363,10 @@
       "categoria": "Teclados y Combos",
       "tipo": "Combo cable",
       "marca": "Philips",
-      "nombre": "Philips C254",
+      "nombre": "Philips C254 Combo",
       "especificacion": "Teclado + mouse con cable USB.",
       "precio": 0,
-      "imagen": "images/productos/tec-philips-c254.webp",
+      "imagen": "images/productos/philips-c254-combo.webp",
       "palabrasClave": [
         "teclado",
         "mouse",
@@ -1375,6 +1377,30 @@
         "cable"
       ],
       "codigo": "C254",
+      "insignia": "Retiro en local"
+    },
+    {
+      "id": "tec-philips-c334",
+      "rubro": "perifericos",
+      "categoria": "Teclados y Combos",
+      "tipo": "Combo cable",
+      "marca": "Philips",
+      "nombre": "Philips C334 Combo",
+      "especificacion": "Combo teclado compacto con teclas redondas multimedia y mouse óptico USB con cable.",
+      "precio": 0,
+      "imagen": "images/productos/philips-c334-combo.webp",
+      "palabrasClave": [
+        "teclado",
+        "mouse",
+        "combo",
+        "philips",
+        "c334",
+        "usb",
+        "cable",
+        "compacto",
+        "multimedia"
+      ],
+      "codigo": "C334",
       "insignia": "Retiro en local"
     },
     {
@@ -1399,6 +1425,30 @@
         "soporte celular"
       ],
       "codigo": "NKB-Q40",
+      "insignia": "Retiro en local"
+    },
+    {
+      "id": "tec-noga-nkb-q50",
+      "rubro": "perifericos",
+      "categoria": "Teclados y Combos",
+      "tipo": "Cable USB RGB",
+      "marca": "Noga",
+      "nombre": "Noga NKB-Q50 Multimedia RGB",
+      "especificacion": "Teclado multimedia diseño vintage con retroiluminación LED RGB, perilla de volumen y teclas soft touch USB.",
+      "precio": 0,
+      "imagen": "images/productos/noga-nkb-q50.webp",
+      "palabrasClave": [
+        "teclado",
+        "noga",
+        "nkb-q50",
+        "q50",
+        "multimedia",
+        "rgb",
+        "vintage",
+        "usb",
+        "perilla"
+      ],
+      "codigo": "NKB-Q50",
       "insignia": "Retiro en local"
     },
     {
@@ -1481,11 +1531,11 @@
       "rubro": "perifericos",
       "categoria": "Teclados y Combos",
       "tipo": "Cable USB",
-      "marca": "Global",
-      "nombre": "Global K227BKMEDIAUSB",
+      "marca": "Global Electronics",
+      "nombre": "Global Electronics K227BKMEDIAUSB",
       "especificacion": "Teclado multimedia estándar.",
       "precio": 0,
-      "imagen": "images/productos/tec-global-k227bkmediausb.webp",
+      "imagen": "images/productos/global-k227bkmediausb.webp",
       "palabrasClave": [
         "teclado",
         "global",
@@ -1502,10 +1552,10 @@
       "categoria": "Teclados y Combos",
       "tipo": "Combo 2.4G",
       "marca": "Havit",
-      "nombre": "Havit KB278GCM-SP",
+      "nombre": "Havit KB278GCM-SP Combo",
       "especificacion": "Teclado + mouse inalámbricos 2.4 GHz.",
       "precio": 0,
-      "imagen": "images/productos/tec-havit-kb278gcm-sp.webp",
+      "imagen": "images/productos/havit-kb278gcm-sp.webp",
       "palabrasClave": [
         "teclado",
         "mouse",
