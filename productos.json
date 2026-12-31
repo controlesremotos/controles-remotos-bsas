@@ -729,20 +729,23 @@
       "categoria": "Micrófonos",
       "tipo": "Condensador",
       "marca": "Noga",
-      "nombre": "Noga Micrófono Streamer",
-      "especificacion": "Unidireccional, con brazo articulado, filtro antipop y soporte.",
+      "nombre": "Noga MIC-ST700 Streamer",
+      "especificacion": "Micrófono condensador unidireccional streamer con brazo articulado, filtro antipop y soporte.",
       "precio": 0,
-      "imagen": "images/productos/mic-noga-streamer.webp",
+      "imagen": "images/productos/noga-mic-st700.webp",
       "palabrasClave": [
         "microfono",
         "noga",
+        "mic-st700",
+        "st700",
         "streamer",
         "condensador",
+        "unidireccional",
         "brazo",
         "antipop",
         "podcast"
       ],
-      "codigo": "",
+      "codigo": "MIC-ST700",
       "insignia": "Retiro en local"
     },
     {
@@ -751,19 +754,24 @@
       "categoria": "Micrófonos",
       "tipo": "3.5 mm",
       "marca": "Noga",
-      "nombre": "Noga Micrófono Condensador",
-      "especificacion": "Plug 3.5 mm con soporte para escritorio/mano.",
+      "nombre": "Noga NG-MI96 Condensador",
+      "especificacion": "Micrófono condensador plug 3.5 mm con soporte trípode para escritorio, streaming y podcast.",
       "precio": 0,
-      "imagen": "images/productos/mic-noga-condensador-35.webp",
+      "imagen": "images/productos/noga-ng-mi96.webp",
       "palabrasClave": [
         "microfono",
         "noga",
+        "ng-mi96",
+        "mi96",
         "condensador",
         "3.5mm",
+        "tripode",
         "escritorio",
+        "streaming",
+        "podcast",
         "pc"
       ],
-      "codigo": "",
+      "codigo": "NG-MI96",
       "insignia": "Retiro en local"
     },
     {
@@ -813,6 +821,123 @@
         "lightning"
       ],
       "codigo": "HBL-MIC08",
+      "insignia": "Retiro en local"
+    },
+    {
+      "id": "mic-noga-ng-mi98",
+      "rubro": "audio",
+      "categoria": "Micrófonos",
+      "tipo": "Dinámico con cable",
+      "marca": "Noga",
+      "nombre": "Noga NG-MI98 Dinámico",
+      "especificacion": "Micrófono dinámico de mano con cable, ficha plug 6.3 mm e interruptor ON/OFF.",
+      "precio": 0,
+      "imagen": "images/productos/noga-ng-mi98.webp",
+      "palabrasClave": [
+        "microfono",
+        "noga",
+        "ng-mi98",
+        "mi98",
+        "dinamico",
+        "cable",
+        "karaoke",
+        "plug 6.3"
+      ],
+      "codigo": "NG-MI98",
+      "insignia": "Retiro en local"
+    },
+    {
+      "id": "mic-havit-sk853bt",
+      "rubro": "audio",
+      "categoria": "Micrófonos",
+      "tipo": "Inalámbrico UHF",
+      "marca": "Havit",
+      "nombre": "Havit SK853BT Wireless",
+      "especificacion": "Micrófono inalámbrico dinámico cardioide UHF con pantalla digital, receptor plug 6.3 mm y hasta 15 h de batería.",
+      "precio": 0,
+      "imagen": "images/productos/havit-sk853bt.webp",
+      "palabrasClave": [
+        "microfono",
+        "havit",
+        "sk853bt",
+        "wireless",
+        "inalambrico",
+        "uhf",
+        "cardioide",
+        "dinamico",
+        "karaoke"
+      ],
+      "codigo": "SK853BT",
+      "insignia": "Retiro en local"
+    },
+    {
+      "id": "mic-noga-ng-mi120c",
+      "rubro": "audio",
+      "categoria": "Micrófonos",
+      "tipo": "Dinámico con cable",
+      "marca": "Noga",
+      "nombre": "Noga NG-MI120C Dinámico",
+      "especificacion": "Micrófono dinámico de mano con cable para voz, karaoke y eventos.",
+      "precio": 0,
+      "imagen": "images/productos/noga-ng-mi120c.webp",
+      "palabrasClave": [
+        "microfono",
+        "noga",
+        "ng-mi120c",
+        "mi120c",
+        "dinamico",
+        "cable",
+        "karaoke"
+      ],
+      "codigo": "NG-MI120C",
+      "insignia": "Retiro en local"
+    },
+    {
+      "id": "rad-winco-w2004",
+      "rubro": "audio",
+      "categoria": "Radios",
+      "tipo": "Portátil 4 Bandas",
+      "marca": "Winco",
+      "nombre": "Winco W-2004 Radio Portátil",
+      "especificacion": "Radio portátil de alta sensibilidad 4 bandas (FM/MW/SW1/SW2) con alimentación dual y correa de transporte.",
+      "precio": 0,
+      "imagen": "images/productos/winco-w-2004.webp",
+      "palabrasClave": [
+        "radio",
+        "winco",
+        "w-2004",
+        "w2004",
+        "portatil",
+        "am",
+        "fm",
+        "sw",
+        "4 bandas",
+        "alimentacion dual"
+      ],
+      "codigo": "W-2004",
+      "insignia": "Retiro en local"
+    },
+    {
+      "id": "rad-winco-w223",
+      "rubro": "audio",
+      "categoria": "Radios",
+      "tipo": "Portátil AM/FM",
+      "marca": "Winco",
+      "nombre": "Winco W-223 Radio AM/FM",
+      "especificacion": "Radio portátil compacta AM/FM con antena telescópica y parlante integrado.",
+      "precio": 0,
+      "imagen": "images/productos/winco-w-223.webp",
+      "palabrasClave": [
+        "radio",
+        "winco",
+        "w-223",
+        "w223",
+        "portatil",
+        "am",
+        "fm",
+        "antena"
+      ],
+      "codigo": "W-223",
       "insignia": "Retiro en local"
     },
     {
@@ -1182,9 +1307,9 @@
       "tipo": "Gamer",
       "marca": "Redragon",
       "nombre": "Redragon Deimos",
-      "especificacion": "Mecánico/compacto con iluminación Chroma RGB.",
+      "especificacion": "Teclado mecánico compacto 65% Dual Mode con switches Dust-Proof Red e iluminación Chroma RGB.",
       "precio": 0,
-      "imagen": "images/productos/tec-redragon-deimos.webp",
+      "imagen": "images/productos/redragon-deimos.webp",
       "palabrasClave": [
         "teclado",
         "redragon",
@@ -1192,7 +1317,9 @@
         "gamer",
         "mecanico",
         "rgb",
-        "chroma"
+        "chroma",
+        "dual mode",
+        "switch red"
       ],
       "codigo": "",
       "insignia": "Retiro en local"
@@ -1311,6 +1438,30 @@
         "rgb"
       ],
       "codigo": "XK-GK807",
+      "insignia": "Retiro en local"
+    },
+    {
+      "id": "tec-multilaser-gk500",
+      "rubro": "gamer",
+      "categoria": "Teclados y Combos",
+      "tipo": "Gamer",
+      "marca": "Multilaser",
+      "nombre": "Multilaser GK-500",
+      "especificacion": "Teclado mecánico gamer full size con switch azul e iluminación Rainbow.",
+      "precio": 0,
+      "imagen": "images/productos/multilaser-gk-500.webp",
+      "palabrasClave": [
+        "teclado",
+        "multilaser",
+        "gk-500",
+        "gk500",
+        "gamer",
+        "mecanico",
+        "switch azul",
+        "rainbow",
+        "rgb"
+      ],
+      "codigo": "GK-500",
       "insignia": "Retiro en local"
     },
     {
@@ -1474,6 +1625,32 @@
         "soporte"
       ],
       "codigo": "NKB-Q30",
+      "insignia": "Retiro en local"
+    },
+    {
+      "id": "tec-noga-nkb-q80",
+      "rubro": "perifericos",
+      "categoria": "Teclados y Combos",
+      "tipo": "Inalámbrico 2.4G / BT",
+      "marca": "Noga",
+      "nombre": "Noga NKB-Q80 Combo Touch Pad",
+      "especificacion": "Combo teclado inalámbrico dual 2.4G/BT con Touch Pad integrado, controles de audio y 15 teclas multimedia.",
+      "precio": 0,
+      "imagen": "images/productos/noga-nkb-q80.webp",
+      "palabrasClave": [
+        "teclado",
+        "noga",
+        "nkb-q80",
+        "q80",
+        "touchpad",
+        "touch pad",
+        "combo",
+        "bluetooth",
+        "2.4g",
+        "inalambrico",
+        "smart tv"
+      ],
+      "codigo": "NKB-Q80",
       "insignia": "Retiro en local"
     },
     {

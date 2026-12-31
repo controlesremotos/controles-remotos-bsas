@@ -841,7 +841,7 @@
 
   async function loadCatalogData() {
     try {
-      const response = await fetch("./productos.json?v=productos-10", { cache: "no-store" });
+      const response = await fetch("./productos.json?v=productos-11", { cache: "no-store" });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const data = await response.json();
 
