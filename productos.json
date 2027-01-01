@@ -36,8 +36,8 @@
     {
       "id": "controles-remotos",
       "nombre": "Controles Remotos",
-      "bajada": "TV, Smart TV, Aire y Audio",
-      "descripcion": "TV (TV-01 a TV-216), TV/LCD, IRF, RF y Aire Acondicionado (AR-800 a AR-902). Buscá por marca o código.",
+      "bajada": "TV, Smart TV, Aire, Deco y TV Box",
+      "descripcion": "TV (TV-01 a TV-216), TV/LCD, Sintonizadores / Decos / TV Box (SIN-905 a SIN-947), IRF, RF y Aire Acondicionado (AR-800 a AR-902). Buscá por marca o código.",
       "icono": "remote"
     },
     {
@@ -20755,6 +20755,1219 @@
         "tv-216",
         "216",
         "samsung"
+      ]
+    },
+    {
+      "id": "ctrl-sin-905",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-905",
+      "codigo_interno": "SIN-905",
+      "marca": "ARTEKIT / NOGA / NOGANET",
+      "marcas": [
+        "ARTEKIT",
+        "NOGA",
+        "NOGANET"
+      ],
+      "nombre": "Control Remoto SIN-905",
+      "especificacion": "Compatible con: ARTEKIT, NOGA, NOGANET",
+      "precio": 0,
+      "imagen": "images/controles/SIN-905.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-905",
+        "905",
+        "artekit",
+        "noga",
+        "noganet"
+      ]
+    },
+    {
+      "id": "ctrl-sin-906",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-906",
+      "codigo_interno": "SIN-906",
+      "marca": "CABLEVISION / COMTEC / HISHI",
+      "marcas": [
+        "CABLEVISION",
+        "COMTEC",
+        "HISHI"
+      ],
+      "nombre": "Control Remoto SIN-906",
+      "especificacion": "Compatible con: CABLEVISION, COMTEC, HISHI",
+      "precio": 0,
+      "imagen": "images/controles/SIN-906.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-906",
+        "906",
+        "cablevision",
+        "comtec",
+        "hishi"
+      ]
+    },
+    {
+      "id": "ctrl-sin-908",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-908",
+      "codigo_interno": "SIN-908",
+      "marca": "MULTICANAL / TELERED",
+      "marcas": [
+        "MULTICANAL",
+        "TELERED"
+      ],
+      "nombre": "Control Remoto SIN-908",
+      "especificacion": "Compatible con: MULTICANAL, TELERED",
+      "precio": 0,
+      "imagen": "images/controles/SIN-908.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-908",
+        "908",
+        "multicanal",
+        "telered"
+      ]
+    },
+    {
+      "id": "ctrl-sin-910",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-910",
+      "codigo_interno": "SIN-910",
+      "marca": "DIRECTV / DTV",
+      "marcas": [
+        "DIRECTV",
+        "DTV"
+      ],
+      "nombre": "Control Remoto SIN-910",
+      "especificacion": "Compatible con: DTV (todos los decos), DIRECTV",
+      "precio": 0,
+      "imagen": "images/controles/SIN-910.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-910",
+        "910",
+        "directv",
+        "dtv",
+        "todos los decos"
+      ]
+    },
+    {
+      "id": "ctrl-sin-914",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-914",
+      "codigo_interno": "SIN-914",
+      "marca": "CORADIR / NEWTRONIC",
+      "marcas": [
+        "CORADIR",
+        "NEWTRONIC"
+      ],
+      "nombre": "Control Remoto SIN-914",
+      "especificacion": "Compatible con: CORADIR, NEWTRONIC",
+      "precio": 0,
+      "imagen": "images/controles/SIN-914.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-914",
+        "914",
+        "coradir",
+        "newtronic"
+      ]
+    },
+    {
+      "id": "ctrl-sin-915",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-915",
+      "codigo_interno": "SIN-915",
+      "marca": "CORADIR / UTE",
+      "marcas": [
+        "CORADIR",
+        "UTE"
+      ],
+      "nombre": "Control Remoto SIN-915",
+      "especificacion": "Compatible con: CORADIR, UTE",
+      "precio": 0,
+      "imagen": "images/controles/SIN-915.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-915",
+        "915",
+        "coradir",
+        "ute"
+      ]
+    },
+    {
+      "id": "ctrl-sin-917",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-917",
+      "codigo_interno": "SIN-917",
+      "marca": "AZAMERICA / CORADIR / DIGITAL MG",
+      "marcas": [
+        "AZAMERICA",
+        "CORADIR",
+        "DIGITAL MG"
+      ],
+      "nombre": "Control Remoto SIN-917",
+      "especificacion": "Compatible con: AZAMERICA, CORADIR, DIGITAL MG",
+      "precio": 0,
+      "imagen": "images/controles/SIN-917.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-917",
+        "917",
+        "azamerica",
+        "coradir",
+        "digital mg"
+      ]
+    },
+    {
+      "id": "ctrl-sin-918",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-918",
+      "codigo_interno": "SIN-918",
+      "marca": "CISCO / TELECENTRO",
+      "marcas": [
+        "CISCO",
+        "TELECENTRO"
+      ],
+      "nombre": "Control Remoto SIN-918",
+      "especificacion": "Compatible con: CISCO, TELECENTRO DIGITAL",
+      "precio": 0,
+      "imagen": "images/controles/SIN-918.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-918",
+        "918",
+        "cisco",
+        "telecentro",
+        "telecentro digital"
+      ]
+    },
+    {
+      "id": "ctrl-sin-921",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-921",
+      "codigo_interno": "SIN-921",
+      "marca": "ANTINA / AR-SAT / AZAMERICA",
+      "marcas": [
+        "ANTINA",
+        "AR-SAT",
+        "AZAMERICA"
+      ],
+      "nombre": "Control Remoto SIN-921",
+      "especificacion": "Compatible con: ANTINA DIGITAL, AR-SAT, AZAMERICA",
+      "precio": 0,
+      "imagen": "images/controles/SIN-921.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-921",
+        "921",
+        "antina",
+        "ar-sat",
+        "azamerica",
+        "antina digital"
+      ]
+    },
+    {
+      "id": "ctrl-sin-922",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-922",
+      "codigo_interno": "SIN-922",
+      "marca": "ARION / TELERED",
+      "marcas": [
+        "ARION",
+        "TELERED"
+      ],
+      "nombre": "Control Remoto SIN-922",
+      "especificacion": "Compatible con: ARION, TELERED HD",
+      "precio": 0,
+      "imagen": "images/controles/SIN-922.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-922",
+        "922",
+        "arion",
+        "telered",
+        "telered hd"
+      ]
+    },
+    {
+      "id": "ctrl-sin-924",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-924",
+      "codigo_interno": "SIN-924",
+      "marca": "SAGEMCOM / TELECENTRO",
+      "marcas": [
+        "SAGEMCOM",
+        "TELECENTRO"
+      ],
+      "nombre": "Control Remoto SIN-924",
+      "especificacion": "Compatible con: SAGEMCOM, TELECENTRO",
+      "precio": 0,
+      "imagen": "images/controles/SIN-924.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-924",
+        "924",
+        "sagemcom",
+        "telecentro"
+      ]
+    },
+    {
+      "id": "ctrl-sin-924c",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-924C",
+      "codigo_interno": "SIN-924C",
+      "marca": "TELECENTRO",
+      "marcas": [
+        "TELECENTRO"
+      ],
+      "nombre": "Control Remoto SIN-924C",
+      "especificacion": "Compatible con: TELECENTRO",
+      "precio": 0,
+      "imagen": "images/controles/SIN-924C.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-924c",
+        "924c",
+        "telecentro"
+      ]
+    },
+    {
+      "id": "ctrl-sin-925",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-925",
+      "codigo_interno": "SIN-925",
+      "marca": "ANTINA",
+      "marcas": [
+        "ANTINA"
+      ],
+      "nombre": "Control Remoto SIN-925",
+      "especificacion": "Compatible con: ANTINA",
+      "precio": 0,
+      "imagen": "images/controles/SIN-925.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-925",
+        "925",
+        "antina"
+      ]
+    },
+    {
+      "id": "ctrl-sin-926",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-926",
+      "codigo_interno": "SIN-926",
+      "marca": "FLOW",
+      "marcas": [
+        "FLOW"
+      ],
+      "nombre": "Control Remoto SIN-926",
+      "especificacion": "Compatible con: FLOW",
+      "precio": 0,
+      "imagen": "images/controles/SIN-926.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-926",
+        "926",
+        "flow"
+      ]
+    },
+    {
+      "id": "ctrl-sin-927",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-927",
+      "codigo_interno": "SIN-927",
+      "marca": "ARRIS / CABLEVISION",
+      "marcas": [
+        "ARRIS",
+        "CABLEVISION"
+      ],
+      "nombre": "Control Remoto SIN-927",
+      "especificacion": "Compatible con: ARRIS, CABLEVISION",
+      "precio": 0,
+      "imagen": "images/controles/SIN-927.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-927",
+        "927",
+        "arris",
+        "cablevision"
+      ]
+    },
+    {
+      "id": "ctrl-sin-929",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-929",
+      "codigo_interno": "SIN-929",
+      "marca": "ARRIS / CABLEVISION",
+      "marcas": [
+        "ARRIS",
+        "CABLEVISION"
+      ],
+      "nombre": "Control Remoto SIN-929",
+      "especificacion": "Compatible con: ARRIS, CABLEVISION",
+      "precio": 0,
+      "imagen": "images/controles/SIN-929.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-929",
+        "929",
+        "arris",
+        "cablevision"
+      ]
+    },
+    {
+      "id": "ctrl-sin-930",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-930",
+      "codigo_interno": "SIN-930",
+      "marca": "PRONEXT",
+      "marcas": [
+        "PRONEXT"
+      ],
+      "nombre": "Control Remoto SIN-930",
+      "especificacion": "Compatible con: PRONEXT",
+      "precio": 0,
+      "imagen": "images/controles/SIN-930.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-930",
+        "930",
+        "pronext"
+      ]
+    },
+    {
+      "id": "ctrl-sin-931",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-931",
+      "codigo_interno": "SIN-931",
+      "marca": "PHILCO / SMARTBOX / TV BOX GENÉRICOS",
+      "marcas": [
+        "PHILCO",
+        "SMARTBOX",
+        "TV BOX GENÉRICOS"
+      ],
+      "nombre": "Control Remoto SIN-931",
+      "especificacion": "Compatible con: PHILCO, SMARTBOX, TV BOX GENÉRICOS",
+      "precio": 0,
+      "imagen": "images/controles/SIN-931.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-931",
+        "931",
+        "philco",
+        "smartbox",
+        "tv box genericos"
+      ]
+    },
+    {
+      "id": "ctrl-sin-931a",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-931A",
+      "codigo_interno": "SIN-931A",
+      "marca": "LUO / SMARTBOX / TV BOX GENÉRICOS",
+      "marcas": [
+        "LUO",
+        "SMARTBOX",
+        "TV BOX GENÉRICOS"
+      ],
+      "nombre": "Control Remoto SIN-931A",
+      "especificacion": "Compatible con: LUO, SMARTBOX, TV BOX GENÉRICOS",
+      "precio": 0,
+      "imagen": "images/controles/SIN-931A.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-931a",
+        "931a",
+        "luo",
+        "smartbox",
+        "tv box genericos"
+      ]
+    },
+    {
+      "id": "ctrl-sin-932",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-932",
+      "codigo_interno": "SIN-932",
+      "marca": "EONTECH / ISDB-T / LUXELL (+4)",
+      "marcas": [
+        "EONTECH",
+        "ISDB-T",
+        "LUXELL",
+        "MAGICSEE",
+        "MEGALITE",
+        "PRONEXT",
+        "SATE"
+      ],
+      "nombre": "Control Remoto SIN-932",
+      "especificacion": "Compatible con: EONTECH, ISDB-T, LUXELL, MAGICSEE, MEGALITE, PRONEXT, SATE",
+      "precio": 0,
+      "imagen": "images/controles/SIN-932.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-932",
+        "932",
+        "eontech",
+        "isdb-t",
+        "luxell",
+        "magicsee",
+        "megalite",
+        "pronext",
+        "sate"
+      ]
+    },
+    {
+      "id": "ctrl-sin-933",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-933",
+      "codigo_interno": "SIN-933",
+      "marca": "ANTINA",
+      "marcas": [
+        "ANTINA"
+      ],
+      "nombre": "Control Remoto SIN-933",
+      "especificacion": "Compatible con: ANTINA",
+      "precio": 0,
+      "imagen": "images/controles/SIN-933.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-933",
+        "933",
+        "antina"
+      ]
+    },
+    {
+      "id": "ctrl-sin-934",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-934",
+      "codigo_interno": "SIN-934",
+      "marca": "BOX / NEO / NOGA (+3)",
+      "marcas": [
+        "BOX",
+        "NEO",
+        "NOGA",
+        "PANACOM",
+        "TV BOX GENÉRICOS",
+        "VAPEX"
+      ],
+      "nombre": "Control Remoto SIN-934",
+      "especificacion": "Compatible con: BOX, NEO, NOGA, PANACOM, TV BOX GENÉRICOS, VAPEX",
+      "precio": 0,
+      "imagen": "images/controles/SIN-934.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-934",
+        "934",
+        "box",
+        "neo",
+        "noga",
+        "panacom",
+        "tv box genericos",
+        "vapex"
+      ]
+    },
+    {
+      "id": "ctrl-sin-937",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-937",
+      "codigo_interno": "SIN-937",
+      "marca": "FLOW",
+      "marcas": [
+        "FLOW"
+      ],
+      "nombre": "Control Remoto SIN-937",
+      "especificacion": "Compatible con: FLOW",
+      "precio": 0,
+      "imagen": "images/controles/SIN-937.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-937",
+        "937",
+        "flow"
+      ]
+    },
+    {
+      "id": "ctrl-sin-938",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-938",
+      "codigo_interno": "SIN-938",
+      "marca": "ALIEN / DUB / H96 (+2)",
+      "marcas": [
+        "ALIEN",
+        "DUB",
+        "H96",
+        "ONLY",
+        "TV BOX GENÉRICOS"
+      ],
+      "nombre": "Control Remoto SIN-938",
+      "especificacion": "Compatible con: ALIEN, DUB, H96, ONLY, TV BOX GENÉRICOS",
+      "precio": 0,
+      "imagen": "images/controles/SIN-938.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-938",
+        "938",
+        "alien",
+        "dub",
+        "h96",
+        "only",
+        "tv box genericos"
+      ]
+    },
+    {
+      "id": "ctrl-sin-939",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-939",
+      "codigo_interno": "SIN-939",
+      "marca": "FLOW / ISDB-T / MEGALITE (+4)",
+      "marcas": [
+        "FLOW",
+        "ISDB-T",
+        "MEGALITE",
+        "PEISO",
+        "PRONEXT",
+        "SATE",
+        "SPE"
+      ],
+      "nombre": "Control Remoto SIN-939",
+      "especificacion": "Compatible con: FLOW (TV de tubo), ISDB-T, MEGALITE, PEISO, PRONEXT, SATE, SPE",
+      "precio": 0,
+      "imagen": "images/controles/SIN-939.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-939",
+        "939",
+        "flow",
+        "isdb-t",
+        "megalite",
+        "peiso",
+        "pronext",
+        "sate",
+        "spe",
+        "tv de tubo"
+      ]
+    },
+    {
+      "id": "ctrl-sin-940",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-940",
+      "codigo_interno": "SIN-940",
+      "marca": "ROKU",
+      "marcas": [
+        "ROKU"
+      ],
+      "nombre": "Control Remoto SIN-940",
+      "especificacion": "Compatible con: ROKU (no Stick)",
+      "precio": 0,
+      "imagen": "images/controles/SIN-940.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-940",
+        "940",
+        "roku",
+        "no stick"
+      ]
+    },
+    {
+      "id": "ctrl-sin-941",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-941",
+      "codigo_interno": "SIN-941",
+      "marca": "PANAVOX / TV BOX GENÉRICOS",
+      "marcas": [
+        "PANAVOX",
+        "TV BOX GENÉRICOS"
+      ],
+      "nombre": "Control Remoto SIN-941",
+      "especificacion": "Compatible con: PANAVOX, TV BOX GENÉRICOS",
+      "precio": 0,
+      "imagen": "images/controles/SIN-941.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-941",
+        "941",
+        "panavox",
+        "tv box genericos"
+      ]
+    },
+    {
+      "id": "ctrl-sin-943",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-943",
+      "codigo_interno": "SIN-943",
+      "marca": "TV BOX ANDROID GENÉRICOS / TV BOX GENÉRICOS",
+      "marcas": [
+        "TV BOX ANDROID GENÉRICOS",
+        "TV BOX GENÉRICOS"
+      ],
+      "nombre": "Control Remoto SIN-943",
+      "especificacion": "Compatible con: TV BOX ANDROID GENÉRICOS",
+      "precio": 0,
+      "imagen": "images/controles/SIN-943.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-943",
+        "943",
+        "tv box android genericos",
+        "tv box genericos"
+      ]
+    },
+    {
+      "id": "ctrl-sin-944",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-944",
+      "codigo_interno": "SIN-944",
+      "marca": "TELECENTRO",
+      "marcas": [
+        "TELECENTRO"
+      ],
+      "nombre": "Control Remoto SIN-944",
+      "especificacion": "Compatible con: TELECENTRO 4K",
+      "precio": 0,
+      "imagen": "images/controles/SIN-944.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-944",
+        "944",
+        "telecentro",
+        "telecentro 4k"
+      ]
+    },
+    {
+      "id": "ctrl-sin-945",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-945",
+      "codigo_interno": "SIN-945",
+      "marca": "DCOLOR / NOGA / ONN (+3)",
+      "marcas": [
+        "DCOLOR",
+        "NOGA",
+        "ONN",
+        "SMART BOX GENÉRICOS",
+        "YPTV",
+        "ZTE"
+      ],
+      "nombre": "Control Remoto SIN-945",
+      "especificacion": "Compatible con: DCOLOR, NOGA, ONN, SMART BOX GENÉRICOS, YPTV, ZTE",
+      "precio": 0,
+      "imagen": "images/controles/SIN-945.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-945",
+        "945",
+        "dcolor",
+        "noga",
+        "onn",
+        "smart box genericos",
+        "yptv",
+        "zte"
+      ]
+    },
+    {
+      "id": "ctrl-sin-946",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-946",
+      "codigo_interno": "SIN-946",
+      "marca": "DCOLOR / FUTURA HOME / HYUNDAI (+4)",
+      "marcas": [
+        "DCOLOR",
+        "FUTURA HOME",
+        "HYUNDAI",
+        "JOTTADE",
+        "MQS",
+        "SMART BOX GENÉRICOS",
+        "TIME"
+      ],
+      "nombre": "Control Remoto SIN-946",
+      "especificacion": "Compatible con: DCOLOR, FUTURA HOME, HYUNDAI, JOTTADE, MQS, SMART BOX GENÉRICOS, TIME",
+      "precio": 0,
+      "imagen": "images/controles/SIN-946.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-946",
+        "946",
+        "dcolor",
+        "futura home",
+        "hyundai",
+        "jottade",
+        "mqs",
+        "smart box genericos",
+        "time"
+      ]
+    },
+    {
+      "id": "ctrl-sin-947",
+      "rubro": "controles-remotos",
+      "categoria": "Controles Remotos",
+      "categorias": [
+        "Controles Remotos",
+        "Sintonizadores"
+      ],
+      "tipo": "Sintonizadores",
+      "codigo": "SIN-947",
+      "codigo_interno": "SIN-947",
+      "marca": "LUO / LICTIN / PANACOM (+2)",
+      "marcas": [
+        "LUO",
+        "LICTIN",
+        "PANACOM",
+        "SMART BOX GENÉRICOS",
+        "VAPEX"
+      ],
+      "nombre": "Control Remoto SIN-947",
+      "especificacion": "Compatible con: LUO, LICTIN, PANACOM, SMART BOX GENÉRICOS (no Xiaomi), VAPEX",
+      "precio": 0,
+      "imagen": "images/controles/SIN-947.webp",
+      "insignia": "Retiro en local",
+      "palabrasClave": [
+        "control",
+        "remoto",
+        "sintonizador",
+        "sintonizadores",
+        "decodificador",
+        "deco",
+        "tv box",
+        "smart box",
+        "sin-947",
+        "947",
+        "luo",
+        "lictin",
+        "panacom",
+        "smart box genericos",
+        "vapex"
       ]
     }
   ]
