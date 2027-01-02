@@ -85,7 +85,7 @@
       "marca": "Motorola",
       "nombre": "Motorola Moto XT220",
       "especificacion": "Bluetooth, almohadillas acolchadas, diseño plegable.",
-      "precio": 45000,
+      "precio": 97650,
       "imagen": "",
       "palabrasClave": [
         "auricular",
@@ -107,7 +107,7 @@
       "marca": "Noga",
       "nombre": "Noga Aris NG-920BT",
       "especificacion": "Inalámbrico Bluetooth, manos libres, controles multimedia y hasta 15 horas de batería.",
-      "precio": 0,
+      "precio": 52000,
       "imagen": "images/productos/aur-noga-aris-ng920bt.webp",
       "palabrasClave": [
         "auricular",
@@ -130,7 +130,7 @@
       "marca": "Noga",
       "nombre": "Noga Aris NG-A900BT",
       "especificacion": "Inalámbrico Bluetooth con cancelación activa de ruido (ANC), vincha acolchada y puerto USB-C.",
-      "precio": 0,
+      "precio": 71000,
       "imagen": "images/productos/aur-noga-aris-nga900bt.webp",
       "palabrasClave": [
         "auricular",
@@ -153,7 +153,7 @@
       "marca": "Noga",
       "nombre": "Noga Aris NG-A910BT",
       "especificacion": "Inalámbrico Bluetooth over-ear, vincha regulable y controles integrados (gris metálico).",
-      "precio": 0,
+      "precio": 52000,
       "imagen": "images/productos/aur-noga-aris-nga910bt.webp",
       "palabrasClave": [
         "auricular",
@@ -175,7 +175,7 @@
       "marca": "Netmak",
       "nombre": "Netmak Volt Over-ear Violeta",
       "especificacion": "Bluetooth dual inalámbrico y con cable, hasta 10 h de batería y lector MP3.",
-      "precio": 0,
+      "precio": 44101,
       "imagen": "images/productos/aur-netmak-violeta.webp",
       "palabrasClave": [
         "auricular",
@@ -199,7 +199,7 @@
       "marca": "P47",
       "nombre": "P47 Wireless Headphones",
       "especificacion": "Bluetooth 5.4 + EDR, plegables, entrada auxiliar y ranura para tarjeta.",
-      "precio": 0,
+      "precio": 12000,
       "imagen": "images/productos/aur-p47-wireless.webp",
       "palabrasClave": [
         "auricular",
@@ -220,7 +220,7 @@
       "marca": "Legatus",
       "nombre": "Legatus Wireless Sound LP-UID-20",
       "especificacion": "Bluetooth 5.3 over-ear Hi-Res Audio, sonido envolvente y almohadillas súper suaves.",
-      "precio": 0,
+      "precio": 29500,
       "imagen": "images/productos/aur-legatus-wireless.webp",
       "palabrasClave": [
         "auricular",
@@ -243,7 +243,7 @@
       "marca": "Noga",
       "nombre": "Noga Twins NG-BTWINS 35",
       "especificacion": "True Wireless Stereo Bluetooth, baja latencia (Low Latency) y estuche cargador transparente.",
-      "precio": 0,
+      "precio": 41500,
       "imagen": "images/productos/aur-noga-btwins-35.webp",
       "palabrasClave": [
         "auricular",
@@ -268,7 +268,7 @@
       "marca": "Noga",
       "nombre": "Noga Twins NG-BTWINS 36",
       "especificacion": "True Wireless Stereo Bluetooth, baja latencia (Low Latency) y estuche transparente con indicador LED.",
-      "precio": 0,
+      "precio": 41500,
       "imagen": "images/productos/aur-noga-btwins-36.webp",
       "palabrasClave": [
         "auricular",
@@ -293,7 +293,7 @@
       "marca": "Noga",
       "nombre": "Noga Twins NG-BTWINS 45",
       "especificacion": "True Wireless Stereo Bluetooth con estuche transparente y pantalla digital de carga.",
-      "precio": 0,
+      "precio": 43050,
       "imagen": "images/productos/aur-noga-btwins-45.webp",
       "palabrasClave": [
         "auricular",
@@ -339,7 +339,7 @@
       "marca": "Havit",
       "nombre": "Havit Life 01T TWS",
       "especificacion": "Auriculares True Wireless Stereo In-ear & Semi-open con estuche de carga, almohadillas intercambiables y hasta 33 h de reproducción.",
-      "precio": 0,
+      "precio": 48000,
       "imagen": "images/productos/havit-life-01t.webp",
       "palabrasClave": [
         "auricular",
@@ -365,7 +365,7 @@
       "marca": "Havit",
       "nombre": "Havit TW979",
       "especificacion": "True Wireless Stereo Earbuds compactos con estuche de carga.",
-      "precio": 0,
+      "precio": 25000,
       "imagen": "images/productos/aur-havit-tw979.webp",
       "palabrasClave": [
         "auricular",
@@ -387,7 +387,7 @@
       "marca": "A6S / E6S",
       "nombre": "A6S True Wireless Headset BT 5.3",
       "especificacion": "Auriculares TWS Bluetooth 5.3 compactos con estuche de carga inalámbrico.",
-      "precio": 0,
+      "precio": 12000,
       "imagen": "images/productos/a6s-true-wireless-earphones.webp",
       "palabrasClave": [
         "auricular",
@@ -410,7 +410,7 @@
       "marca": "Havit",
       "nombre": "Havit Gamenote H2230E",
       "especificacion": "Conector 3.5 mm, micrófono desmontable, altavoces de 50 mm.",
-      "precio": 0,
+      "precio": 70500,
       "imagen": "images/productos/aur-havit-h2230e.webp",
       "palabrasClave": [
         "auricular",
@@ -478,7 +478,7 @@
       "marca": "Raptor",
       "nombre": "Raptor Shadow Core 3.5 RGB",
       "especificacion": "Conector 3.5 mm + iluminación RGB, sonido envolvente.",
-      "precio": 0,
+      "precio": 62000,
       "imagen": "images/productos/aur-raptor-shadow-core.webp",
       "palabrasClave": [
         "auricular",
@@ -511,7 +511,7 @@
       "marca": "Noga",
       "nombre": "Noga Stormer ST-704",
       "especificacion": "Micrófono, RGB, conector 3.5 mm TRRS (PC y consolas).",
-      "precio": 47000,
+      "precio": 41000,
       "imagen": "images/productos/aur-noga-stormer-st704.webp",
       "palabrasClave": [
         "auricular",
@@ -580,7 +580,7 @@
       "marca": "Xemoki",
       "nombre": "Xemoki XK-GHX21",
       "especificacion": "Headset gamer con retroiluminación LED 7 colores, micrófono integrado y vincha doble.",
-      "precio": 0,
+      "precio": 39000,
       "imagen": "images/productos/aur-xemoki-xkghx21.webp",
       "palabrasClave": [
         "auricular",
@@ -651,7 +651,7 @@
       "marca": "Noga",
       "nombre": "Noga ST3440 Wireless Headset",
       "especificacion": "Conexión dual Bluetooth y 2.4G con receptor USB, micrófono flexible y vincha acolchada.",
-      "precio": 0,
+      "precio": 110000,
       "imagen": "images/productos/aur-noga-st3440.webp",
       "palabrasClave": [
         "auricular",
@@ -709,7 +709,7 @@
       "marca": "Philips",
       "nombre": "Philips TAUE100 Bass Sound Earbud",
       "especificacion": "Auriculares in-ear con cable y sonido reforzado de graves (Bass Sound).",
-      "precio": 0,
+      "precio": 28000,
       "imagen": "images/productos/philips-taue100.webp",
       "palabrasClave": [
         "auricular",
@@ -732,7 +732,7 @@
       "marca": "Motorola",
       "nombre": "Motorola Earbuds 3-S (Blanco)",
       "especificacion": "Auriculares in-ear con cable, diseño Comfort Fit y micrófono manos libres (blanco).",
-      "precio": 0,
+      "precio": 26000,
       "imagen": "images/productos/motorola-earbuds-3s.webp",
       "palabrasClave": [
         "auricular",
@@ -755,7 +755,7 @@
       "marca": "Soul",
       "nombre": "Soul S389 Manos Libres 3,5 mm (Blanco)",
       "especificacion": "Auriculares in-ear manos libres con conector 3,5 mm y control de volumen/micrófono (blanco).",
-      "precio": 0,
+      "precio": 13000,
       "imagen": "images/productos/soul-s389-35mm.webp",
       "palabrasClave": [
         "auricular",
@@ -779,7 +779,7 @@
       "marca": "Soul",
       "nombre": "Soul S389 Manos Libres Tipo C (Negro)",
       "especificacion": "Auriculares in-ear manos libres con conector USB Tipo C y micrófono integrado (negro).",
-      "precio": 0,
+      "precio": 22000,
       "imagen": "images/productos/soul-s389-tipo-c.webp",
       "palabrasClave": [
         "auricular",
@@ -803,7 +803,7 @@
       "marca": "SK",
       "nombre": "SK-AUR4 (Heavy Bass)",
       "especificacion": "Auricular con cable tipo flat ear.",
-      "precio": 0,
+      "precio": 7000,
       "imagen": "",
       "palabrasClave": [
         "auricular",
@@ -832,7 +832,7 @@
       "marca": "KZ",
       "nombre": "KZ EDCX Auriculares In-Ear",
       "especificacion": "Auriculares in-ear monitor Hi-Fi con driver dinámico de 10 mm, diseño ergonómico sobre oreja y gran nitidez para música y gaming.",
-      "precio": 0,
+      "precio": 47500,
       "imagen": "images/productos/kz-edcx.webp",
       "palabrasClave": [
         "auricular",
@@ -859,7 +859,7 @@
       "marca": "Noga",
       "nombre": "Noga MIC-ST700 Streamer",
       "especificacion": "Micrófono condensador unidireccional streamer con brazo articulado, filtro antipop y soporte.",
-      "precio": 0,
+      "precio": 98000,
       "imagen": "images/productos/noga-mic-st700.webp",
       "palabrasClave": [
         "microfono",
@@ -884,7 +884,7 @@
       "marca": "Noga",
       "nombre": "Noga NG-MI96 Condensador",
       "especificacion": "Micrófono condensador plug 3.5 mm con soporte trípode para escritorio, streaming y podcast.",
-      "precio": 0,
+      "precio": 24000,
       "imagen": "images/productos/noga-ng-mi96.webp",
       "palabrasClave": [
         "microfono",
@@ -959,7 +959,7 @@
       "marca": "Noga",
       "nombre": "Noga NG-MI98 Dinámico",
       "especificacion": "Micrófono dinámico de mano con cable, ficha plug 6.3 mm e interruptor ON/OFF.",
-      "precio": 0,
+      "precio": 12000,
       "imagen": "images/productos/noga-ng-mi98.webp",
       "palabrasClave": [
         "microfono",
@@ -982,7 +982,7 @@
       "marca": "Havit",
       "nombre": "Havit SK853BT Wireless",
       "especificacion": "Micrófono inalámbrico dinámico cardioide UHF con pantalla digital, receptor plug 6.3 mm y hasta 15 h de batería.",
-      "precio": 0,
+      "precio": 52000,
       "imagen": "images/productos/havit-sk853bt.webp",
       "palabrasClave": [
         "microfono",
@@ -1006,7 +1006,7 @@
       "marca": "Noga",
       "nombre": "Noga NG-MI120C Dinámico",
       "especificacion": "Micrófono dinámico de mano con cable para voz, karaoke y eventos.",
-      "precio": 0,
+      "precio": 23000,
       "imagen": "images/productos/noga-ng-mi120c.webp",
       "palabrasClave": [
         "microfono",
@@ -1028,7 +1028,7 @@
       "marca": "Winco",
       "nombre": "Winco W-2004 Radio Portátil",
       "especificacion": "Radio portátil de alta sensibilidad 4 bandas (FM/MW/SW1/SW2) con alimentación dual y correa de transporte.",
-      "precio": 0,
+      "precio": 68500,
       "imagen": "images/productos/winco-w-2004.webp",
       "palabrasClave": [
         "radio",
@@ -1076,7 +1076,7 @@
       "marca": "Logitech",
       "nombre": "Logitech G203",
       "especificacion": "Gamer RGB Lightsync, sensor óptico de alta precisión.",
-      "precio": 0,
+      "precio": 54000,
       "imagen": "images/productos/mou-logitech-g203.webp",
       "palabrasClave": [
         "mouse",
@@ -1107,7 +1107,7 @@
       "marca": "Logitech",
       "nombre": "Logitech G305 Lightspeed",
       "especificacion": "Mouse gamer inalámbrico Lightspeed de baja latencia.",
-      "precio": 0,
+      "precio": 86100,
       "imagen": "images/productos/logitech-g305-lightspeed.webp",
       "palabrasClave": [
         "mouse",
@@ -1138,7 +1138,7 @@
       "marca": "Redragon",
       "nombre": "Redragon Mirage",
       "especificacion": "Mouse gamer inalámbrico óptico con diseño ergonómico.",
-      "precio": 0,
+      "precio": 84000,
       "imagen": "images/productos/redragon-mirage.webp",
       "palabrasClave": [
         "mouse",
@@ -1169,7 +1169,7 @@
       "marca": "Raptor",
       "nombre": "Raptor Storm Grip 9 Botones",
       "especificacion": "Mouse gamer óptico 8000 DPI, 9 botones programables.",
-      "precio": 0,
+      "precio": 41000,
       "imagen": "images/productos/raptor-storm-grip.webp",
       "palabrasClave": [
         "mouse",
@@ -1234,7 +1234,7 @@
       "marca": "Noga",
       "nombre": "Noga Stormer Wind RGB",
       "especificacion": "Iluminación RGB, hasta 3500 DPI.",
-      "precio": 32000,
+      "precio": 32500,
       "imagen": "images/productos/noga-stormer-wind.webp?v=2",
       "palabrasClave": [
         "mouse",
@@ -1289,7 +1289,7 @@
       "marca": "Genius",
       "nombre": "Genius DX-120",
       "especificacion": "Mouse óptico clásico ambidiestro con cable USB Plug & Play.",
-      "precio": 0,
+      "precio": 15000,
       "imagen": "images/productos/genius-dx-120.webp",
       "palabrasClave": [
         "mouse",
@@ -1312,7 +1312,7 @@
       "marca": "Logitech",
       "nombre": "Logitech M90",
       "especificacion": "Óptico de instalación directa para PC o notebook.",
-      "precio": 15000,
+      "precio": 17000,
       "imagen": "images/productos/logitech-m90.webp",
       "palabrasClave": [
         "mouse",
@@ -1334,7 +1334,7 @@
       "marca": "Multi",
       "nombre": "Multi MF100",
       "especificacion": "Mouse óptico compacto con cable de 1,2 m, 1200 DPI Plug & Play.",
-      "precio": 13000,
+      "precio": 6500,
       "imagen": "images/productos/multi-mf100.webp",
       "palabrasClave": [
         "mouse",
@@ -1380,7 +1380,7 @@
       "marca": "Genius",
       "nombre": "Genius NX-7000X",
       "especificacion": "Receptor USB, diseño portátil.",
-      "precio": 0,
+      "precio": 27000,
       "imagen": "images/productos/genius-nx-7000x.webp",
       "palabrasClave": [
         "mouse",
@@ -1401,7 +1401,7 @@
       "marca": "Logitech",
       "nombre": "Logitech M170",
       "especificacion": "Compacto, Plug & Play de largo alcance.",
-      "precio": 22000,
+      "precio": 35000,
       "imagen": "images/productos/logitech-m170.webp",
       "palabrasClave": [
         "mouse",
@@ -1422,7 +1422,7 @@
       "marca": "Logitech",
       "nombre": "Logitech M100",
       "especificacion": "Mouse óptico con cable USB de gran tamaño, ambidiestro Plug & Play.",
-      "precio": 0,
+      "precio": 17000,
       "imagen": "images/productos/logitech-m100.webp",
       "palabrasClave": [
         "mouse",
@@ -1445,7 +1445,7 @@
       "marca": "Noga",
       "nombre": "Noga NGM-680",
       "especificacion": "Mouse inalámbrico 2.4 GHz con sensor óptico, receptor USB y diseño ergonómico.",
-      "precio": 16500,
+      "precio": 15750,
       "imagen": "images/productos/noga-ngm-680.webp",
       "palabrasClave": [
         "mouse",
@@ -1468,7 +1468,7 @@
       "marca": "Logitech",
       "nombre": "Logitech TKL Mechanical K835",
       "especificacion": "Mecánico compacto sin pad numérico, chasis de aluminio.",
-      "precio": 110000,
+      "precio": 126000,
       "imagen": "images/productos/logitech-k835-tkl.webp",
       "palabrasClave": [
         "teclado",
@@ -1499,7 +1499,7 @@
       "marca": "Redragon",
       "nombre": "Redragon Deimos",
       "especificacion": "Teclado mecánico compacto 65% Dual Mode con switches Dust-Proof Red e iluminación Chroma RGB.",
-      "precio": 0,
+      "precio": 130000,
       "imagen": "images/productos/redragon-deimos.webp",
       "palabrasClave": [
         "teclado",
@@ -1532,7 +1532,7 @@
       "marca": "Redragon",
       "nombre": "Redragon Dark Avenger",
       "especificacion": "Teclado mecánico gamer TKL con switches Dust-Proof Red e iluminación RGB.",
-      "precio": 0,
+      "precio": 89000,
       "imagen": "images/productos/redragon-dark-avenger.webp",
       "palabrasClave": [
         "teclado",
@@ -1564,7 +1564,7 @@
       "marca": "Raptor",
       "nombre": "Raptor Fireclaw Magnético M68",
       "especificacion": "Teclado mecánico magnético compacto de 68 teclas anti-ghosting, switch Red Outemu y 22 modos RGB.",
-      "precio": 0,
+      "precio": 95000,
       "imagen": "images/productos/raptor-fireclaw-m68.webp",
       "palabrasClave": [
         "teclado",
@@ -1598,7 +1598,7 @@
       "marca": "Netmak",
       "nombre": "Netmak Teclado Gamer c/ Reposamuñecas",
       "especificacion": "Teclado gamer completo USB retroiluminado RGB con pad numérico y reposamuñecas integrado.",
-      "precio": 0,
+      "precio": 69000,
       "imagen": "images/productos/netmak-teclado-reposamunecas.webp",
       "palabrasClave": [
         "teclado",
@@ -1629,7 +1629,7 @@
       "marca": "Kosmo",
       "nombre": "Kosmo 105 Keys Multimedia",
       "especificacion": "Teclado gamer completo de 105 teclas retroiluminado con funciones multimedia FN+.",
-      "precio": 0,
+      "precio": 27500,
       "imagen": "images/productos/kosmo-105-keys.webp",
       "palabrasClave": [
         "teclado",
@@ -1661,7 +1661,7 @@
       "marca": "Xemoki",
       "nombre": "Xemoki XK-GK807 Combo Gamer",
       "especificacion": "Combo gamer teclado + mouse con retroiluminación LED 7 colores.",
-      "precio": 0,
+      "precio": 37000,
       "imagen": "images/productos/xemoki-xk-gk807.webp",
       "palabrasClave": [
         "teclado",
@@ -1693,7 +1693,7 @@
       "marca": "Multilaser",
       "nombre": "Multilaser GK-500",
       "especificacion": "Teclado mecánico gamer full size con switch azul e iluminación Rainbow.",
-      "precio": 0,
+      "precio": 75000,
       "imagen": "images/productos/multilaser-gk-500.webp",
       "palabrasClave": [
         "teclado",
@@ -1735,7 +1735,7 @@
       "marca": "Seisa",
       "nombre": "Seisa SJ-703TM Joystick",
       "especificacion": "Joystick gamer USB transparente para PC con doble analógico, función Turbo/Clear y vibración.",
-      "precio": 0,
+      "precio": 31000,
       "imagen": "images/productos/seisa-sj-703tm.webp",
       "palabrasClave": [
         "joystick",
@@ -1778,7 +1778,7 @@
       "marca": "Réplica compatible PS3",
       "nombre": "Joystick PS3 DualShock 3 (Réplica)",
       "especificacion": "Réplica inalámbrica compatible (no original Sony) para PlayStation 3 y PC. Doble analógico y vibración.",
-      "precio": 0,
+      "precio": 24000,
       "imagen": "images/productos/sony-dualshock-3.webp",
       "palabrasClave": [
         "joystick",
@@ -1825,7 +1825,7 @@
       "marca": "Réplica compatible PS4",
       "nombre": "Joystick PS4 DualShock 4 (Réplica)",
       "especificacion": "Réplica inalámbrica compatible (no original Sony) para PlayStation 4 y PC. Touchpad, doble analógico y vibración.",
-      "precio": 0,
+      "precio": 48000,
       "imagen": "images/productos/sony-dualshock-4.webp",
       "palabrasClave": [
         "joystick",
@@ -1865,7 +1865,7 @@
       "marca": "Trust",
       "nombre": "Trust Gaming GXT Muta Controller",
       "especificacion": "Joystick gamer para PC y Laptop con gatillos sensibles a la presión, vibración y cable USB extra largo de 3 m.",
-      "precio": 0,
+      "precio": 79000,
       "imagen": "images/productos/trust-gxt-muta.webp",
       "palabrasClave": [
         "joystick",
@@ -1911,7 +1911,7 @@
       "marca": "Réplica compatible Xbox 360",
       "nombre": "Joystick Xbox 360 PC/USB (Réplica)",
       "especificacion": "Réplica cableada USB compatible (no original Microsoft) para PC/Windows y Xbox 360. Doble analógico y vibración.",
-      "precio": 0,
+      "precio": 58000,
       "imagen": "images/productos/xbox-360-controller-pc.webp",
       "palabrasClave": [
         "joystick",
@@ -1951,7 +1951,7 @@
       "marca": "Noga",
       "nombre": "Noga Pocky-18 Consola Portátil",
       "especificacion": "Consola portátil retro 8-bit con pantalla a color, +600 juegos clásicos integrados y 1 gamepad adicional incluido.",
-      "precio": 0,
+      "precio": 55000,
       "imagen": "images/productos/noga-pocky-18.webp",
       "palabrasClave": [
         "consola",
@@ -1976,7 +1976,7 @@
       "marca": "Genius",
       "nombre": "Genius KB-7123 Copilot",
       "especificacion": "Apoyamuñecas y tecla dedicada Copilot AI.",
-      "precio": 0,
+      "precio": 41000,
       "imagen": "images/productos/genius-kb-7123.webp",
       "palabrasClave": [
         "teclado",
@@ -1997,7 +1997,7 @@
       "marca": "Philips",
       "nombre": "Philips K624 BT/2.4G",
       "especificacion": "Teclado inalámbrico compacto dual Bluetooth y 2.4 GHz multidispositivo.",
-      "precio": 0,
+      "precio": 47300,
       "imagen": "images/productos/philips-k624.webp",
       "palabrasClave": [
         "teclado",
@@ -2020,7 +2020,7 @@
       "marca": "Philips",
       "nombre": "Philips C254 Combo",
       "especificacion": "Teclado + mouse con cable USB.",
-      "precio": 0,
+      "precio": 34965,
       "imagen": "images/productos/philips-c254-combo.webp",
       "palabrasClave": [
         "teclado",
@@ -2042,7 +2042,7 @@
       "marca": "Philips",
       "nombre": "Philips C334 Combo",
       "especificacion": "Combo teclado compacto con teclas redondas multimedia y mouse óptico USB con cable.",
-      "precio": 0,
+      "precio": 37695,
       "imagen": "images/productos/philips-c334-combo.webp",
       "palabrasClave": [
         "teclado",
@@ -2066,7 +2066,7 @@
       "marca": "Noga",
       "nombre": "Noga NKB-Q40 Negro",
       "especificacion": "Teclado inalámbrico dual 2.4G/BT con conexión simultánea y soporte para celular/tablet.",
-      "precio": 0,
+      "precio": 43000,
       "imagen": "images/productos/noga-nkb-q40.webp",
       "palabrasClave": [
         "teclado",
@@ -2090,7 +2090,7 @@
       "marca": "Noga",
       "nombre": "Noga NKB-Q50 Multimedia RGB",
       "especificacion": "Teclado multimedia diseño vintage con retroiluminación LED RGB, perilla de volumen y teclas soft touch USB.",
-      "precio": 0,
+      "precio": 43000,
       "imagen": "images/productos/noga-nkb-q50.webp",
       "palabrasClave": [
         "teclado",
@@ -2114,7 +2114,7 @@
       "marca": "Noga",
       "nombre": "Noga NKB-Q30 Rosa",
       "especificacion": "Teclado inalámbrico dual 2.4G/BT compacto con soporte multitarea para celular/tablet y teclas redondas (rosa).",
-      "precio": 0,
+      "precio": 43000,
       "imagen": "images/productos/noga-nkb-q30.webp",
       "palabrasClave": [
         "teclado",
@@ -2139,7 +2139,7 @@
       "marca": "Noga",
       "nombre": "Noga NKB-Q80 Combo Touch Pad",
       "especificacion": "Combo teclado inalámbrico dual 2.4G/BT con Touch Pad integrado, controles de audio y 15 teclas multimedia.",
-      "precio": 0,
+      "precio": 53549,
       "imagen": "images/productos/noga-nkb-q80.webp",
       "palabrasClave": [
         "teclado",
@@ -2165,7 +2165,7 @@
       "marca": "Noga",
       "nombre": "Noga NKB-9800 Combo Inalámbrico",
       "especificacion": "Combo inalámbrico 2.4G teclado teclas redondas retro + mouse con receptor nano USB.",
-      "precio": 0,
+      "precio": 51451,
       "imagen": "images/productos/noga-nkb-9800.webp",
       "palabrasClave": [
         "teclado",
@@ -2215,7 +2215,7 @@
       "marca": "Global Electronics",
       "nombre": "Global Electronics K227BKMEDIAUSB",
       "especificacion": "Teclado multimedia estándar.",
-      "precio": 0,
+      "precio": 10500,
       "imagen": "images/productos/global-k227bkmediausb.webp",
       "palabrasClave": [
         "teclado",
@@ -2235,7 +2235,7 @@
       "marca": "Havit",
       "nombre": "Havit KB278GCM-SP Combo",
       "especificacion": "Teclado + mouse inalámbricos 2.4 GHz.",
-      "precio": 0,
+      "precio": 41000,
       "imagen": "images/productos/havit-kb278gcm-sp.webp",
       "palabrasClave": [
         "teclado",
@@ -2257,7 +2257,7 @@
       "marca": "Netmak",
       "nombre": "Netmak Teclado Numérico USB",
       "especificacion": "Pad numérico independiente USB Plug & Play con 4 teclas multimedia, compacto y portátil.",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/productos/netmak-teclado-numerico.webp",
       "palabrasClave": [
         "teclado",
@@ -2279,7 +2279,7 @@
       "marca": "Noga",
       "nombre": "NKB Air RGB Air Mouse Inalámbrico",
       "especificacion": "Air Mouse inalámbrico con teclado QWERTY retroiluminado LED RGB, giroscopio y receptor USB (Smart TV, PC y TV Box).",
-      "precio": 0,
+      "precio": 24000,
       "imagen": "images/productos/nkb-air-mouse-rgb.webp",
       "palabrasClave": [
         "air mouse",
@@ -2304,7 +2304,7 @@
       "marca": "Hiksemi",
       "nombre": "Hiksemi Neo Adapter MicroSD 32GB",
       "especificacion": "MicroSDHC Clase 10 / V10, hasta 92 MB/s, incluye adaptador SD.",
-      "precio": 0,
+      "precio": 29000,
       "imagen": "images/productos/hiksemi-neo-32gb.webp",
       "palabrasClave": [
         "memoria",
@@ -2329,7 +2329,7 @@
       "marca": "Hiksemi",
       "nombre": "Hiksemi Neo Adapter MicroSD 16GB",
       "especificacion": "MicroSDHC Clase 10, hasta 92 MB/s, incluye adaptador SD.",
-      "precio": 0,
+      "precio": 18000,
       "imagen": "images/productos/hiksemi-neo-16gb.webp",
       "palabrasClave": [
         "memoria",
@@ -2354,7 +2354,7 @@
       "marca": "Hiksemi",
       "nombre": "Hiksemi Neo Adapter MicroSD 64GB",
       "especificacion": "MicroSDXC V30, hasta 92 MB/s, incluye adaptador SD.",
-      "precio": 0,
+      "precio": 35000,
       "imagen": "images/productos/hiksemi-neo-64gb.webp",
       "palabrasClave": [
         "memoria",
@@ -2404,7 +2404,7 @@
       "marca": "Netmak",
       "nombre": "Netmak Optimize W90 Mouse Inalámbrico",
       "especificacion": "Mouse inalámbrico recargable con iluminación lateral LED y diseño ergonómico slim.",
-      "precio": 0,
+      "precio": 20000,
       "imagen": "images/productos/netmak-optimize-w90.webp",
       "palabrasClave": [
         "mouse",
@@ -2427,7 +2427,7 @@
       "marca": "Kingston",
       "nombre": "Kingston Canvas Select Plus 128GB",
       "especificacion": "MicroSDXC U1 / V10 / A1, velocidad hasta 150 MB/s, incluye adaptador SD.",
-      "precio": 0,
+      "precio": 87000,
       "imagen": "images/productos/kingston-canvas-128gb.webp",
       "palabrasClave": [
         "memoria",
@@ -2453,7 +2453,7 @@
       "marca": "Hiksemi",
       "nombre": "Hiksemi Rotary USB 3.0 64GB",
       "especificacion": "Pendrive USB 3.0 de 64 GB con cuerpo metálico giratorio sin tapa.",
-      "precio": 0,
+      "precio": 35000,
       "imagen": "images/productos/hiksemi-rotary-64gb.webp",
       "palabrasClave": [
         "pendrive",
@@ -2593,7 +2593,7 @@
       "marca": "Legatus",
       "nombre": "Legatus Cargador 5.0A (2 USB)",
       "especificacion": "Carga rápida con cable incluido.",
-      "precio": 0,
+      "precio": 17000,
       "imagen": "images/productos/acc-legatus-50a.webp",
       "palabrasClave": [
         "cargador",
@@ -2614,7 +2614,7 @@
       "marca": "Netmak",
       "nombre": "Netmak Cargador USB-C 20W",
       "especificacion": "Cargador de pared carga rápida Power Delivery 20W con puerto y cable USB-C.",
-      "precio": 0,
+      "precio": 28000,
       "imagen": "images/productos/netmak-cargador-20w.webp",
       "palabrasClave": [
         "cargador",
@@ -2638,7 +2638,7 @@
       "marca": "Netmak",
       "nombre": "Netmak Cargador USB-C 30W",
       "especificacion": "Cargador de pared carga rápida Power Delivery 30W con puerto y cable USB-C.",
-      "precio": 0,
+      "precio": 36000,
       "imagen": "images/productos/netmak-cargador-30w.webp",
       "palabrasClave": [
         "cargador",
@@ -2663,7 +2663,7 @@
       "marca": "Netmak",
       "nombre": "Netmak Cargador Doble 20W",
       "especificacion": "Cargador de pared doble puerto USB-C PD 20W + USB QC 20W carga rápida.",
-      "precio": 0,
+      "precio": 26000,
       "imagen": "images/productos/netmak-cargador-doble-20w.webp",
       "palabrasClave": [
         "cargador",
@@ -2688,7 +2688,7 @@
       "marca": "Mobile",
       "nombre": "Mobile 65W PD Trio",
       "especificacion": "Super Fast Charging 65W múltiples puertos.",
-      "precio": 0,
+      "precio": 49350,
       "imagen": "images/productos/acc-mobile-65w-pd-trio.webp",
       "palabrasClave": [
         "cargador",
@@ -2710,7 +2710,7 @@
       "marca": "Noga",
       "nombre": "Noga NGA-40 65W",
       "especificacion": "Cargador de pared USB-C de 65W para notebook y dispositivos compatibles con cable USB-C incluido.",
-      "precio": 0,
+      "precio": 78750,
       "imagen": "images/productos/noga-nga-40.webp",
       "palabrasClave": [
         "cargador",
@@ -2733,7 +2733,7 @@
       "marca": "Noga",
       "nombre": "Noga NGA-902UL 90W",
       "especificacion": "Cargador de pared USB-C de 90W para notebook y dispositivos de alta potencia con cable USB-C incluido.",
-      "precio": 0,
+      "precio": 91350,
       "imagen": "images/productos/noga-nga-902ul.webp",
       "palabrasClave": [
         "cargador",
@@ -2758,7 +2758,7 @@
       "marca": "Protection Mobile",
       "nombre": "Protection Mobile PD 45W",
       "especificacion": "Adaptador de pared USB-C Super Fast Charging Power Delivery 45W.",
-      "precio": 0,
+      "precio": 32000,
       "imagen": "images/productos/protection-mobile-45w.webp",
       "palabrasClave": [
         "cargador",
@@ -2782,7 +2782,7 @@
       "marca": "Sony",
       "nombre": "Sony PS3 Cable USB",
       "especificacion": "Cable de carga rápida para joystick PS3.",
-      "precio": 0,
+      "precio": 5000,
       "imagen": "images/productos/cab-sony-ps3-usb.webp",
       "palabrasClave": [
         "cable",
@@ -2845,7 +2845,7 @@
       "marca": "Mobile",
       "nombre": "Mobile USB 3.1A USB-C",
       "especificacion": "1.2 m / 2 m para Android / USB-C.",
-      "precio": 12000,
+      "precio": 9500,
       "imagen": "images/productos/cab-mobile-usb-usbc.webp",
       "palabrasClave": [
         "cable",
@@ -2866,7 +2866,7 @@
       "marca": "Mobile",
       "nombre": "Mobile Tipo-C a Lightning 3.1A",
       "especificacion": "1.2 m para carga rápida iPhone.",
-      "precio": 0,
+      "precio": 11000,
       "imagen": "images/productos/cab-mobile-usbc-lightning.webp",
       "palabrasClave": [
         "cable",
@@ -2955,7 +2955,7 @@
       "marca": "LED Neon",
       "nombre": "LED Neon Rope Light RGB 5V",
       "especificacion": "Tira LED neón flexible RGB controlable.",
-      "precio": 0,
+      "precio": 39000,
       "imagen": "images/productos/acc-led-neon-rope-rgb.webp",
       "palabrasClave": [
         "led",
@@ -2984,7 +2984,7 @@
       ],
       "nombre": "Control Remoto LCD-132",
       "especificacion": "Compatible con: EOLITE, HITECH",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-132.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3012,7 +3012,7 @@
       ],
       "nombre": "Control Remoto LCD-133",
       "especificacion": "Compatible con: JWIN",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-133.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3041,7 +3041,7 @@
       ],
       "nombre": "Control Remoto LCD-401",
       "especificacion": "Compatible con: AOC, ASAHI, HYUNDAI",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-401.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3071,7 +3071,7 @@
       ],
       "nombre": "Control Remoto LCD-402",
       "especificacion": "Compatible con: BAK, VIEWSONIC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-402.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3100,7 +3100,7 @@
       ],
       "nombre": "Control Remoto LCD-403",
       "especificacion": "Compatible con: RCA, TCL",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-403.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3128,7 +3128,7 @@
       ],
       "nombre": "Control Remoto LCD-404",
       "especificacion": "Compatible con: LG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-404.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3155,7 +3155,7 @@
       ],
       "nombre": "Control Remoto LCD-405",
       "especificacion": "Compatible con: PANASONIC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-405.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3182,7 +3182,7 @@
       ],
       "nombre": "Control Remoto LCD-406",
       "especificacion": "Compatible con: PHILIPS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-406.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3209,7 +3209,7 @@
       ],
       "nombre": "Control Remoto LCD-407",
       "especificacion": "Compatible con: SAMSUNG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-407.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3239,7 +3239,7 @@
       ],
       "nombre": "Control Remoto LCD-408",
       "especificacion": "Compatible con: NOBLEX, PHILCO, SANSEI, SANYO",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-408.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3269,7 +3269,7 @@
       ],
       "nombre": "Control Remoto LCD-409",
       "especificacion": "Compatible con: HITACHI",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-409.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3296,7 +3296,7 @@
       ],
       "nombre": "Control Remoto LCD-410",
       "especificacion": "Compatible con: SONY",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-410.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3323,7 +3323,7 @@
       ],
       "nombre": "Control Remoto LCD-411",
       "especificacion": "Compatible con: PHILIPS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-411.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3350,7 +3350,7 @@
       ],
       "nombre": "Control Remoto LCD-412",
       "especificacion": "Compatible con: LG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-412.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3377,7 +3377,7 @@
       ],
       "nombre": "Control Remoto LCD-415",
       "especificacion": "Compatible con: LG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-415.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3405,7 +3405,7 @@
       ],
       "nombre": "Control Remoto LCD-416",
       "especificacion": "Compatible con: RCA, TCL",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-416.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3434,7 +3434,7 @@
       ],
       "nombre": "Control Remoto LCD-417",
       "especificacion": "Compatible con: DAENYX, DAYTEK",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-417.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3462,7 +3462,7 @@
       ],
       "nombre": "Control Remoto LCD-418",
       "especificacion": "Compatible con: PHILIPS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-418.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3496,7 +3496,7 @@
       ],
       "nombre": "Control Remoto LCD-419",
       "especificacion": "Compatible con: BGH, BLUESTAR, HISENSE, HYUNDAI, NOBLEX, PANAVOX, TECHWOOD, TELEFUNKEN",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-419.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3537,7 +3537,7 @@
       ],
       "nombre": "Control Remoto LCD-420",
       "especificacion": "Compatible con: BGH, BLUESTAR, KEN BROWN, NEVIR, PANAVOX, SANSEI, TCL, TELEFUNKEN",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-420.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3573,7 +3573,7 @@
       ],
       "nombre": "Control Remoto LCD-421",
       "especificacion": "Compatible con: NOBLEX, PHILCO, SANYO",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-421.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3602,7 +3602,7 @@
       ],
       "nombre": "Control Remoto LCD-422",
       "especificacion": "Compatible con: HITACHI",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-422.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3629,7 +3629,7 @@
       ],
       "nombre": "Control Remoto LCD-423",
       "especificacion": "Compatible con: LG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-423.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3661,7 +3661,7 @@
       ],
       "nombre": "Control Remoto LCD-424",
       "especificacion": "Compatible con: ILO, JVC, NOBLEX, PHILCO, SANSEI, SANYO",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-424.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3706,7 +3706,7 @@
       ],
       "nombre": "Control Remoto LCD-425",
       "especificacion": "Compatible con: ADMIRAL, BGH, BLUESTAR, FISHER, GRUNDIG, ILO, NOBLEX, PANAVOX, PHILCO, RECCO, SANSEI, SANYO, TCL, TELEFUNKEN",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-425.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3746,7 +3746,7 @@
       ],
       "nombre": "Control Remoto LCD-426",
       "especificacion": "Compatible con: JVC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-426.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3773,7 +3773,7 @@
       ],
       "nombre": "Control Remoto LCD-427",
       "especificacion": "Compatible con: CORADIR",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-427.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3800,7 +3800,7 @@
       ],
       "nombre": "Control Remoto LCD-428",
       "especificacion": "Compatible con: LG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-428.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3828,7 +3828,7 @@
       ],
       "nombre": "Control Remoto LCD-429",
       "especificacion": "Compatible con: RCA, TCL",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-429.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3856,7 +3856,7 @@
       ],
       "nombre": "Control Remoto LCD-430",
       "especificacion": "Compatible con: PHILIPS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-430.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3883,7 +3883,7 @@
       ],
       "nombre": "Control Remoto LCD-431",
       "especificacion": "Compatible con: HITACHI",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-431.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3912,7 +3912,7 @@
       ],
       "nombre": "Control Remoto LCD-432",
       "especificacion": "Compatible con: TCL, RCA, GRUNDIG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-432.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3941,7 +3941,7 @@
       ],
       "nombre": "Control Remoto LCD-433",
       "especificacion": "Compatible con: PHILIPS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-433.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3968,7 +3968,7 @@
       ],
       "nombre": "Control Remoto LCD-434",
       "especificacion": "Compatible con: SONY",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-434.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -3999,7 +3999,7 @@
       ],
       "nombre": "Control Remoto LCD-435",
       "especificacion": "Compatible con: PHILCO, SANYO, NOBLEX, SANSEI, JVC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-435.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4040,7 +4040,7 @@
       ],
       "nombre": "Control Remoto LCD-436",
       "especificacion": "Compatible con: FAMA, HYUNDAI, ILO, IRT, KONKA, MASTER G, NAPOLI, NORDMENDE, RCA, TOKYO, TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-436.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4077,7 +4077,7 @@
       ],
       "nombre": "Control Remoto LCD-437",
       "especificacion": "Compatible con: LG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-437.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4104,7 +4104,7 @@
       ],
       "nombre": "Control Remoto LCD-438",
       "especificacion": "Compatible con: PANASONIC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-438.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4136,7 +4136,7 @@
       ],
       "nombre": "Control Remoto LCD-439",
       "especificacion": "Compatible con: CHALLENGER, PHILCO, PUNKTAL, RECCO, RCA, TCL",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-439.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4176,7 +4176,7 @@
       ],
       "nombre": "Control Remoto LCD-440",
       "especificacion": "Compatible con: BGH, HITACHI, JVC, SONEVIEW, NOBLEX, PHILCO, SANSEI, SANYO, TELEFUNKEN",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-440.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4212,7 +4212,7 @@
       ],
       "nombre": "Control Remoto LCD-441",
       "especificacion": "Compatible con: ADMIRAL, SERIE DORADA",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-441.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4245,7 +4245,7 @@
       ],
       "nombre": "Control Remoto LCD-442",
       "especificacion": "Compatible con: ADMIRAL, KALLEY, KEN BROWN, SERIE DORADA, TIMEX, TONOMAC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-442.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4277,7 +4277,7 @@
       ],
       "nombre": "Control Remoto LCD-443",
       "especificacion": "Compatible con: SAMSUNG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-443.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4304,7 +4304,7 @@
       ],
       "nombre": "Control Remoto LCD-444",
       "especificacion": "Compatible con: PANASONIC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-444.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4337,7 +4337,7 @@
       ],
       "nombre": "Control Remoto LCD-445",
       "especificacion": "Compatible con: BGH, ILO, JVC, NOBLEX, PHILCO, SANSEI, SANYO",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-445.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4379,7 +4379,7 @@
       ],
       "nombre": "Control Remoto LCD-446",
       "especificacion": "Compatible con: BGH, BLUESTAR, HISENSE, ILO, JVC, NOBLEX, PHILCO, SANSEI, SANYO, TELEFUNKEN",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-446.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4420,7 +4420,7 @@
       ],
       "nombre": "Control Remoto LCD-447",
       "especificacion": "Compatible con: BGH, HISENSE, NOBLEX, PHILCO, SANYO, TELEFUNKEN",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-447.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4453,7 +4453,7 @@
       ],
       "nombre": "Control Remoto LCD-448",
       "especificacion": "Compatible con: RCA, TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-448.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4481,7 +4481,7 @@
       ],
       "nombre": "Control Remoto LCD-448TH",
       "especificacion": "Compatible con: TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-448TH.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4513,7 +4513,7 @@
       ],
       "nombre": "Control Remoto LCD-449",
       "especificacion": "Compatible con: ADMIRAL, DAEWOO, DEWO, KEN BROWN, SUZUKI, TONOMAC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-449.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4551,7 +4551,7 @@
       ],
       "nombre": "Control Remoto LCD-450",
       "especificacion": "Compatible con: ADMIRAL, CORADIR, EXPLOSOUND, KEN BROWN, NEX, SERIE DORADA, TONOMAC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-450.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4584,7 +4584,7 @@
       ],
       "nombre": "Control Remoto LCD-451",
       "especificacion": "Compatible con: SAMSUNG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-451.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4623,7 +4623,7 @@
       ],
       "nombre": "Control Remoto LCD-452",
       "especificacion": "Compatible con: BGH, HISENSE, HITACHI, ILO, JVC, NOBLEX, PANAVOX, PHILCO, PIONEER, RCA, SANSEI, SANYO, TELEFUNKEN",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-452.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4666,7 +4666,7 @@
       ],
       "nombre": "Control Remoto LCD-453",
       "especificacion": "Compatible con: JAMES, PHILCO, RCA, TCL, TELEFUNKEN",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-453.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4705,7 +4705,7 @@
       ],
       "nombre": "Control Remoto LCD-454",
       "especificacion": "Compatible con: ERISSON, GOLDSTAR, JAMES, LIBERTON, PHILCO, RCA, RSG, TCL, TELEFUNKEN",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-454.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4744,7 +4744,7 @@
       ],
       "nombre": "Control Remoto LCD-455",
       "especificacion": "Compatible con: ADMIRAL, AUDINAC, DAEWOO, SUZUKI, TONOMAC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-455.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4780,7 +4780,7 @@
       ],
       "nombre": "Control Remoto LCD-456",
       "especificacion": "Compatible con: JAMES, KIOTO, RCA, RECCO, TCL, TELEFUNKEN",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-456.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4815,7 +4815,7 @@
       ],
       "nombre": "Control Remoto LCD-457",
       "especificacion": "Compatible con: RCA, RECCO, TCL, TELEFUNKEN",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-457.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4845,7 +4845,7 @@
       ],
       "nombre": "Control Remoto LCD-458",
       "especificacion": "Compatible con: SAMSUNG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-458.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4879,7 +4879,7 @@
       ],
       "nombre": "Control Remoto LCD-459",
       "especificacion": "Compatible con: ADMIRAL, AUDINAC, NEX, SERIE DORADA, SUZUKI, TCL, TELEFUNKEN, TONOMAC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-459.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4920,7 +4920,7 @@
       ],
       "nombre": "Control Remoto LCD-460",
       "especificacion": "Compatible con: ADMIRAL, AUDINAC, HITACHI, MASTER-G, PRESTIGE, SANYO, SUZUKI, TONOMAC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-460.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4954,7 +4954,7 @@
       ],
       "nombre": "Control Remoto LCD-461",
       "especificacion": "Compatible con: SAMSUNG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-461.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -4981,7 +4981,7 @@
       ],
       "nombre": "Control Remoto LCD-462",
       "especificacion": "Compatible con: SAMSUNG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-462.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5008,7 +5008,7 @@
       ],
       "nombre": "Control Remoto LCD-463",
       "especificacion": "Compatible con: LG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-463.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5036,7 +5036,7 @@
       ],
       "nombre": "Control Remoto LCD-464",
       "especificacion": "Compatible con: KEN BROWN, TONOMAC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-464.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5066,7 +5066,7 @@
       ],
       "nombre": "Control Remoto LCD-465",
       "especificacion": "Compatible con: ILO, NEX, TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-465.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5098,7 +5098,7 @@
       ],
       "nombre": "Control Remoto LCD-466",
       "especificacion": "Compatible con: BAK, NORTH TECH, MIRAY, SERIE DORADA",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-466.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5132,7 +5132,7 @@
       ],
       "nombre": "Control Remoto LCD-467",
       "especificacion": "Compatible con: HITACHI, NOBLEX, PHILCO, PIONEER, SANYO",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-467.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5165,7 +5165,7 @@
       ],
       "nombre": "Control Remoto LCD-467JV",
       "especificacion": "Compatible con: HITACHI, JVC, NOBLEX",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-467JV.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5194,7 +5194,7 @@
       ],
       "nombre": "Control Remoto LCD-468",
       "especificacion": "Compatible con: ADMIRAL",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-468.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5228,7 +5228,7 @@
       ],
       "nombre": "Control Remoto LCD-469",
       "especificacion": "Compatible con: ILO, NEX, PALSONIC, PARKER, PRIMA, SANYO, TOP HOUSE, XIAHUA",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-469.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5275,7 +5275,7 @@
       ],
       "nombre": "Control Remoto LCD-470",
       "especificacion": "Compatible con: AUDINAC, BGH, DAEWOO, DEWO, JAMES, MASTER-G, MIRAY, NEX, PANAVOX, RCA, RECCO, TCL, TELEFUNKEN, THOMPSON",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-470.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5317,7 +5317,7 @@
       ],
       "nombre": "Control Remoto LCD-471",
       "especificacion": "Compatible con: HITACHI, JVC, PIONEER",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-471.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5351,7 +5351,7 @@
       ],
       "nombre": "Control Remoto LCD-472",
       "especificacion": "Compatible con: AOC, JAMES, KTC, MASTER-G, MOX, WINS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-472.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5384,7 +5384,7 @@
       ],
       "nombre": "Control Remoto LCD-473",
       "especificacion": "Compatible con: GRUNDIG, ILO",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-473.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5415,7 +5415,7 @@
       ],
       "nombre": "Control Remoto LCD-474",
       "especificacion": "Compatible con: HITACHI, RCA, SKYWORTH, TELEFUNKEN",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-474.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5455,7 +5455,7 @@
       ],
       "nombre": "Control Remoto LCD-475",
       "especificacion": "Compatible con: DAEWOO, HITACHI, HYUNDAI, JVC, NEX, NOBLEX, PHILCO, PIONEER, RCA, SANYO, TCL",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-475.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5492,7 +5492,7 @@
       ],
       "nombre": "Control Remoto LCD-476",
       "especificacion": "Compatible con: PHILIPS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-476.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5519,7 +5519,7 @@
       ],
       "nombre": "Control Remoto LCD-477",
       "especificacion": "Compatible con: LG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-477.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5546,7 +5546,7 @@
       ],
       "nombre": "Control Remoto LCD-478",
       "especificacion": "Compatible con: SONY",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-478.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5576,7 +5576,7 @@
       ],
       "nombre": "Control Remoto LCD-479",
       "especificacion": "Compatible con: ADMIRAL, KEN BROWN, MOX, TONOMAC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-479.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5610,7 +5610,7 @@
       ],
       "nombre": "Control Remoto LCD-480",
       "especificacion": "Compatible con: HOGARNET, JVC, KANJI, MTEK, PANORAMIC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-480.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5641,7 +5641,7 @@
       ],
       "nombre": "Control Remoto LCD-481",
       "especificacion": "Compatible con: LG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-481.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5668,7 +5668,7 @@
       ],
       "nombre": "Control Remoto LCD-482",
       "especificacion": "Compatible con: TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-482.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5702,7 +5702,7 @@
       ],
       "nombre": "Control Remoto LCD-483",
       "especificacion": "Compatible con: ADMIRAL, HYUNDAI, KONKA, MTEK, PHILCO, RCA, TCL, TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-483.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5743,7 +5743,7 @@
       ],
       "nombre": "Control Remoto LCD-484",
       "especificacion": "Compatible con: AOC, AURORA, ILO, LARK, MASTER-G, MASTI, SANKEY, WINS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-484.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5782,7 +5782,7 @@
       ],
       "nombre": "Control Remoto LCD-485",
       "especificacion": "Compatible con: ADMIRAL, DAEWOO, HYUNDAI, JAMES, NEX, TCL",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-485.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5825,7 +5825,7 @@
       ],
       "nombre": "Control Remoto LCD-486",
       "especificacion": "Compatible con: ADMIRAL, HITACHI, ILO, JVC, MASTER-G, NOBLEX, PHILCO, SANSEI, SANYO, SKYWORTH, TOSHIBA, VIZZION",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-486.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5863,7 +5863,7 @@
       ],
       "nombre": "Control Remoto LCD-487",
       "especificacion": "Compatible con: ADMIRAL",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-487.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5890,7 +5890,7 @@
       ],
       "nombre": "Control Remoto LCD-488",
       "especificacion": "Compatible con: RCA",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-488.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5917,7 +5917,7 @@
       ],
       "nombre": "Control Remoto LCD-489",
       "especificacion": "Compatible con: NEX",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-489.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5944,7 +5944,7 @@
       ],
       "nombre": "Control Remoto LCD-490",
       "especificacion": "Compatible con: PHILIPS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-490.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5971,7 +5971,7 @@
       ],
       "nombre": "Control Remoto LCD-491",
       "especificacion": "Compatible con: PHILIPS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-491.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -5998,7 +5998,7 @@
       ],
       "nombre": "Control Remoto LCD-492",
       "especificacion": "Compatible con: TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-492.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6027,7 +6027,7 @@
       ],
       "nombre": "Control Remoto LCD-493",
       "especificacion": "Compatible con: NORTH TECH, QUALITA, TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-493.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6057,7 +6057,7 @@
       ],
       "nombre": "Control Remoto LCD-494",
       "especificacion": "Compatible con: ILO, PHILCO",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-494.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6090,7 +6090,7 @@
       ],
       "nombre": "Control Remoto LCD-495",
       "especificacion": "Compatible con: BGH, DAEWOO, HITACHI, HYUNDAI, JAMES, TCL",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-495.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6122,7 +6122,7 @@
       ],
       "nombre": "Control Remoto LCD-496",
       "especificacion": "Compatible con: PHILIPS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-496.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6151,7 +6151,7 @@
       ],
       "nombre": "Control Remoto LCD-497",
       "especificacion": "Compatible con: IRT, NAPOLI, TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-497.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6182,7 +6182,7 @@
       ],
       "nombre": "Control Remoto LCD-498",
       "especificacion": "Compatible con: ADMIRAL, RCA, TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-498.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6211,7 +6211,7 @@
       ],
       "nombre": "Control Remoto LCD-498TH",
       "especificacion": "Compatible con: TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-498TH.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6239,7 +6239,7 @@
       ],
       "nombre": "Control Remoto LCD-498TH2",
       "especificacion": "Compatible con: ADMIRAL, TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-498TH2.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6268,7 +6268,7 @@
       ],
       "nombre": "Control Remoto LCD-499",
       "especificacion": "Compatible con: KIA ELECTRO, TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-499.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6310,7 +6310,7 @@
       ],
       "nombre": "Control Remoto LCD-500",
       "especificacion": "Compatible con: ADMIRAL, BGH, HISENSE, ILO, JVC, NOBLEX, ONN, PHILCO, PIONEER, RIVERA, SANSEI, SANYO, TONOMAC, TOP HOUSE, VU",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-500.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6358,7 +6358,7 @@
       ],
       "nombre": "Control Remoto LCD-501",
       "especificacion": "Compatible con: BGH, HISENSE, HYUNDAI, ILO, JVC, NOBLEX, SANSEI, SANYO",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-501.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6400,7 +6400,7 @@
       ],
       "nombre": "Control Remoto LCD-502",
       "especificacion": "Compatible con: BGH, HISENSE, ILO, JVC, NOBLEX, PHILCO, SANSEI, SANYO, TELEFUNKEN",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-502.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6435,7 +6435,7 @@
       ],
       "nombre": "Control Remoto LCD-503",
       "especificacion": "Compatible con: SONY",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-503.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6472,7 +6472,7 @@
       ],
       "nombre": "Control Remoto LCD-504",
       "especificacion": "Compatible con: DAEWOO, HITACHI, HYUNDAI, JAMES, KILAND, MASTER-G, NEX, PHILCO, RCA, RECCO, TCL",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-504.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6510,7 +6510,7 @@
       ],
       "nombre": "Control Remoto LCD-505",
       "especificacion": "Compatible con: JVC, TALENT",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-505.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6552,7 +6552,7 @@
       ],
       "nombre": "Control Remoto LCD-506",
       "especificacion": "Compatible con: AIWA, DAEWOO, HITACHI, HYUNDAI, JVC, KEN BROWN, KIOTO, MASTER-G, NOBLEX, PHILCO, PREMIER, RCA, SANYO, TOKYO, TONOMAC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-506.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6594,7 +6594,7 @@
       ],
       "nombre": "Control Remoto LCD-507",
       "especificacion": "Compatible con: BGH, GRUNDIG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-507.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6622,7 +6622,7 @@
       ],
       "nombre": "Control Remoto LCD-508",
       "especificacion": "Compatible con: AOC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-508.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6649,7 +6649,7 @@
       ],
       "nombre": "Control Remoto LCD-509",
       "especificacion": "Compatible con: PHILIPS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-509.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6676,7 +6676,7 @@
       ],
       "nombre": "Control Remoto LCD-510",
       "especificacion": "Compatible con: LG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-510.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6703,7 +6703,7 @@
       ],
       "nombre": "Control Remoto LCD-511",
       "especificacion": "Compatible con: AOC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-511.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6730,7 +6730,7 @@
       ],
       "nombre": "Control Remoto LCD-512",
       "especificacion": "Compatible con: LG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-512.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6758,7 +6758,7 @@
       ],
       "nombre": "Control Remoto LCD-513",
       "especificacion": "Compatible con: RANSER, TCL",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-513.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6786,7 +6786,7 @@
       ],
       "nombre": "Control Remoto LCD-514",
       "especificacion": "Compatible con: LG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-514.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6813,7 +6813,7 @@
       ],
       "nombre": "Control Remoto LCD-515",
       "especificacion": "Compatible con: HISENSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-515.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6840,7 +6840,7 @@
       ],
       "nombre": "Control Remoto LCD-516",
       "especificacion": "Compatible con: LG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-516.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6870,7 +6870,7 @@
       ],
       "nombre": "Control Remoto LCD-517",
       "especificacion": "Compatible con: HITACHI, JAMES, RCA, TCL",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-517.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6903,7 +6903,7 @@
       ],
       "nombre": "Control Remoto LCD-518",
       "especificacion": "Compatible con: JAMES, KEN BROWN, MASTER-G, RCA",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-518.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6933,7 +6933,7 @@
       ],
       "nombre": "Control Remoto LCD-519",
       "especificacion": "Compatible con: JVC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-519.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6960,7 +6960,7 @@
       ],
       "nombre": "Control Remoto LCD-520",
       "especificacion": "Compatible con: SAMSUNG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-520.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -6991,7 +6991,7 @@
       ],
       "nombre": "Control Remoto LCD-521",
       "especificacion": "Compatible con: HYUNDAI, ILO, MIDAS, MINISONIC, NEX",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-521.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7026,7 +7026,7 @@
       ],
       "nombre": "Control Remoto LCD-522",
       "especificacion": "Compatible con: GOLDSTAR, SANSEI, SANYO, SHARP, TEDGE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-522.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7057,7 +7057,7 @@
       ],
       "nombre": "Control Remoto LCD-523",
       "especificacion": "Compatible con: AOC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-523.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7084,7 +7084,7 @@
       ],
       "nombre": "Control Remoto LCD-524",
       "especificacion": "Compatible con: TOSHIBA",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-524.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7111,7 +7111,7 @@
       ],
       "nombre": "Control Remoto LCD-525",
       "especificacion": "Compatible con: LG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-525.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7140,7 +7140,7 @@
       ],
       "nombre": "Control Remoto LCD-526",
       "especificacion": "Compatible con: NOBLEX, PHILCO, SANYO",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-526.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7170,7 +7170,7 @@
       ],
       "nombre": "Control Remoto LCD-527",
       "especificacion": "Compatible con: NOBLEX, PHILCO",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-527.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7198,7 +7198,7 @@
       ],
       "nombre": "Control Remoto LCD-528",
       "especificacion": "Compatible con: AOC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-528.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7229,7 +7229,7 @@
       ],
       "nombre": "Control Remoto LCD-529",
       "especificacion": "Compatible con: CANDY, JVC, NEX, PHILCO, SANYO",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-529.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7260,7 +7260,7 @@
       ],
       "nombre": "Control Remoto LCD-530",
       "especificacion": "Compatible con: ONN",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-530.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7297,7 +7297,7 @@
       ],
       "nombre": "Control Remoto LCD-531",
       "especificacion": "Compatible con: AUDINAC, BLUMENT, COOP, CR, CROWN MUSTANG, DALTON, KANJI, QUANTIC, TONOMAC, VIEWSONIC, WINS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-531.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7336,7 +7336,7 @@
       ],
       "nombre": "Control Remoto LCD-532",
       "especificacion": "Compatible con: HITACHI, RCA, TCL",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-532.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7375,7 +7375,7 @@
       ],
       "nombre": "Control Remoto LCD-533",
       "especificacion": "Compatible con: ADMIRAL, GOLDSTAR, KEN BROWN, NOBLEX, PHILCO, QUANTIC, RCA, SANSEI, SANYO, TALENT, VIZZION",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-533.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7413,7 +7413,7 @@
       ],
       "nombre": "Control Remoto LCD-534",
       "especificacion": "Compatible con: RCA, TCL",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-534.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7441,7 +7441,7 @@
       ],
       "nombre": "Control Remoto LCD-535",
       "especificacion": "Compatible con: MASTER-G",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-535.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7468,7 +7468,7 @@
       ],
       "nombre": "Control Remoto LCD-536",
       "especificacion": "Compatible con: GRUNDIG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-536.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7495,7 +7495,7 @@
       ],
       "nombre": "Control Remoto LCD-537",
       "especificacion": "Compatible con: TOSHIBA",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-537.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7529,7 +7529,7 @@
       ],
       "nombre": "Control Remoto LCD-538",
       "especificacion": "Compatible con: AIWA, BRITANIA, DAEWOO, HYUNDAI, ONN, PHILCO, RCA, SANYO",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-538.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7564,7 +7564,7 @@
       ],
       "nombre": "Control Remoto LCD-539",
       "especificacion": "Compatible con: THS, TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-539.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7592,7 +7592,7 @@
       ],
       "nombre": "Control Remoto LCD-540",
       "especificacion": "Compatible con: PHILIPS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-540.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7619,7 +7619,7 @@
       ],
       "nombre": "Control Remoto LCD-541",
       "especificacion": "Compatible con: OYILITY",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-541.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7649,7 +7649,7 @@
       ],
       "nombre": "Control Remoto LCD-542",
       "especificacion": "Compatible con: DIPLOMATIC, ITT, MAST, OLYMPIC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-542.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7682,7 +7682,7 @@
       ],
       "nombre": "Control Remoto LCD-543",
       "especificacion": "Compatible con: JVC, KANJI, MIDAS, OYILITY",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-543.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7713,7 +7713,7 @@
       ],
       "nombre": "Control Remoto LCD-544",
       "especificacion": "Compatible con: THS, TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-544.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7752,7 +7752,7 @@
       ],
       "nombre": "Control Remoto LCD-545",
       "especificacion": "Compatible con: BGH, DATSUN, HYUNDAI, IRT, KODAK, ONN, PRIMA, RCA, SMARTLIFE, TELEFUNKEN, TOP HOUSE, VIEWSONIC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-545.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7791,7 +7791,7 @@
       ],
       "nombre": "Control Remoto LCD-546",
       "especificacion": "Compatible con: AOC, AURORA",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-546.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7821,7 +7821,7 @@
       ],
       "nombre": "Control Remoto LCD-547",
       "especificacion": "Compatible con: BIXLER, GOLDSTAR, ZENITH",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-547.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7856,7 +7856,7 @@
       ],
       "nombre": "Control Remoto LCD-548",
       "especificacion": "Compatible con: AMERICAN, HYUNDAI, JVC, MASTER-G, NOBLEX, PHILCO, SANYO",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-548.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7893,7 +7893,7 @@
       ],
       "nombre": "Control Remoto LCD-549",
       "especificacion": "Compatible con: BIXLER, GOLDSTAR, PANORAMIC, RDH, ZENITH",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-549.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7929,7 +7929,7 @@
       ],
       "nombre": "Control Remoto LCD-550",
       "especificacion": "Compatible con: MINISONIC, PANORAMIC, PHP, RDH, STEEL HOME, W.E.",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-550.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7961,7 +7961,7 @@
       ],
       "nombre": "Control Remoto LCD-551",
       "especificacion": "Compatible con: SAMSUNG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-551.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -7988,7 +7988,7 @@
       ],
       "nombre": "Control Remoto LCD-552",
       "especificacion": "Compatible con: SKYWORTH",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-552.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -8017,7 +8017,7 @@
       ],
       "nombre": "Control Remoto LCD-553",
       "especificacion": "Compatible con: NOBLEX, PHILCO, SANSEI",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-553.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -8048,7 +8048,7 @@
       ],
       "nombre": "Control Remoto LCD-553P",
       "especificacion": "Compatible con: NOBLEX, PHILCO, SANSEI",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-553P.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -8078,7 +8078,7 @@
       ],
       "nombre": "Control Remoto LCD-554",
       "especificacion": "Compatible con: RCA, TCL",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-554.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -8106,7 +8106,7 @@
       ],
       "nombre": "Control Remoto LCD-557",
       "especificacion": "Compatible con: SONY",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-557.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -8134,7 +8134,7 @@
       ],
       "nombre": "Control Remoto LCD-558",
       "especificacion": "Compatible con: JVC, SKYWORTH",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-558.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -8162,7 +8162,7 @@
       ],
       "nombre": "Control Remoto LCD-559",
       "especificacion": "Compatible con: THS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-559.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -8193,7 +8193,7 @@
       ],
       "nombre": "Control Remoto LCD-560",
       "especificacion": "Compatible con: ADMIRAL, HITACHI, KANJI, RCA, TCL",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-560.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -8267,7 +8267,7 @@
       ],
       "nombre": "Control Remoto LCD-561",
       "especificacion": "Compatible con: AUDINAC, BLUMET, COOP, CROWN MUSTANG, DALTON, KANJI, QUANTIC, VIEWSONIC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-561.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -8303,7 +8303,7 @@
       ],
       "nombre": "Control Remoto LCD-562",
       "especificacion": "Compatible con: CROWN MUSTANG, KANJI, OYILITY",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-562.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -8335,7 +8335,7 @@
       ],
       "nombre": "Control Remoto LCD-563",
       "especificacion": "Compatible con: CMB, JAM, OYILITY, WESTPOINT",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-563.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -8371,7 +8371,7 @@
       ],
       "nombre": "Control Remoto LCD-564",
       "especificacion": "Compatible con: EMEZETA, MINISONIC, PANORAMIC, PHP, STEEL HOME, W.E., WINS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-564.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -8406,7 +8406,7 @@
       ],
       "nombre": "Control Remoto LCD-565",
       "especificacion": "Compatible con: EMEZETA, KANJI, OYILITY",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-565.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -8439,7 +8439,7 @@
       ],
       "nombre": "Control Remoto LCD-566",
       "especificacion": "Compatible con: AIWA, AUDISAT, BIXLER, CMB, OYILITY",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-566.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -8472,7 +8472,7 @@
       ],
       "nombre": "Control Remoto LCD-567",
       "especificacion": "Compatible con: CMB, JVC, KANJI",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-567.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -8506,7 +8506,7 @@
       ],
       "nombre": "Control Remoto LCD-568",
       "especificacion": "Compatible con: BLUMENT, EMEZETA, MINISONIC, PANORAMIC, STEEL HOME, WESTERN ELECTRIC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-568.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -8539,7 +8539,7 @@
       ],
       "nombre": "Control Remoto LCD-569",
       "especificacion": "Compatible con: THS, TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-569.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -8576,7 +8576,7 @@
       ],
       "nombre": "Control Remoto LCD-570",
       "especificacion": "Compatible con: AIWA, DIPLOMATIC, HOGARNET, ITT, JAM, NET RUNNER, PANORAMIC, RDI, SMART BEE, SPICA",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-570.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -8612,7 +8612,7 @@
       ],
       "nombre": "Control Remoto LCD-571",
       "especificacion": "Compatible con: SAMSUNG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-571.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -8645,7 +8645,7 @@
       ],
       "nombre": "Control Remoto LCD-572",
       "especificacion": "Compatible con: CROWN MUSTANG, HYUNDAI, KANJI, KODAK, MICROSONIC, NÓMADE, OYILITY",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-572.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -8691,7 +8691,7 @@
       ],
       "nombre": "Control Remoto LCD-573",
       "especificacion": "Compatible con: ADMIRAL, BGH, GOLDSTAR, HISENSE, ILO, JVC, NOBLEX, PHILCO, PIONEER, SANSEI, SANYO, TEDGE, THS, TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-573.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -8731,7 +8731,7 @@
       ],
       "nombre": "Control Remoto LCD-574",
       "especificacion": "Compatible con: AOC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-574.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -8764,7 +8764,7 @@
       ],
       "nombre": "Control Remoto LCD-575",
       "especificacion": "Compatible con: ADMIRAL, COOCAA, MOTOROLA, NOBLEX, SKYWORTH, SMARTLIFE, TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-575.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -8845,7 +8845,7 @@
       ],
       "nombre": "Control Remoto LCD-576",
       "especificacion": "Compatible con: BGH, DATSUN, HISENSE, IRT, KODAK, ORIZON, SMARTLIFE, TELEFUNKEN, TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-576.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -8886,7 +8886,7 @@
       ],
       "nombre": "Control Remoto LCD-577",
       "especificacion": "Compatible con: ADMIRAL, CROWN MUSTANG, JAMES, KEN BROWN, MASTER-G, NOBLEX, SMARTLIFE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-577.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -8923,7 +8923,7 @@
       ],
       "nombre": "Control Remoto LCD-578",
       "especificacion": "Compatible con: CROWN MUSTANG, HYUNDAI, KANJI, MICROSONIC, OYILITY",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-578.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -8958,7 +8958,7 @@
       ],
       "nombre": "Control Remoto LCD-579",
       "especificacion": "Compatible con: CMB, JVC, KANJI, OYILITY, TOKYO",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-579.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -8992,7 +8992,7 @@
       ],
       "nombre": "Control Remoto LCD-580",
       "especificacion": "Compatible con: CROWN MUSTANG, KANJI, MICROSONIC, OYILITY",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-580.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -9031,7 +9031,7 @@
       ],
       "nombre": "Control Remoto LCD-581",
       "especificacion": "Compatible con: ENOVA, HORION, IQUAL, KIOTO, KTC, ONN, ORIZON, SMARTLIFE, TOP DIGITAL, VIZZION",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-581.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -9070,7 +9070,7 @@
       ],
       "nombre": "Control Remoto LCD-582",
       "especificacion": "Compatible con: AIWA, ONN, PHILCO, RCA",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-582.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -9102,7 +9102,7 @@
       ],
       "nombre": "Control Remoto LCD-583",
       "especificacion": "Compatible con: AUDISAT, HYE, VIEWSONIC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-583.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -9139,7 +9139,7 @@
       ],
       "nombre": "Control Remoto LCD-584",
       "especificacion": "Compatible con: CAIXUN, CROWN MUSTANG, DINAX, EXCLUSIVE, HAIER, KANJI, KODAK, MASTER-G, WINS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-584.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -9183,7 +9183,7 @@
       ],
       "nombre": "Control Remoto LCD-584B",
       "especificacion": "Compatible con: CAIXUN, CROWN MUSTANG, DINAX, KANJI, KODAK, MASTER-G, MOTOROLA, PANORAMIC, SKYWORTH, TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-584B.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -9224,7 +9224,7 @@
       ],
       "nombre": "Control Remoto LCD-585",
       "especificacion": "Compatible con: ADMIRAL, MOTOROLA, NOBLEX, SKYWORTH, SMARTLIFE, TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-585.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -9256,7 +9256,7 @@
       ],
       "nombre": "Control Remoto LCD-586",
       "especificacion": "Compatible con: SAMSUNG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-586.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -9313,7 +9313,7 @@
       ],
       "nombre": "Control Remoto LCD-587",
       "especificacion": "Compatible con: HYUNDAI, KAELLY, TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-587.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -9342,7 +9342,7 @@
       ],
       "nombre": "Control Remoto LCD-588",
       "especificacion": "Compatible con: LG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-588.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -9369,7 +9369,7 @@
       ],
       "nombre": "Control Remoto LCD-589",
       "especificacion": "Compatible con: SAMSUNG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-589.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -9396,7 +9396,7 @@
       ],
       "nombre": "Control Remoto LCD-590",
       "especificacion": "Compatible con: SAMSUNG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-590.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -9423,7 +9423,7 @@
       ],
       "nombre": "Control Remoto LCD-591",
       "especificacion": "Compatible con: PHILIPS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-591.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -9450,7 +9450,7 @@
       ],
       "nombre": "Control Remoto LCD-592",
       "especificacion": "Compatible con: LG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-592.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -9478,7 +9478,7 @@
       ],
       "nombre": "Control Remoto LCD-593",
       "especificacion": "Compatible con: JVC, SMARTLIFE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-593.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -9518,7 +9518,7 @@
       ],
       "nombre": "Control Remoto LCD-594",
       "especificacion": "Compatible con: ADMIRAL, ASHIMA, BGH, HISENSE, JVC, MASTER-G, NOBLEX, PHILCO, SANSEI, SANYO, TEDGE, TELEFUNKEN, TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-594.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -9566,7 +9566,7 @@
       ],
       "nombre": "Control Remoto LCD-595",
       "especificacion": "Compatible con: ASHIMA, BGH, HISENSE, HQS, JVC, NOBLEX, PHILCO, SANSEI, SANYO, TEDGE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-595.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -9609,7 +9609,7 @@
       ],
       "nombre": "Control Remoto LCD-596",
       "especificacion": "Compatible con: BGH, HISENSE, NOBLEX, PANAVOX, PHILCO, SANSEI, SANYO, TEDGE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-596.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -9643,7 +9643,7 @@
       ],
       "nombre": "Control Remoto LCD-597",
       "especificacion": "Compatible con: PHILIPS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-597.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -9679,7 +9679,7 @@
       ],
       "nombre": "Control Remoto LCD-598",
       "especificacion": "Compatible con: HYUNDAI, JVC, KIOTO, MASTER-G, NEX, PHILCO, QUASAR, RECCO, SOLNIK, TEDGE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-598.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -9763,7 +9763,7 @@
       ],
       "nombre": "Control Remoto LCD-599",
       "especificacion": "Compatible con: BGH, HISENSE, JVC, NOBLEX, SANYO, TEDGE, TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-599.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -9805,7 +9805,7 @@
       ],
       "nombre": "Control Remoto LCD-600",
       "especificacion": "Compatible con: AIWA, CHANGHONG, CHIC, HYUNDAI, JVC, NOBLEX, ONN, PHILCO, RCA, THS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-600.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -9887,7 +9887,7 @@
       ],
       "nombre": "Control Remoto LCD-611",
       "especificacion": "Compatible con: OYILITY",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-611.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -9914,7 +9914,7 @@
       ],
       "nombre": "Control Remoto LCD-612",
       "especificacion": "Compatible con: OYILITY",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-612.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -9944,7 +9944,7 @@
       ],
       "nombre": "Control Remoto LCD-613",
       "especificacion": "Compatible con: ADMIRAL, HITACHI, RCA, TCL",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-613.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -9977,7 +9977,7 @@
       ],
       "nombre": "Control Remoto LCD-614",
       "especificacion": "Compatible con: ADMIRAL, HITACHI, RCA, TCL",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-614.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -10044,7 +10044,7 @@
       ],
       "nombre": "Control Remoto LCD-614B",
       "especificacion": "Compatible con: ADMIRAL, HITACHI, RCA, TCL",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-614B.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -10078,7 +10078,7 @@
       ],
       "nombre": "Control Remoto LCD-615",
       "especificacion": "Compatible con: AIWA, NOBLEX, ONN, PHILCO, RCA",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-615.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -10109,7 +10109,7 @@
       ],
       "nombre": "Control Remoto LCD-616",
       "especificacion": "Compatible con: LG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-616.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -10165,7 +10165,7 @@
       ],
       "nombre": "Control Remoto LCD-617",
       "especificacion": "Compatible con: ENOVA, ETHEOS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-617.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -10197,7 +10197,7 @@
       ],
       "nombre": "Control Remoto LCD-618",
       "especificacion": "Compatible con: ETHEOS, HYUNDAI, QUANTIC, QUINT, TEDGE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-618.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -10231,7 +10231,7 @@
       ],
       "nombre": "Control Remoto LCD-618A",
       "especificacion": "Compatible con: HYUNDAI, QUANTIC, QUINT, TEDGE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-618A.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -10265,7 +10265,7 @@
       ],
       "nombre": "Control Remoto LCD-619",
       "especificacion": "Compatible con: CMB, SANKEY, SERIE DORADA, TOKYO, XION",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-619.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -10296,7 +10296,7 @@
       ],
       "nombre": "Control Remoto LCD-620",
       "especificacion": "Compatible con: PHILIPS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-620.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -10354,7 +10354,7 @@
       ],
       "nombre": "Control Remoto LCD-621",
       "especificacion": "Compatible con: CROWN MUSTANG, NOBLEX, PHILCO, STAR BLUE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-621.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -10384,7 +10384,7 @@
       ],
       "nombre": "Control Remoto LCD-622",
       "especificacion": "Compatible con: ÉPICO",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-622.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -10414,7 +10414,7 @@
       ],
       "nombre": "Control Remoto LCD-623",
       "especificacion": "Compatible con: BGH, HISENSE, SHARP, TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-623.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -10482,7 +10482,7 @@
       ],
       "nombre": "Control Remoto LCD-623B",
       "especificacion": "Compatible con: ADMIRAL, BGH, HISENSE, SHARP, TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-623B.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -10515,7 +10515,7 @@
       ],
       "nombre": "Control Remoto LCD-623TH",
       "especificacion": "Compatible con: BGH, HISENSE, TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-623TH.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -10550,7 +10550,7 @@
       ],
       "nombre": "Control Remoto LCD-624",
       "especificacion": "Compatible con: BGH, HISENSE, JVC, NOBLEX, SANYO, TEDGE, TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-624.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -10586,7 +10586,7 @@
       ],
       "nombre": "Control Remoto LCD-625",
       "especificacion": "Compatible con: JVC, OYILITY, PREMIER, QUASAR",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-625.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -10616,7 +10616,7 @@
       ],
       "nombre": "Control Remoto LCD-626",
       "especificacion": "Compatible con: AOC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-626.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -10646,7 +10646,7 @@
       ],
       "nombre": "Control Remoto LCD-627",
       "especificacion": "Compatible con: HISENSE, NOBLEX, PHILCO, SANSEI",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-627.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -10680,7 +10680,7 @@
       ],
       "nombre": "Control Remoto LCD-628",
       "especificacion": "Compatible con: BGH, CANDY, KODAK, TELEFUNKEN, TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-628.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -10720,7 +10720,7 @@
       ],
       "nombre": "Control Remoto LCD-629",
       "especificacion": "Compatible con: BGH, DATSUN, HYUNDAI, IRT, KODAK, KOGAN, RCA, SMARTLIFE, TELEFUNKEN, TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-629.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -10756,7 +10756,7 @@
       ],
       "nombre": "Control Remoto LCD-630",
       "especificacion": "Compatible con: PHILIPS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-630.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -10787,7 +10787,7 @@
       ],
       "nombre": "Control Remoto LCD-631",
       "especificacion": "Compatible con: DAIHATSU, NOBLEX, PHILCO, SANSEI, THS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-631.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -10866,7 +10866,7 @@
       ],
       "nombre": "Control Remoto LCD-632",
       "especificacion": "Compatible con: CAIXUN, CROWN MUSTANG, DINAX, GEAR, GRUNKEL, KANJI, KIOTO, KODAK, MASTER-G, OYILITY, PREMIER, SMART-TECH, WINS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-632.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -10956,7 +10956,7 @@
       ],
       "nombre": "Control Remoto LCD-632B",
       "especificacion": "Compatible con: KANJI, KODAK, NOBLEX, PANORAMIC, PHP, WINS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-632B.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -10988,7 +10988,7 @@
       ],
       "nombre": "Control Remoto LCD-633",
       "especificacion": "Compatible con: CANDY",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-633.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11019,7 +11019,7 @@
       ],
       "nombre": "Control Remoto LCD-634",
       "especificacion": "Compatible con: CHALLENGER, ENOVA, SANSUI, SHARP, SIERA",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-634.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11052,7 +11052,7 @@
       ],
       "nombre": "Control Remoto LCD-635",
       "especificacion": "Compatible con: BBIONICA, OYILITY, RSG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-635.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11083,7 +11083,7 @@
       ],
       "nombre": "Control Remoto LCD-636",
       "especificacion": "Compatible con: AURORA, CANDY, KIOTO",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-636.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11113,7 +11113,7 @@
       ],
       "nombre": "Control Remoto LCD-637",
       "especificacion": "Compatible con: KANJI, OYILITY",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-637.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11144,7 +11144,7 @@
       ],
       "nombre": "Control Remoto LCD-638",
       "especificacion": "Compatible con: HISENSE, MOTOROLA, NOBLEX, PHILCO",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-638.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11174,7 +11174,7 @@
       ],
       "nombre": "Control Remoto LCD-639",
       "especificacion": "Compatible con: SANYO",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-639.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11201,7 +11201,7 @@
       ],
       "nombre": "Control Remoto LCD-640",
       "especificacion": "Compatible con: SAMSUNG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-640.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11231,7 +11231,7 @@
       ],
       "nombre": "Control Remoto LCD-641",
       "especificacion": "Compatible con: DAIHATSU, NOBLEX, PHILCO, THS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-641.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11264,7 +11264,7 @@
       ],
       "nombre": "Control Remoto LCD-642",
       "especificacion": "Compatible con: DAIHATSU, JVC, NOBLEX, PHILCO",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-642.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11301,7 +11301,7 @@
       ],
       "nombre": "Control Remoto LCD-643",
       "especificacion": "Compatible con: BGH, HYUNDAI, ONN, PHILCO, RCA, SANSEI, THS, WINS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-643.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11339,7 +11339,7 @@
       ],
       "nombre": "Control Remoto LCD-644",
       "especificacion": "Compatible con: ENOVA, JVC, KENWOOD, MTEK, VIZZION",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-644.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11370,7 +11370,7 @@
       ],
       "nombre": "Control Remoto LCD-645",
       "especificacion": "Compatible con: BGH",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-645.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11397,7 +11397,7 @@
       ],
       "nombre": "Control Remoto LCD-646",
       "especificacion": "Compatible con: AOC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-646.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11424,7 +11424,7 @@
       ],
       "nombre": "Control Remoto LCD-647",
       "especificacion": "Compatible con: PHILIPS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-647.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11453,7 +11453,7 @@
       ],
       "nombre": "Control Remoto LCD-648",
       "especificacion": "Compatible con: DALTON, NORDMENDE, TOP HOUSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-648.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11485,7 +11485,7 @@
       ],
       "nombre": "Control Remoto LCD-649",
       "especificacion": "Compatible con: HYUNDAI, JVC, OYILITY, QUANTIC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-649.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11516,7 +11516,7 @@
       ],
       "nombre": "Control Remoto LCD-653",
       "especificacion": "Compatible con: MOX, PHP",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-653.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11546,7 +11546,7 @@
       ],
       "nombre": "Control Remoto LCD-654",
       "especificacion": "Compatible con: HAIER, HISENSE, THS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-654.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11582,7 +11582,7 @@
       ],
       "nombre": "Control Remoto LCD-655",
       "especificacion": "Compatible con: ASHIMA, HISENSE, JVC, NOBLEX, PHILCO, SANSEI, SKYWORTH, THS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-655.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11616,7 +11616,7 @@
       ],
       "nombre": "Control Remoto LCD-656",
       "especificacion": "Compatible con: HISENSE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-656.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11647,7 +11647,7 @@
       ],
       "nombre": "Control Remoto LCD-657",
       "especificacion": "Compatible con: ASHIMA, HISENSE, MOTOROLA, NOBLEX, PHILCO",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-657.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11678,7 +11678,7 @@
       ],
       "nombre": "Control Remoto LCD-658",
       "especificacion": "Compatible con: LG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-658.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11705,7 +11705,7 @@
       ],
       "nombre": "Control Remoto RF-659",
       "especificacion": "Compatible con: XIAOMI TV",
-      "precio": 0,
+      "precio": 42001,
       "imagen": "images/controles/RF-659.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11733,7 +11733,7 @@
       ],
       "nombre": "Control Remoto LCD-660",
       "especificacion": "Compatible con: PHILIPS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-660.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11763,7 +11763,7 @@
       ],
       "nombre": "Control Remoto LCD-661",
       "especificacion": "Compatible con: HYUNDAI, QUANTIC, QUINT, TEDGE",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-661.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11797,7 +11797,7 @@
       ],
       "nombre": "Control Remoto LCD-662",
       "especificacion": "Compatible con: CROWN MUSTANG, KANJI, KODAK, OYILITY, SANSUI",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-662.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11832,7 +11832,7 @@
       ],
       "nombre": "Control Remoto LCD-663",
       "especificacion": "Compatible con: COBY, JOOG, LUO, MAGNAVOX, XION",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-663.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11868,7 +11868,7 @@
       ],
       "nombre": "Control Remoto LCD-664",
       "especificacion": "Compatible con: CMB, ELECTROSTAR, SANKEY, SERIE DORADA, TOKYO, XION",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-664.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11902,7 +11902,7 @@
       ],
       "nombre": "Control Remoto LCD-665",
       "especificacion": "Compatible con: HISENSE, NOBLEX, TCL",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-665.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11932,7 +11932,7 @@
       ],
       "nombre": "Control Remoto LCD-666",
       "especificacion": "Compatible con: AUDISAT, VIEWSONIC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-666.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -11966,7 +11966,7 @@
       ],
       "nombre": "Control Remoto LCD-667",
       "especificacion": "Compatible con: AIWA, ENOVA, KODAK, MTEK, NOBLEX, RCA, SANSUI",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-667.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -12003,7 +12003,7 @@
       ],
       "nombre": "Control Remoto LCD-668",
       "especificacion": "Compatible con: ECOPOWER, JAM, LUO, NAPOLI, RDI",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-668.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -12034,7 +12034,7 @@
       ],
       "nombre": "Control Remoto LCD-669",
       "especificacion": "Compatible con: SAMSUNG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-669.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -12061,7 +12061,7 @@
       ],
       "nombre": "Control Remoto LCD-670",
       "especificacion": "Compatible con: LG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-670.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -12118,7 +12118,7 @@
       ],
       "nombre": "Control Remoto LCD-671",
       "especificacion": "Compatible con: DALTON, MICROSONIC, TALENT",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-671.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -12147,7 +12147,7 @@
       ],
       "nombre": "Control Remoto LCD-672",
       "especificacion": "Compatible con: WINS",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-672.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -12177,7 +12177,7 @@
       ],
       "nombre": "Control Remoto LCD-673",
       "especificacion": "Compatible con: AIWA, BGH, JOOG, MASTER-G",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-673.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -12208,7 +12208,7 @@
       ],
       "nombre": "Control Remoto LCD-674",
       "especificacion": "Compatible con: HDPLAYER, ORYX",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-674.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -12238,7 +12238,7 @@
       ],
       "nombre": "Control Remoto LCD-675",
       "especificacion": "Compatible con: BGH, RCA, TCL",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-675.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -12267,7 +12267,7 @@
       ],
       "nombre": "Control Remoto LCD-676",
       "especificacion": "Compatible con: TOSHIBA",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-676.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -12297,7 +12297,7 @@
       ],
       "nombre": "Control Remoto LCD-677",
       "especificacion": "Compatible con: CROWN MUSTANG, ENOVA, GADNIC, KANJI",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-677.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -12329,7 +12329,7 @@
       ],
       "nombre": "Control Remoto LCD-678",
       "especificacion": "Compatible con: BGH, HISENSE, QUINT",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-678.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -12358,7 +12358,7 @@
       ],
       "nombre": "Control Remoto LCD-679",
       "especificacion": "Compatible con: JVC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-679.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -12385,7 +12385,7 @@
       ],
       "nombre": "Control Remoto LCD-680",
       "especificacion": "Compatible con: LG",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-680.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -12440,7 +12440,7 @@
       ],
       "nombre": "Control Remoto LCD-681",
       "especificacion": "Compatible con: AOC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-681.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -12469,7 +12469,7 @@
       ],
       "nombre": "Control Remoto LCD-682",
       "especificacion": "Compatible con: BOSTON, LUO, PANORAMIC",
-      "precio": 0,
+      "precio": 21000,
       "imagen": "images/controles/LCD-682.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
@@ -21590,7 +21590,7 @@
       ],
       "nombre": "Control Remoto SIN-937",
       "especificacion": "Compatible con: FLOW",
-      "precio": 0,
+      "precio": 26250,
       "imagen": "images/controles/SIN-937.webp",
       "insignia": "Retiro en local",
       "palabrasClave": [
